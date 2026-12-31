@@ -1,0 +1,28 @@
+{
+  "protocolVersion": "0.1",
+  "units": "millimeters",
+  "solids": [],
+  "cuts": [
+    {
+      "id": "Arch 01",
+      "primitive": "arch-cut",
+      "plane": "YZ",
+      "target": "host-wall",
+      "size": [80, 120],
+      "rise": 40,
+      "transform": {
+        "position": [-260, 50, 80]
+      }
+    }
+  ],
+  "engine": {
+    "axisOrder": "XZ",
+    "baseX": -260,
+    "baseZ": 0,
+    "paperCenterY": 50,
+    "inputScale": 0.21433035249352808,
+    "foldAngleDegrees": 90,
+    "angularToleranceDegrees": 5,
+    "minimumArea": 0
+  }
+}

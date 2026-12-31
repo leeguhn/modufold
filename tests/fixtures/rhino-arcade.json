@@ -1,0 +1,63 @@
+{
+  "protocolVersion": "0.1",
+  "units": "millimeters",
+  "solids": [
+    {
+      "id": "Arcade 01",
+      "primitive": "box",
+      "size": [30, 160, 100],
+      "transform": {
+        "position": [15, 50, 50],
+        "rotationDegrees": [0, 0, 0]
+      },
+      "module": {
+        "id": "Arcade 01",
+        "kind": "arcade",
+        "archCount": 3,
+        "pierThickness": 10,
+        "supports": "none",
+        "topSupportHeight": 10,
+        "bottomSupportHeight": 10
+      }
+    }
+  ],
+  "cuts": [
+    {
+      "id": "Arcade 01:arch-01",
+      "primitive": "arch-cut",
+      "plane": "YZ",
+      "target": "auto",
+      "size": [40, 90],
+      "rise": 20,
+      "transform": { "position": [30, 0, 45] }
+    },
+    {
+      "id": "Arcade 01:arch-02",
+      "primitive": "arch-cut",
+      "plane": "YZ",
+      "target": "auto",
+      "size": [40, 90],
+      "rise": 20,
+      "transform": { "position": [30, 50, 45] }
+    },
+    {
+      "id": "Arcade 01:arch-03",
+      "primitive": "arch-cut",
+      "plane": "YZ",
+      "target": "auto",
+      "size": [40, 90],
+      "rise": 20,
+      "transform": { "position": [30, 100, 45] }
+    }
+  ],
+  "engine": {
+    "axisOrder": "XZ",
+    "baseX": 0,
+    "baseZ": 0,
+    "paperCenterY": 50,
+    "inputScale": 1,
+    "foldAngleDegrees": 90,
+    "angularToleranceDegrees": 5,
+    "minimumArea": 0
+  }
+}

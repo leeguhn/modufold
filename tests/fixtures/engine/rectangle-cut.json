@@ -1,0 +1,642 @@
+{
+  "name": "rectangle-cut",
+  "recordedAt": "2026-12-13T17:06:13.894Z",
+  "rhinoModelTolerance": 0.001,
+  "request": {
+    "protocolVersion": "0.1",
+    "units": "millimeters",
+    "solids": [
+      {
+        "id": "box-1",
+        "primitive": "box",
+        "size": [
+          40,
+          80,
+          60
+        ],
+        "transform": {
+          "position": [
+            20,
+            0,
+            30
+          ],
+          "rotationDegrees": [
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    ],
+    "cuts": [
+      {
+        "id": "cut-1",
+        "primitive": "rectangle-cut",
+        "plane": "YZ",
+        "target": "auto",
+        "size": [
+          20,
+          30
+        ],
+        "transform": {
+          "position": [
+            40,
+            0,
+            15
+          ]
+        }
+      }
+    ],
+    "engine": {
+      "axisOrder": "XZ",
+      "baseX": 0,
+      "baseZ": 0,
+      "paperCenterY": 0,
+      "inputScale": 1,
+      "foldAngleDegrees": 90,
+      "angularToleranceDegrees": 5,
+      "minimumArea": 0
+    }
+  },
+  "response": {
+    "ok": true,
+    "requestId": "poc-mxm3i979",
+    "adapter": "rhino-mcp",
+    "engineConnected": true,
+    "acceptedSolids": 1,
+    "acceptedCuts": 1,
+    "rhinoJob": {
+      "protocolVersion": "0.1",
+      "units": "millimeters",
+      "solids": [
+        {
+          "id": "box-1",
+          "primitive": "box",
+          "size": [
+            40,
+            80,
+            60
+          ],
+          "transform": {
+            "position": [
+              20,
+              0,
+              30
+            ],
+            "rotationDegrees": [
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      ],
+      "cuts": [
+        {
+          "id": "cut-1",
+          "primitive": "rectangle-cut",
+          "plane": "YZ",
+          "target": "auto",
+          "size": [
+            20,
+            30
+          ],
+          "transform": {
+            "position": [
+              40,
+              0,
+              15
+            ]
+          }
+        }
+      ],
+      "engine": {
+        "axisOrder": "XZ",
+        "baseX": 0,
+        "baseZ": 0,
+        "paperCenterY": 0,
+        "inputScale": 1,
+        "foldAngleDegrees": 90,
+        "angularToleranceDegrees": 5,
+        "minimumArea": 0
+      }
+    },
+    "engineResult": {
+      "sourceBreps": 1,
+      "finalBreps": 1,
+      "panels": 2,
+      "xPanels": 1,
+      "zPanels": 1,
+      "hinges": 3,
+      "flattenedPanels": 2,
+      "posedPanels": 2,
+      "flat": true,
+      "flatClosed": true,
+      "poseClosed": true,
+      "maxFlatnessError": 0,
+      "maxClosureError": 0,
+      "inputScale": 1,
+      "timingMs": {
+        "sourcePreparation": 0.5534169995371485,
+        "preflight": 0.016459000107715838,
+        "finalPipeline": 196.43550000000687,
+        "engineCoreTotal": 197.06370799940487,
+        "preflightSkipped": true
+      },
+      "paper": {
+        "format": "A4",
+        "width": 297,
+        "height": 210,
+        "foldDimension": "long"
+      },
+      "diagnostics": [
+        "pass_1_x_projection: previous input was already contained in the new directional mass union; coincident cumulative union was skipped.",
+        "pass_2_z_projection: previous input was already contained in the new directional mass union; coincident cumulative union was skipped."
+      ],
+      "report": "axis_order=XZ\npass_1_x_projection: faces=1, masses=1, carried=1, union_breps=1\npass_2_z_projection: faces=1, masses=1, carried=1, union_breps=1\nX+ check=OK, added_volume=0, offending_faces=0\nZ+ check=OK, added_volume=0, offending_faces=0\nundercut_check_x: previous input was already contained in the new directional mass union; coincident cumulative union was skipped.\nundercut_check_z: previous input was already contained in the new directional mass union; coincident cumulative union was skipped.\npanels=2, x_panels=1, z_panels=1\nhinges=3, front=1, internal=1, back=1\nflattened_panels=2, flat=True, closed=True, max_flatness_error=0, max_closure_error=3.17764372e-14\npose_angle=90, posed_panels=2, closed=True, max_closure_error=0\npass_1_x_projection: previous input was already contained in the new directional mass union; coincident cumulative union was skipped.\npass_2_z_projection: previous input was already contained in the new directional mass union; coincident cumulative union was skipped.",
+      "posedPaperMeshes": [
+        {
+          "id": "host-sheet-front",
+          "positions": [
+            0,
+            -105,
+            0,
+            0,
+            105,
+            0,
+            148.5,
+            -105,
+            0,
+            148.5,
+            105,
+            0,
+            3.4638958368304884e-14,
+            40,
+            0,
+            40,
+            40,
+            0,
+            40,
+            -40,
+            0,
+            3.9968028886505635e-15,
+            -40,
+            0
+          ],
+          "indices": [
+            6,
+            7,
+            0,
+            5,
+            1,
+            4,
+            2,
+            3,
+            5,
+            2,
+            5,
+            6,
+            0,
+            2,
+            6,
+            1,
+            5,
+            3
+          ]
+        },
+        {
+          "id": "host-sheet-back",
+          "positions": [
+            0,
+            -105,
+            148.5,
+            0,
+            105,
+            148.5,
+            0,
+            -105,
+            0,
+            0,
+            105,
+            0,
+            0,
+            -40,
+            -3.9968028886505635e-15,
+            0,
+            -40,
+            20,
+            0,
+            -40,
+            60,
+            0,
+            40,
+            60,
+            0,
+            40,
+            -3.4638958368304884e-14
+          ],
+          "indices": [
+            7,
+            0,
+            6,
+            2,
+            6,
+            0,
+            3,
+            1,
+            7,
+            0,
+            7,
+            1,
+            4,
+            5,
+            2,
+            6,
+            2,
+            5,
+            8,
+            3,
+            7
+          ]
+        }
+      ],
+      "posedSpine": {
+        "id": "host-sheet-spine",
+        "kind": "HOST_SPINE",
+        "foldSign": "CENTER",
+        "points": [
+          [
+            0,
+            -105,
+            0
+          ],
+          [
+            0,
+            105,
+            0
+          ]
+        ]
+      },
+      "posedPanelMeshes": [
+        {
+          "id": "panel_X+_6387978863",
+          "positions": [
+            40,
+            40,
+            60,
+            40,
+            -40,
+            60,
+            40,
+            -40,
+            -2.1316282072803006e-14,
+            40,
+            -10,
+            -1.0658141036401503e-14,
+            40,
+            -10,
+            30,
+            40,
+            10,
+            30,
+            40,
+            10,
+            -1.0658141036401503e-14,
+            40,
+            40,
+            -2.1316282072803006e-14
+          ],
+          "indices": [
+            4,
+            2,
+            3,
+            5,
+            1,
+            4,
+            2,
+            4,
+            1,
+            5,
+            6,
+            7,
+            1,
+            5,
+            0,
+            7,
+            0,
+            5
+          ],
+          "sourceIds": [
+            "box-1"
+          ]
+        },
+        {
+          "id": "panel_Z+_20785d0b57",
+          "positions": [
+            -7.105427357601002e-15,
+            40,
+            60,
+            40,
+            40,
+            60,
+            -7.105427357601002e-15,
+            -40,
+            60,
+            40,
+            -40,
+            60
+          ],
+          "indices": [
+            3,
+            1,
+            0,
+            3,
+            0,
+            2
+          ],
+          "sourceIds": [
+            "box-1"
+          ]
+        }
+      ],
+      "posedHinges": [
+        {
+          "id": "hinge_5ecbdf11dd",
+          "kind": "FRONT_BASE",
+          "foldSign": "INWARD",
+          "points": [
+            [
+              40,
+              -40,
+              -2.1316282072803006e-14
+            ],
+            [
+              40,
+              40,
+              -2.1316282072803006e-14
+            ]
+          ]
+        },
+        {
+          "id": "hinge_08dbd1a584",
+          "kind": "INTERNAL_XZ",
+          "foldSign": "OUTWARD",
+          "points": [
+            [
+              40,
+              -40,
+              60
+            ],
+            [
+              40,
+              40,
+              60
+            ]
+          ]
+        },
+        {
+          "id": "hinge_fc2dba6c81",
+          "kind": "BACK_BASE",
+          "foldSign": "INWARD",
+          "points": [
+            [
+              -7.105427357601002e-15,
+              -40,
+              60
+            ],
+            [
+              -7.105427357601002e-15,
+              40,
+              60
+            ]
+          ]
+        }
+      ],
+      "template": {
+        "paperMeshes": [
+          {
+            "id": "host-sheet-flat",
+            "positions": [
+              -148.5,
+              -105,
+              0,
+              -148.5,
+              105,
+              0,
+              148.5,
+              -105,
+              0,
+              148.5,
+              105,
+              0,
+              -20,
+              -40,
+              0,
+              -60,
+              -40,
+              0,
+              -60,
+              40,
+              0,
+              40,
+              40,
+              0,
+              40,
+              -40,
+              0
+            ],
+            "indices": [
+              1,
+              0,
+              5,
+              1,
+              5,
+              6,
+              4,
+              5,
+              0,
+              7,
+              1,
+              6,
+              8,
+              4,
+              2,
+              0,
+              2,
+              4,
+              7,
+              8,
+              3,
+              2,
+              3,
+              8,
+              1,
+              7,
+              3
+            ]
+          }
+        ],
+        "panelMeshes": [
+          {
+            "id": "panel_X+_6387978863",
+            "positions": [
+              -20,
+              40,
+              -2.1316282072803006e-14,
+              -20,
+              -40,
+              -2.1316282072803006e-14,
+              40,
+              -40,
+              -2.1316282072803006e-14,
+              40,
+              -10,
+              -2.1316282072803006e-14,
+              10,
+              -10,
+              -2.1316282072803006e-14,
+              10,
+              10,
+              -2.1316282072803006e-14,
+              40,
+              10,
+              -2.1316282072803006e-14,
+              40,
+              40,
+              -2.1316282072803006e-14
+            ],
+            "indices": [
+              4,
+              2,
+              3,
+              5,
+              1,
+              4,
+              2,
+              4,
+              1,
+              5,
+              6,
+              7,
+              1,
+              5,
+              0,
+              7,
+              0,
+              5
+            ],
+            "sourceIds": [
+              "box-1"
+            ]
+          },
+          {
+            "id": "panel_Z+_20785d0b57",
+            "positions": [
+              -60,
+              40,
+              -2.1316282072803006e-14,
+              -20,
+              40,
+              -2.1316282072803006e-14,
+              -60,
+              -40,
+              -2.1316282072803006e-14,
+              -20,
+              -40,
+              -2.1316282072803006e-14
+            ],
+            "indices": [
+              3,
+              1,
+              0,
+              3,
+              0,
+              2
+            ],
+            "sourceIds": [
+              "box-1"
+            ]
+          }
+        ],
+        "hinges": [
+          {
+            "id": "hinge_5ecbdf11dd",
+            "kind": "FRONT_BASE",
+            "foldSign": "INWARD",
+            "points": [
+              [
+                40,
+                -40,
+                -2.1316282072803006e-14
+              ],
+              [
+                40,
+                40,
+                -2.1316282072803006e-14
+              ]
+            ]
+          },
+          {
+            "id": "hinge_08dbd1a584",
+            "kind": "INTERNAL_XZ",
+            "foldSign": "OUTWARD",
+            "points": [
+              [
+                -20.00000000000002,
+                -40,
+                -2.1316282072803006e-14
+              ],
+              [
+                -20.00000000000002,
+                40,
+                -2.1316282072803006e-14
+              ]
+            ]
+          },
+          {
+            "id": "hinge_fc2dba6c81",
+            "kind": "BACK_BASE",
+            "foldSign": "INWARD",
+            "points": [
+              [
+                -60,
+                -40,
+                -7.105427357601002e-15
+              ],
+              [
+                -60,
+                40,
+                -7.105427357601002e-15
+              ]
+            ]
+          }
+        ],
+        "paperBounds": {
+          "minX": -148.5,
+          "minY": -105,
+          "maxX": 148.5,
+          "maxY": 105
+        },
+        "spineX": 0,
+        "spine": {
+          "id": "host-sheet-spine",
+          "kind": "HOST_SPINE",
+          "foldSign": "CENTER",
+          "points": [
+            [
+              0,
+              -105,
+              0
+            ],
+            [
+              0,
+              105,
+              0
+            ]
+          ]
+        }
+      }
+    },
+    "message": "Rhino reconstructed the semantic modules and completed the kirigami engine pipeline."
+  }
+}

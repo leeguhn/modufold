@@ -1,0 +1,1741 @@
+{
+  "schema": "kirigami-module-preset",
+  "version": "0.1",
+  "name": "Kirigami preset 2026-12-04 02:10",
+  "createdAt": "2026-12-04T02:10:41.874Z",
+  "authoring": {
+    "paper": {
+      "format": "A4",
+      "foldDimension": "long"
+    },
+    "snap": {
+      "enabled": true,
+      "percentage": 0.025,
+      "origin": {
+        "x": -260,
+        "y": -192.4747422149004,
+        "z": 0
+      },
+      "step": {
+        "x": 8.573214099741122,
+        "y": 12.12373711074502,
+        "z": 8.573214099741122
+      }
+    },
+    "editor": {
+      "boxes": [
+        {
+          "id": "Box 01",
+          "kind": "solid",
+          "size": [
+            102.87856919689347,
+            72.74242266447013,
+            102.87856919689347
+          ],
+          "position": [
+            -208.56071540155327,
+            50,
+            162.89106789508133
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "Box 04",
+          "kind": "solid",
+          "size": [
+            248.62320889249253,
+            200,
+            111.4517832966346
+          ],
+          "position": [
+            -135.68839555375374,
+            62.123737110745026,
+            55.7258916483173
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "Door 01",
+          "kind": "cut",
+          "size": [
+            0,
+            48.49494844298008,
+            94.30535509715234
+          ],
+          "position": [
+            -54.24286160621307,
+            -83.36110821819521,
+            47.15267754857618
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "cutPattern": "door"
+        },
+        {
+          "id": "Window 02",
+          "kind": "cut",
+          "size": [
+            0,
+            36.37121133223506,
+            68.58571279792898
+          ],
+          "position": [
+            -11.376791107507472,
+            -4.556816998352595,
+            55.7258916483173
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "cutPattern": "window-four-pane",
+          "mullionSize": 5
+        },
+        {
+          "id": "Window 04",
+          "kind": "cut",
+          "size": [
+            0,
+            36.37121133223506,
+            68.58571279792898
+          ],
+          "position": [
+            -11.376791107507472,
+            62.123737110745026,
+            55.7258916483173
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "cutPattern": "window-four-pane",
+          "mullionSize": 5
+        },
+        {
+          "id": "Window 05",
+          "kind": "cut",
+          "size": [
+            0,
+            36.37121133223506,
+            68.58571279792898
+          ],
+          "position": [
+            -11.376791107507472,
+            122.74242266447013,
+            55.7258916483173
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "cutPattern": "window-four-pane",
+          "mullionSize": 5
+        },
+        {
+          "id": "Box 05",
+          "kind": "solid",
+          "size": [
+            51.43928459844673,
+            24.24747422149005,
+            200
+          ],
+          "position": [
+            -234.28035770077662,
+            50,
+            222.90356659326918
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "Window 06",
+          "kind": "cut",
+          "size": [
+            0,
+            96.98989688596016,
+            68.58571279792898
+          ],
+          "position": [
+            -54.24286160621307,
+            -46.989896885960135,
+            161.45178329663457
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "cutPattern": "window-four-pane",
+          "mullionSize": 5
+        }
+      ],
+      "stairs": [
+        {
+          "id": "roof-01",
+          "name": "Roof 01",
+          "state": {
+            "min": {
+              "x": -139.9750026036243,
+              "y": -143.9797937719203,
+              "z": 173.97562753919104
+            },
+            "width": 85.73214099741122,
+            "runRise": 96.98989688596016,
+            "landingLength": 0,
+            "baseHeight": 0,
+            "stepCount": 8,
+            "profile": "stepped-roof",
+            "orientationQuarterTurns": 0
+          }
+        },
+        {
+          "id": "roof-02",
+          "name": "Roof 02",
+          "state": {
+            "min": {
+              "x": -260,
+              "y": 50.00000000000003,
+              "z": 131.10955704048544
+            },
+            "width": 85.73214099741122,
+            "runRise": 96.98989688596016,
+            "landingLength": 0,
+            "baseHeight": 0,
+            "stepCount": 8,
+            "profile": "stepped-roof",
+            "orientationQuarterTurns": 0
+          }
+        },
+        {
+          "id": "stair-02",
+          "name": "Stair 02",
+          "state": {
+            "min": {
+              "x": -139.9750026036243,
+              "y": 128.24140342541523,
+              "z": 0
+            },
+            "width": 102.87856919689347,
+            "runRise": 128.59821149611685,
+            "landingLength": 0,
+            "baseHeight": 0,
+            "stepCount": 5,
+            "orientationQuarterTurns": 1
+          }
+        }
+      ],
+      "selected": [],
+      "primarySelection": null,
+      "expandedLayerRecordId": null,
+      "snapEnabled": true,
+      "axisOrder": "XZ",
+      "foldAngle": "90",
+      "counters": [
+        6,
+        3,
+        3,
+        2,
+        1,
+        7,
+        1
+      ]
+    }
+  },
+  "request": {
+    "protocolVersion": "0.1",
+    "units": "millimeters",
+    "solids": [
+      {
+        "id": "Box 01",
+        "primitive": "box",
+        "size": [
+          102.87856919689347,
+          72.74242266447013,
+          102.87856919689347
+        ],
+        "transform": {
+          "position": [
+            -208.56071540155327,
+            50,
+            162.89106789508133
+          ],
+          "rotationDegrees": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      {
+        "id": "Box 04",
+        "primitive": "box",
+        "size": [
+          248.62320889249253,
+          200,
+          111.4517832966346
+        ],
+        "transform": {
+          "position": [
+            -135.68839555375374,
+            62.123737110745026,
+            55.7258916483173
+          ],
+          "rotationDegrees": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      {
+        "id": "roof-01-step-01",
+        "primitive": "box",
+        "size": [
+          85.73214099741122,
+          12.12373711074502,
+          12.12373711074502
+        ],
+        "transform": {
+          "position": [
+            -97.10893210491868,
+            -137.9179252165478,
+            180.03749609456355
+          ],
+          "rotationDegrees": [
+            0,
+            0,
+            0
+          ]
+        },
+        "module": {
+          "id": "roof-01",
+          "kind": "stepped-roof",
+          "stepIndex": 0,
+          "stepCount": 8,
+          "orientationQuarterTurns": 0,
+          "landingLength": 0,
+          "baseHeight": 0
+        }
+      },
+      {
+        "id": "roof-01-step-02",
+        "primitive": "box",
+        "size": [
+          85.73214099741122,
+          12.12373711074502,
+          24.24747422149004
+        ],
+        "transform": {
+          "position": [
+            -97.10893210491868,
+            -125.79418810580277,
+            186.09936464993606
+          ],
+          "rotationDegrees": [
+            0,
+            0,
+            0
+          ]
+        },
+        "module": {
+          "id": "roof-01",
+          "kind": "stepped-roof",
+          "stepIndex": 1,
+          "stepCount": 8,
+          "orientationQuarterTurns": 0,
+          "landingLength": 0,
+          "baseHeight": 0
+        }
+      },
+      {
+        "id": "roof-01-step-03",
+        "primitive": "box",
+        "size": [
+          85.73214099741122,
+          12.12373711074502,
+          36.37121133223506
+        ],
+        "transform": {
+          "position": [
+            -97.10893210491868,
+            -113.67045099505775,
+            192.16123320530858
+          ],
+          "rotationDegrees": [
+            0,
+            0,
+            0
+          ]
+        },
+        "module": {
+          "id": "roof-01",
+          "kind": "stepped-roof",
+          "stepIndex": 2,
+          "stepCount": 8,
+          "orientationQuarterTurns": 0,
+          "landingLength": 0,
+          "baseHeight": 0
+        }
+      },
+      {
+        "id": "roof-01-step-04",
+        "primitive": "box",
+        "size": [
+          85.73214099741122,
+          12.12373711074502,
+          48.49494844298008
+        ],
+        "transform": {
+          "position": [
+            -97.10893210491868,
+            -101.54671388431274,
+            198.2231017606811
+          ],
+          "rotationDegrees": [
+            0,
+            0,
+            0
+          ]
+        },
+        "module": {
+          "id": "roof-01",
+          "kind": "stepped-roof",
+          "stepIndex": 3,
+          "stepCount": 8,
+          "orientationQuarterTurns": 0,
+          "landingLength": 0,
+          "baseHeight": 0
+        }
+      },
+      {
+        "id": "roof-01-step-05",
+        "primitive": "box",
+        "size": [
+          85.73214099741122,
+          12.12373711074502,
+          60.6186855537251
+        ],
+        "transform": {
+          "position": [
+            -97.10893210491868,
+            -89.42297677356771,
+            204.2849703160536
+          ],
+          "rotationDegrees": [
+            0,
+            0,
+            0
+          ]
+        },
+        "module": {
+          "id": "roof-01",
+          "kind": "stepped-roof",
+          "stepIndex": 4,
+          "stepCount": 8,
+          "orientationQuarterTurns": 0,
+          "landingLength": 0,
+          "baseHeight": 0
+        }
+      },
+      {
+        "id": "roof-01-step-06",
+        "primitive": "box",
+        "size": [
+          85.73214099741122,
+          12.12373711074502,
+          72.74242266447013
+        ],
+        "transform": {
+          "position": [
+            -97.10893210491868,
+            -77.29923966282269,
+            210.3468388714261
+          ],
+          "rotationDegrees": [
+            0,
+            0,
+            0
+          ]
+        },
+        "module": {
+          "id": "roof-01",
+          "kind": "stepped-roof",
+          "stepIndex": 5,
+          "stepCount": 8,
+          "orientationQuarterTurns": 0,
+          "landingLength": 0,
+          "baseHeight": 0
+        }
+      },
+      {
+        "id": "roof-01-step-07",
+        "primitive": "box",
+        "size": [
+          85.73214099741122,
+          12.12373711074502,
+          84.86615977521514
+        ],
+        "transform": {
+          "position": [
+            -97.10893210491868,
+            -65.17550255207766,
+            216.4087074267986
+          ],
+          "rotationDegrees": [
+            0,
+            0,
+            0
+          ]
+        },
+        "module": {
+          "id": "roof-01",
+          "kind": "stepped-roof",
+          "stepIndex": 6,
+          "stepCount": 8,
+          "orientationQuarterTurns": 0,
+          "landingLength": 0,
+          "baseHeight": 0
+        }
+      },
+      {
+        "id": "roof-01-step-08",
+        "primitive": "box",
+        "size": [
+          85.73214099741122,
+          12.12373711074502,
+          96.98989688596016
+        ],
+        "transform": {
+          "position": [
+            -97.10893210491868,
+            -53.05176544133265,
+            222.4705759821711
+          ],
+          "rotationDegrees": [
+            0,
+            0,
+            0
+          ]
+        },
+        "module": {
+          "id": "roof-01",
+          "kind": "stepped-roof",
+          "stepIndex": 7,
+          "stepCount": 8,
+          "orientationQuarterTurns": 0,
+          "landingLength": 0,
+          "baseHeight": 0
+        }
+      },
+      {
+        "id": "roof-01-step-09",
+        "primitive": "box",
+        "size": [
+          85.73214099741122,
+          12.12373711074502,
+          12.12373711074502
+        ],
+        "transform": {
+          "position": [
+            -97.10893210491868,
+            43.938131444627516,
+            180.03749609456355
+          ],
+          "rotationDegrees": [
+            0,
+            0,
+            0
+          ]
+        },
+        "module": {
+          "id": "roof-01",
+          "kind": "stepped-roof",
+          "stepIndex": 8,
+          "stepCount": 8,
+          "orientationQuarterTurns": 0,
+          "landingLength": 0,
+          "baseHeight": 0
+        }
+      },
+      {
+        "id": "roof-01-step-10",
+        "primitive": "box",
+        "size": [
+          85.73214099741122,
+          12.12373711074502,
+          24.24747422149004
+        ],
+        "transform": {
+          "position": [
+            -97.10893210491868,
+            31.814394333882504,
+            186.09936464993606
+          ],
+          "rotationDegrees": [
+            0,
+            0,
+            0
+          ]
+        },
+        "module": {
+          "id": "roof-01",
+          "kind": "stepped-roof",
+          "stepIndex": 9,
+          "stepCount": 8,
+          "orientationQuarterTurns": 0,
+          "landingLength": 0,
+          "baseHeight": 0
+        }
+      },
+      {
+        "id": "roof-01-step-11",
+        "primitive": "box",
+        "size": [
+          85.73214099741122,
+          12.12373711074502,
+          36.37121133223506
+        ],
+        "transform": {
+          "position": [
+            -97.10893210491868,
+            19.690657223137478,
+            192.16123320530858
+          ],
+          "rotationDegrees": [
+            0,
+            0,
+            0
+          ]
+        },
+        "module": {
+          "id": "roof-01",
+          "kind": "stepped-roof",
+          "stepIndex": 10,
+          "stepCount": 8,
+          "orientationQuarterTurns": 0,
+          "landingLength": 0,
+          "baseHeight": 0
+        }
+      },
+      {
+        "id": "roof-01-step-12",
+        "primitive": "box",
+        "size": [
+          85.73214099741122,
+          12.12373711074502,
+          48.49494844298008
+        ],
+        "transform": {
+          "position": [
+            -97.10893210491868,
+            7.566920112392459,
+            198.2231017606811
+          ],
+          "rotationDegrees": [
+            0,
+            0,
+            0
+          ]
+        },
+        "module": {
+          "id": "roof-01",
+          "kind": "stepped-roof",
+          "stepIndex": 11,
+          "stepCount": 8,
+          "orientationQuarterTurns": 0,
+          "landingLength": 0,
+          "baseHeight": 0
+        }
+      },
+      {
+        "id": "roof-01-step-13",
+        "primitive": "box",
+        "size": [
+          85.73214099741122,
+          12.12373711074502,
+          60.6186855537251
+        ],
+        "transform": {
+          "position": [
+            -97.10893210491868,
+            -4.556816998352566,
+            204.2849703160536
+          ],
+          "rotationDegrees": [
+            0,
+            0,
+            0
+          ]
+        },
+        "module": {
+          "id": "roof-01",
+          "kind": "stepped-roof",
+          "stepIndex": 12,
+          "stepCount": 8,
+          "orientationQuarterTurns": 0,
+          "landingLength": 0,
+          "baseHeight": 0
+        }
+      },
+      {
+        "id": "roof-01-step-14",
+        "primitive": "box",
+        "size": [
+          85.73214099741122,
+          12.12373711074502,
+          72.74242266447013
+        ],
+        "transform": {
+          "position": [
+            -97.10893210491868,
+            -16.680554109097585,
+            210.3468388714261
+          ],
+          "rotationDegrees": [
+            0,
+            0,
+            0
+          ]
+        },
+        "module": {
+          "id": "roof-01",
+          "kind": "stepped-roof",
+          "stepIndex": 13,
+          "stepCount": 8,
+          "orientationQuarterTurns": 0,
+          "landingLength": 0,
+          "baseHeight": 0
+        }
+      },
+      {
+        "id": "roof-01-step-15",
+        "primitive": "box",
+        "size": [
+          85.73214099741122,
+          12.12373711074502,
+          84.86615977521514
+        ],
+        "transform": {
+          "position": [
+            -97.10893210491868,
+            -28.80429121984261,
+            216.4087074267986
+          ],
+          "rotationDegrees": [
+            0,
+            0,
+            0
+          ]
+        },
+        "module": {
+          "id": "roof-01",
+          "kind": "stepped-roof",
+          "stepIndex": 14,
+          "stepCount": 8,
+          "orientationQuarterTurns": 0,
+          "landingLength": 0,
+          "baseHeight": 0
+        }
+      },
+      {
+        "id": "roof-01-step-16",
+        "primitive": "box",
+        "size": [
+          85.73214099741122,
+          12.12373711074502,
+          96.98989688596016
+        ],
+        "transform": {
+          "position": [
+            -97.10893210491868,
+            -40.92802833058762,
+            222.4705759821711
+          ],
+          "rotationDegrees": [
+            0,
+            0,
+            0
+          ]
+        },
+        "module": {
+          "id": "roof-01",
+          "kind": "stepped-roof",
+          "stepIndex": 15,
+          "stepCount": 8,
+          "orientationQuarterTurns": 0,
+          "landingLength": 0,
+          "baseHeight": 0
+        }
+      },
+      {
+        "id": "Box 05",
+        "primitive": "box",
+        "size": [
+          51.43928459844673,
+          24.24747422149005,
+          200
+        ],
+        "transform": {
+          "position": [
+            -234.28035770077662,
+            50,
+            222.90356659326918
+          ],
+          "rotationDegrees": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      {
+        "id": "roof-02-step-01",
+        "primitive": "box",
+        "size": [
+          85.73214099741122,
+          12.12373711074502,
+          12.12373711074502
+        ],
+        "transform": {
+          "position": [
+            -217.1339295012944,
+            56.061868555372556,
+            137.17142559585795
+          ],
+          "rotationDegrees": [
+            0,
+            0,
+            0
+          ]
+        },
+        "module": {
+          "id": "roof-02",
+          "kind": "stepped-roof",
+          "stepIndex": 0,
+          "stepCount": 8,
+          "orientationQuarterTurns": 0,
+          "landingLength": 0,
+          "baseHeight": 0
+        }
+      },
+      {
+        "id": "roof-02-step-02",
+        "primitive": "box",
+        "size": [
+          85.73214099741122,
+          12.12373711074502,
+          24.24747422149004
+        ],
+        "transform": {
+          "position": [
+            -217.1339295012944,
+            68.18560566611757,
+            143.23329415123047
+          ],
+          "rotationDegrees": [
+            0,
+            0,
+            0
+          ]
+        },
+        "module": {
+          "id": "roof-02",
+          "kind": "stepped-roof",
+          "stepIndex": 1,
+          "stepCount": 8,
+          "orientationQuarterTurns": 0,
+          "landingLength": 0,
+          "baseHeight": 0
+        }
+      },
+      {
+        "id": "roof-02-step-03",
+        "primitive": "box",
+        "size": [
+          85.73214099741122,
+          12.12373711074502,
+          36.37121133223506
+        ],
+        "transform": {
+          "position": [
+            -217.1339295012944,
+            80.3093427768626,
+            149.29516270660298
+          ],
+          "rotationDegrees": [
+            0,
+            0,
+            0
+          ]
+        },
+        "module": {
+          "id": "roof-02",
+          "kind": "stepped-roof",
+          "stepIndex": 2,
+          "stepCount": 8,
+          "orientationQuarterTurns": 0,
+          "landingLength": 0,
+          "baseHeight": 0
+        }
+      },
+      {
+        "id": "roof-02-step-04",
+        "primitive": "box",
+        "size": [
+          85.73214099741122,
+          12.12373711074502,
+          48.49494844298008
+        ],
+        "transform": {
+          "position": [
+            -217.1339295012944,
+            92.43307988760762,
+            155.3570312619755
+          ],
+          "rotationDegrees": [
+            0,
+            0,
+            0
+          ]
+        },
+        "module": {
+          "id": "roof-02",
+          "kind": "stepped-roof",
+          "stepIndex": 3,
+          "stepCount": 8,
+          "orientationQuarterTurns": 0,
+          "landingLength": 0,
+          "baseHeight": 0
+        }
+      },
+      {
+        "id": "roof-02-step-05",
+        "primitive": "box",
+        "size": [
+          85.73214099741122,
+          12.12373711074502,
+          60.6186855537251
+        ],
+        "transform": {
+          "position": [
+            -217.1339295012944,
+            104.55681699835264,
+            161.418899817348
+          ],
+          "rotationDegrees": [
+            0,
+            0,
+            0
+          ]
+        },
+        "module": {
+          "id": "roof-02",
+          "kind": "stepped-roof",
+          "stepIndex": 4,
+          "stepCount": 8,
+          "orientationQuarterTurns": 0,
+          "landingLength": 0,
+          "baseHeight": 0
+        }
+      },
+      {
+        "id": "roof-02-step-06",
+        "primitive": "box",
+        "size": [
+          85.73214099741122,
+          12.12373711074502,
+          72.74242266447013
+        ],
+        "transform": {
+          "position": [
+            -217.1339295012944,
+            116.68055410909766,
+            167.4807683727205
+          ],
+          "rotationDegrees": [
+            0,
+            0,
+            0
+          ]
+        },
+        "module": {
+          "id": "roof-02",
+          "kind": "stepped-roof",
+          "stepIndex": 5,
+          "stepCount": 8,
+          "orientationQuarterTurns": 0,
+          "landingLength": 0,
+          "baseHeight": 0
+        }
+      },
+      {
+        "id": "roof-02-step-07",
+        "primitive": "box",
+        "size": [
+          85.73214099741122,
+          12.12373711074502,
+          84.86615977521514
+        ],
+        "transform": {
+          "position": [
+            -217.1339295012944,
+            128.8042912198427,
+            173.542636928093
+          ],
+          "rotationDegrees": [
+            0,
+            0,
+            0
+          ]
+        },
+        "module": {
+          "id": "roof-02",
+          "kind": "stepped-roof",
+          "stepIndex": 6,
+          "stepCount": 8,
+          "orientationQuarterTurns": 0,
+          "landingLength": 0,
+          "baseHeight": 0
+        }
+      },
+      {
+        "id": "roof-02-step-08",
+        "primitive": "box",
+        "size": [
+          85.73214099741122,
+          12.12373711074502,
+          96.98989688596016
+        ],
+        "transform": {
+          "position": [
+            -217.1339295012944,
+            140.9280283305877,
+            179.60450548346552
+          ],
+          "rotationDegrees": [
+            0,
+            0,
+            0
+          ]
+        },
+        "module": {
+          "id": "roof-02",
+          "kind": "stepped-roof",
+          "stepIndex": 7,
+          "stepCount": 8,
+          "orientationQuarterTurns": 0,
+          "landingLength": 0,
+          "baseHeight": 0
+        }
+      },
+      {
+        "id": "roof-02-step-09",
+        "primitive": "box",
+        "size": [
+          85.73214099741122,
+          12.12373711074502,
+          12.12373711074502
+        ],
+        "transform": {
+          "position": [
+            -217.1339295012944,
+            237.91792521654787,
+            137.17142559585795
+          ],
+          "rotationDegrees": [
+            0,
+            0,
+            0
+          ]
+        },
+        "module": {
+          "id": "roof-02",
+          "kind": "stepped-roof",
+          "stepIndex": 8,
+          "stepCount": 8,
+          "orientationQuarterTurns": 0,
+          "landingLength": 0,
+          "baseHeight": 0
+        }
+      },
+      {
+        "id": "roof-02-step-10",
+        "primitive": "box",
+        "size": [
+          85.73214099741122,
+          12.12373711074502,
+          24.24747422149004
+        ],
+        "transform": {
+          "position": [
+            -217.1339295012944,
+            225.79418810580285,
+            143.23329415123047
+          ],
+          "rotationDegrees": [
+            0,
+            0,
+            0
+          ]
+        },
+        "module": {
+          "id": "roof-02",
+          "kind": "stepped-roof",
+          "stepIndex": 9,
+          "stepCount": 8,
+          "orientationQuarterTurns": 0,
+          "landingLength": 0,
+          "baseHeight": 0
+        }
+      },
+      {
+        "id": "roof-02-step-11",
+        "primitive": "box",
+        "size": [
+          85.73214099741122,
+          12.12373711074502,
+          36.37121133223506
+        ],
+        "transform": {
+          "position": [
+            -217.1339295012944,
+            213.67045099505782,
+            149.29516270660298
+          ],
+          "rotationDegrees": [
+            0,
+            0,
+            0
+          ]
+        },
+        "module": {
+          "id": "roof-02",
+          "kind": "stepped-roof",
+          "stepIndex": 10,
+          "stepCount": 8,
+          "orientationQuarterTurns": 0,
+          "landingLength": 0,
+          "baseHeight": 0
+        }
+      },
+      {
+        "id": "roof-02-step-12",
+        "primitive": "box",
+        "size": [
+          85.73214099741122,
+          12.12373711074502,
+          48.49494844298008
+        ],
+        "transform": {
+          "position": [
+            -217.1339295012944,
+            201.5467138843128,
+            155.3570312619755
+          ],
+          "rotationDegrees": [
+            0,
+            0,
+            0
+          ]
+        },
+        "module": {
+          "id": "roof-02",
+          "kind": "stepped-roof",
+          "stepIndex": 11,
+          "stepCount": 8,
+          "orientationQuarterTurns": 0,
+          "landingLength": 0,
+          "baseHeight": 0
+        }
+      },
+      {
+        "id": "roof-02-step-13",
+        "primitive": "box",
+        "size": [
+          85.73214099741122,
+          12.12373711074502,
+          60.6186855537251
+        ],
+        "transform": {
+          "position": [
+            -217.1339295012944,
+            189.42297677356777,
+            161.418899817348
+          ],
+          "rotationDegrees": [
+            0,
+            0,
+            0
+          ]
+        },
+        "module": {
+          "id": "roof-02",
+          "kind": "stepped-roof",
+          "stepIndex": 12,
+          "stepCount": 8,
+          "orientationQuarterTurns": 0,
+          "landingLength": 0,
+          "baseHeight": 0
+        }
+      },
+      {
+        "id": "roof-02-step-14",
+        "primitive": "box",
+        "size": [
+          85.73214099741122,
+          12.12373711074502,
+          72.74242266447013
+        ],
+        "transform": {
+          "position": [
+            -217.1339295012944,
+            177.29923966282274,
+            167.4807683727205
+          ],
+          "rotationDegrees": [
+            0,
+            0,
+            0
+          ]
+        },
+        "module": {
+          "id": "roof-02",
+          "kind": "stepped-roof",
+          "stepIndex": 13,
+          "stepCount": 8,
+          "orientationQuarterTurns": 0,
+          "landingLength": 0,
+          "baseHeight": 0
+        }
+      },
+      {
+        "id": "roof-02-step-15",
+        "primitive": "box",
+        "size": [
+          85.73214099741122,
+          12.12373711074502,
+          84.86615977521514
+        ],
+        "transform": {
+          "position": [
+            -217.1339295012944,
+            165.17550255207772,
+            173.542636928093
+          ],
+          "rotationDegrees": [
+            0,
+            0,
+            0
+          ]
+        },
+        "module": {
+          "id": "roof-02",
+          "kind": "stepped-roof",
+          "stepIndex": 14,
+          "stepCount": 8,
+          "orientationQuarterTurns": 0,
+          "landingLength": 0,
+          "baseHeight": 0
+        }
+      },
+      {
+        "id": "roof-02-step-16",
+        "primitive": "box",
+        "size": [
+          85.73214099741122,
+          12.12373711074502,
+          96.98989688596016
+        ],
+        "transform": {
+          "position": [
+            -217.1339295012944,
+            153.05176544133272,
+            179.60450548346552
+          ],
+          "rotationDegrees": [
+            0,
+            0,
+            0
+          ]
+        },
+        "module": {
+          "id": "roof-02",
+          "kind": "stepped-roof",
+          "stepIndex": 15,
+          "stepCount": 8,
+          "orientationQuarterTurns": 0,
+          "landingLength": 0,
+          "baseHeight": 0
+        }
+      },
+      {
+        "id": "stair-02-step-01",
+        "primitive": "box",
+        "size": [
+          25.71964229922337,
+          102.87856919689347,
+          25.71964229922337
+        ],
+        "transform": {
+          "position": [
+            -37.09643340673082,
+            192.54050917347365,
+            12.859821149611685
+          ],
+          "rotationDegrees": [
+            0,
+            0,
+            0
+          ]
+        },
+        "module": {
+          "id": "stair-02",
+          "kind": "stair",
+          "stepIndex": 0,
+          "stepCount": 5,
+          "orientationQuarterTurns": 1,
+          "landingLength": 0,
+          "baseHeight": 0
+        }
+      },
+      {
+        "id": "stair-02-step-02",
+        "primitive": "box",
+        "size": [
+          25.71964229922337,
+          102.87856919689347,
+          51.43928459844674
+        ],
+        "transform": {
+          "position": [
+            -62.81607570595419,
+            192.54050917347365,
+            25.71964229922337
+          ],
+          "rotationDegrees": [
+            0,
+            0,
+            0
+          ]
+        },
+        "module": {
+          "id": "stair-02",
+          "kind": "stair",
+          "stepIndex": 1,
+          "stepCount": 5,
+          "orientationQuarterTurns": 1,
+          "landingLength": 0,
+          "baseHeight": 0
+        }
+      },
+      {
+        "id": "stair-02-step-03",
+        "primitive": "box",
+        "size": [
+          25.71964229922337,
+          102.87856919689347,
+          77.15892689767011
+        ],
+        "transform": {
+          "position": [
+            -88.53571800517756,
+            192.54050917347365,
+            38.57946344883506
+          ],
+          "rotationDegrees": [
+            0,
+            0,
+            0
+          ]
+        },
+        "module": {
+          "id": "stair-02",
+          "kind": "stair",
+          "stepIndex": 2,
+          "stepCount": 5,
+          "orientationQuarterTurns": 1,
+          "landingLength": 0,
+          "baseHeight": 0
+        }
+      },
+      {
+        "id": "stair-02-step-04",
+        "primitive": "box",
+        "size": [
+          25.71964229922337,
+          102.87856919689347,
+          102.87856919689348
+        ],
+        "transform": {
+          "position": [
+            -114.25536030440092,
+            192.54050917347365,
+            51.43928459844674
+          ],
+          "rotationDegrees": [
+            0,
+            0,
+            0
+          ]
+        },
+        "module": {
+          "id": "stair-02",
+          "kind": "stair",
+          "stepIndex": 3,
+          "stepCount": 5,
+          "orientationQuarterTurns": 1,
+          "landingLength": 0,
+          "baseHeight": 0
+        }
+      },
+      {
+        "id": "stair-02-step-05",
+        "primitive": "box",
+        "size": [
+          25.71964229922337,
+          102.87856919689347,
+          128.59821149611685
+        ],
+        "transform": {
+          "position": [
+            -139.97500260362432,
+            192.54050917347365,
+            64.29910574805842
+          ],
+          "rotationDegrees": [
+            0,
+            0,
+            0
+          ]
+        },
+        "module": {
+          "id": "stair-02",
+          "kind": "stair",
+          "stepIndex": 4,
+          "stepCount": 5,
+          "orientationQuarterTurns": 1,
+          "landingLength": 0,
+          "baseHeight": 0
+        }
+      }
+    ],
+    "cuts": [
+      {
+        "id": "Door 01",
+        "primitive": "rectangle-cut",
+        "plane": "YZ",
+        "target": "auto",
+        "size": [
+          48.49494844298008,
+          94.30535509715234
+        ],
+        "transform": {
+          "position": [
+            -54.24286160621307,
+            -83.36110821819521,
+            47.15267754857618
+          ]
+        }
+      },
+      {
+        "id": "Window 02:bottom-left",
+        "primitive": "rectangle-cut",
+        "plane": "YZ",
+        "target": "auto",
+        "size": [
+          15.685605666117532,
+          31.79285639896449
+        ],
+        "transform": {
+          "position": [
+            -11.376791107507472,
+            -14.89961983141136,
+            37.32946344883506
+          ]
+        }
+      },
+      {
+        "id": "Window 02:bottom-right",
+        "primitive": "rectangle-cut",
+        "plane": "YZ",
+        "target": "auto",
+        "size": [
+          15.685605666117532,
+          31.79285639896449
+        ],
+        "transform": {
+          "position": [
+            -11.376791107507472,
+            5.785985834706171,
+            37.32946344883506
+          ]
+        }
+      },
+      {
+        "id": "Window 02:top-left",
+        "primitive": "rectangle-cut",
+        "plane": "YZ",
+        "target": "auto",
+        "size": [
+          15.685605666117532,
+          31.79285639896449
+        ],
+        "transform": {
+          "position": [
+            -11.376791107507472,
+            -14.89961983141136,
+            74.12231984779955
+          ]
+        }
+      },
+      {
+        "id": "Window 02:top-right",
+        "primitive": "rectangle-cut",
+        "plane": "YZ",
+        "target": "auto",
+        "size": [
+          15.685605666117532,
+          31.79285639896449
+        ],
+        "transform": {
+          "position": [
+            -11.376791107507472,
+            5.785985834706171,
+            74.12231984779955
+          ]
+        }
+      },
+      {
+        "id": "Window 04:bottom-left",
+        "primitive": "rectangle-cut",
+        "plane": "YZ",
+        "target": "auto",
+        "size": [
+          15.685605666117532,
+          31.79285639896449
+        ],
+        "transform": {
+          "position": [
+            -11.376791107507472,
+            51.78093427768626,
+            37.32946344883506
+          ]
+        }
+      },
+      {
+        "id": "Window 04:bottom-right",
+        "primitive": "rectangle-cut",
+        "plane": "YZ",
+        "target": "auto",
+        "size": [
+          15.685605666117532,
+          31.79285639896449
+        ],
+        "transform": {
+          "position": [
+            -11.376791107507472,
+            72.4665399438038,
+            37.32946344883506
+          ]
+        }
+      },
+      {
+        "id": "Window 04:top-left",
+        "primitive": "rectangle-cut",
+        "plane": "YZ",
+        "target": "auto",
+        "size": [
+          15.685605666117532,
+          31.79285639896449
+        ],
+        "transform": {
+          "position": [
+            -11.376791107507472,
+            51.78093427768626,
+            74.12231984779955
+          ]
+        }
+      },
+      {
+        "id": "Window 04:top-right",
+        "primitive": "rectangle-cut",
+        "plane": "YZ",
+        "target": "auto",
+        "size": [
+          15.685605666117532,
+          31.79285639896449
+        ],
+        "transform": {
+          "position": [
+            -11.376791107507472,
+            72.4665399438038,
+            74.12231984779955
+          ]
+        }
+      },
+      {
+        "id": "Window 05:bottom-left",
+        "primitive": "rectangle-cut",
+        "plane": "YZ",
+        "target": "auto",
+        "size": [
+          15.685605666117532,
+          31.79285639896449
+        ],
+        "transform": {
+          "position": [
+            -11.376791107507472,
+            112.39961983141136,
+            37.32946344883506
+          ]
+        }
+      },
+      {
+        "id": "Window 05:bottom-right",
+        "primitive": "rectangle-cut",
+        "plane": "YZ",
+        "target": "auto",
+        "size": [
+          15.685605666117532,
+          31.79285639896449
+        ],
+        "transform": {
+          "position": [
+            -11.376791107507472,
+            133.08522549752888,
+            37.32946344883506
+          ]
+        }
+      },
+      {
+        "id": "Window 05:top-left",
+        "primitive": "rectangle-cut",
+        "plane": "YZ",
+        "target": "auto",
+        "size": [
+          15.685605666117532,
+          31.79285639896449
+        ],
+        "transform": {
+          "position": [
+            -11.376791107507472,
+            112.39961983141136,
+            74.12231984779955
+          ]
+        }
+      },
+      {
+        "id": "Window 05:top-right",
+        "primitive": "rectangle-cut",
+        "plane": "YZ",
+        "target": "auto",
+        "size": [
+          15.685605666117532,
+          31.79285639896449
+        ],
+        "transform": {
+          "position": [
+            -11.376791107507472,
+            133.08522549752888,
+            74.12231984779955
+          ]
+        }
+      },
+      {
+        "id": "Window 06:bottom-left",
+        "primitive": "rectangle-cut",
+        "plane": "YZ",
+        "target": "auto",
+        "size": [
+          45.99494844298008,
+          31.79285639896449
+        ],
+        "transform": {
+          "position": [
+            -54.24286160621307,
+            -72.48737110745017,
+            143.05535509715233
+          ]
+        }
+      },
+      {
+        "id": "Window 06:bottom-right",
+        "primitive": "rectangle-cut",
+        "plane": "YZ",
+        "target": "auto",
+        "size": [
+          45.99494844298008,
+          31.79285639896449
+        ],
+        "transform": {
+          "position": [
+            -54.24286160621307,
+            -21.492422664470094,
+            143.05535509715233
+          ]
+        }
+      },
+      {
+        "id": "Window 06:top-left",
+        "primitive": "rectangle-cut",
+        "plane": "YZ",
+        "target": "auto",
+        "size": [
+          45.99494844298008,
+          31.79285639896449
+        ],
+        "transform": {
+          "position": [
+            -54.24286160621307,
+            -72.48737110745017,
+            179.84821149611682
+          ]
+        }
+      },
+      {
+        "id": "Window 06:top-right",
+        "primitive": "rectangle-cut",
+        "plane": "YZ",
+        "target": "auto",
+        "size": [
+          45.99494844298008,
+          31.79285639896449
+        ],
+        "transform": {
+          "position": [
+            -54.24286160621307,
+            -21.492422664470094,
+            179.84821149611682
+          ]
+        }
+      }
+    ],
+    "engine": {
+      "axisOrder": "XZ",
+      "baseX": -260,
+      "baseZ": 0,
+      "paperCenterY": 50,
+      "inputScale": 0.4330347938134548,
+      "foldAngleDegrees": 90,
+      "angularToleranceDegrees": 5,
+      "minimumArea": 0
+    }
+  }
+}

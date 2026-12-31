@@ -1,0 +1,4529 @@
+{
+  "name": "preset-2026-12-07T09-03-50-606Z",
+  "recordedAt": "2026-12-13T17:06:04.009Z",
+  "rhinoModelTolerance": 0.001,
+  "request": {
+    "protocolVersion": "0.1",
+    "units": "millimeters",
+    "solids": [
+      {
+        "id": "roof-01-step-01",
+        "primitive": "box",
+        "size": [
+          134.3851310134421,
+          15.548692844530489,
+          15.548692844530489
+        ],
+        "transform": {
+          "position": [
+            -192.80743449327895,
+            -44.216592021877254,
+            118.71736575085964
+          ],
+          "rotationDegrees": [
+            0,
+            0,
+            0
+          ]
+        },
+        "module": {
+          "id": "roof-01",
+          "kind": "stepped-roof",
+          "stepIndex": 0,
+          "stepCount": 5,
+          "orientationQuarterTurns": 0,
+          "landingLength": 0,
+          "baseHeight": 0
+        }
+      },
+      {
+        "id": "roof-01-step-02",
+        "primitive": "box",
+        "size": [
+          134.3851310134421,
+          15.548692844530489,
+          31.097385689060978
+        ],
+        "transform": {
+          "position": [
+            -192.80743449327895,
+            -28.66789917734676,
+            126.4917121731249
+          ],
+          "rotationDegrees": [
+            0,
+            0,
+            0
+          ]
+        },
+        "module": {
+          "id": "roof-01",
+          "kind": "stepped-roof",
+          "stepIndex": 1,
+          "stepCount": 5,
+          "orientationQuarterTurns": 0,
+          "landingLength": 0,
+          "baseHeight": 0
+        }
+      },
+      {
+        "id": "roof-01-step-03",
+        "primitive": "box",
+        "size": [
+          134.3851310134421,
+          15.548692844530489,
+          46.646078533591464
+        ],
+        "transform": {
+          "position": [
+            -192.80743449327895,
+            -13.119206332816269,
+            134.26605859539012
+          ],
+          "rotationDegrees": [
+            0,
+            0,
+            0
+          ]
+        },
+        "module": {
+          "id": "roof-01",
+          "kind": "stepped-roof",
+          "stepIndex": 2,
+          "stepCount": 5,
+          "orientationQuarterTurns": 0,
+          "landingLength": 0,
+          "baseHeight": 0
+        }
+      },
+      {
+        "id": "roof-01-step-04",
+        "primitive": "box",
+        "size": [
+          134.3851310134421,
+          15.548692844530489,
+          62.194771378121956
+        ],
+        "transform": {
+          "position": [
+            -192.80743449327895,
+            2.4294865117142166,
+            142.0404050176554
+          ],
+          "rotationDegrees": [
+            0,
+            0,
+            0
+          ]
+        },
+        "module": {
+          "id": "roof-01",
+          "kind": "stepped-roof",
+          "stepIndex": 3,
+          "stepCount": 5,
+          "orientationQuarterTurns": 0,
+          "landingLength": 0,
+          "baseHeight": 0
+        }
+      },
+      {
+        "id": "roof-01-step-05",
+        "primitive": "box",
+        "size": [
+          134.3851310134421,
+          15.548692844530489,
+          77.74346422265245
+        ],
+        "transform": {
+          "position": [
+            -192.80743449327895,
+            17.978179356244702,
+            149.81475143992063
+          ],
+          "rotationDegrees": [
+            0,
+            0,
+            0
+          ]
+        },
+        "module": {
+          "id": "roof-01",
+          "kind": "stepped-roof",
+          "stepIndex": 4,
+          "stepCount": 5,
+          "orientationQuarterTurns": 0,
+          "landingLength": 0,
+          "baseHeight": 0
+        }
+      },
+      {
+        "id": "roof-01-step-06",
+        "primitive": "box",
+        "size": [
+          134.3851310134421,
+          15.548692844530489,
+          15.548692844530489
+        ],
+        "transform": {
+          "position": [
+            -192.80743449327895,
+            95.72164357889716,
+            118.71736575085964
+          ],
+          "rotationDegrees": [
+            0,
+            0,
+            0
+          ]
+        },
+        "module": {
+          "id": "roof-01",
+          "kind": "stepped-roof",
+          "stepIndex": 5,
+          "stepCount": 5,
+          "orientationQuarterTurns": 0,
+          "landingLength": 0,
+          "baseHeight": 0
+        }
+      },
+      {
+        "id": "roof-01-step-07",
+        "primitive": "box",
+        "size": [
+          134.3851310134421,
+          15.548692844530489,
+          31.097385689060978
+        ],
+        "transform": {
+          "position": [
+            -192.80743449327895,
+            80.17295073436668,
+            126.4917121731249
+          ],
+          "rotationDegrees": [
+            0,
+            0,
+            0
+          ]
+        },
+        "module": {
+          "id": "roof-01",
+          "kind": "stepped-roof",
+          "stepIndex": 6,
+          "stepCount": 5,
+          "orientationQuarterTurns": 0,
+          "landingLength": 0,
+          "baseHeight": 0
+        }
+      },
+      {
+        "id": "roof-01-step-08",
+        "primitive": "box",
+        "size": [
+          134.3851310134421,
+          15.548692844530489,
+          46.646078533591464
+        ],
+        "transform": {
+          "position": [
+            -192.80743449327895,
+            64.62425788983617,
+            134.26605859539012
+          ],
+          "rotationDegrees": [
+            0,
+            0,
+            0
+          ]
+        },
+        "module": {
+          "id": "roof-01",
+          "kind": "stepped-roof",
+          "stepIndex": 7,
+          "stepCount": 5,
+          "orientationQuarterTurns": 0,
+          "landingLength": 0,
+          "baseHeight": 0
+        }
+      },
+      {
+        "id": "roof-01-step-09",
+        "primitive": "box",
+        "size": [
+          134.3851310134421,
+          15.548692844530489,
+          62.194771378121956
+        ],
+        "transform": {
+          "position": [
+            -192.80743449327895,
+            49.075565045305694,
+            142.0404050176554
+          ],
+          "rotationDegrees": [
+            0,
+            0,
+            0
+          ]
+        },
+        "module": {
+          "id": "roof-01",
+          "kind": "stepped-roof",
+          "stepIndex": 8,
+          "stepCount": 5,
+          "orientationQuarterTurns": 0,
+          "landingLength": 0,
+          "baseHeight": 0
+        }
+      },
+      {
+        "id": "roof-01-step-10",
+        "primitive": "box",
+        "size": [
+          134.3851310134421,
+          15.548692844530489,
+          77.74346422265245
+        ],
+        "transform": {
+          "position": [
+            -192.80743449327895,
+            33.52687220077521,
+            149.81475143992063
+          ],
+          "rotationDegrees": [
+            0,
+            0,
+            0
+          ]
+        },
+        "module": {
+          "id": "roof-01",
+          "kind": "stepped-roof",
+          "stepIndex": 9,
+          "stepCount": 5,
+          "orientationQuarterTurns": 0,
+          "landingLength": 0,
+          "baseHeight": 0
+        }
+      },
+      {
+        "id": "stair-01-step-01",
+        "primitive": "box",
+        "size": [
+          134.3851310134421,
+          19.28973172441753,
+          19.28973172441753
+        ],
+        "transform": {
+          "position": [
+            -192.80743449327895,
+            -138.7947312040214,
+            9.644865862208764
+          ],
+          "rotationDegrees": [
+            0,
+            0,
+            0
+          ]
+        },
+        "module": {
+          "id": "stair-01",
+          "kind": "stair",
+          "stepIndex": 0,
+          "stepCount": 5,
+          "orientationQuarterTurns": 0,
+          "landingLength": 0,
+          "baseHeight": 0
+        }
+      },
+      {
+        "id": "stair-01-step-02",
+        "primitive": "box",
+        "size": [
+          134.3851310134421,
+          19.28973172441753,
+          38.57946344883506
+        ],
+        "transform": {
+          "position": [
+            -192.80743449327895,
+            -119.50499947960384,
+            19.28973172441753
+          ],
+          "rotationDegrees": [
+            0,
+            0,
+            0
+          ]
+        },
+        "module": {
+          "id": "stair-01",
+          "kind": "stair",
+          "stepIndex": 1,
+          "stepCount": 5,
+          "orientationQuarterTurns": 0,
+          "landingLength": 0,
+          "baseHeight": 0
+        }
+      },
+      {
+        "id": "stair-01-step-03",
+        "primitive": "box",
+        "size": [
+          134.3851310134421,
+          19.28973172441753,
+          57.869195173252585
+        ],
+        "transform": {
+          "position": [
+            -192.80743449327895,
+            -100.21526775518632,
+            28.934597586626293
+          ],
+          "rotationDegrees": [
+            0,
+            0,
+            0
+          ]
+        },
+        "module": {
+          "id": "stair-01",
+          "kind": "stair",
+          "stepIndex": 2,
+          "stepCount": 5,
+          "orientationQuarterTurns": 0,
+          "landingLength": 0,
+          "baseHeight": 0
+        }
+      },
+      {
+        "id": "stair-01-step-04",
+        "primitive": "box",
+        "size": [
+          134.3851310134421,
+          19.28973172441753,
+          77.15892689767011
+        ],
+        "transform": {
+          "position": [
+            -192.80743449327895,
+            -80.92553603076878,
+            38.57946344883506
+          ],
+          "rotationDegrees": [
+            0,
+            0,
+            0
+          ]
+        },
+        "module": {
+          "id": "stair-01",
+          "kind": "stair",
+          "stepIndex": 3,
+          "stepCount": 5,
+          "orientationQuarterTurns": 0,
+          "landingLength": 0,
+          "baseHeight": 0
+        }
+      },
+      {
+        "id": "stair-01-step-05",
+        "primitive": "box",
+        "size": [
+          134.3851310134421,
+          19.28973172441753,
+          96.44865862208763
+        ],
+        "transform": {
+          "position": [
+            -192.80743449327895,
+            -61.63580430635126,
+            48.22432931104382
+          ],
+          "rotationDegrees": [
+            0,
+            0,
+            0
+          ]
+        },
+        "module": {
+          "id": "stair-01",
+          "kind": "stair",
+          "stepIndex": 4,
+          "stepCount": 5,
+          "orientationQuarterTurns": 0,
+          "landingLength": 0,
+          "baseHeight": 0
+        }
+      }
+    ],
+    "cuts": [
+      {
+        "id": "Arch 01",
+        "primitive": "arch-cut",
+        "plane": "YZ",
+        "target": "auto",
+        "size": [
+          48.49494844298008,
+          102.87856919689347
+        ],
+        "rise": 24.24747422149004,
+        "transform": {
+          "position": [
+            -165.69464490284764,
+            25.75252577850995,
+            51.43928459844673
+          ]
+        }
+      },
+      {
+        "id": "Window 01:bottom-left",
+        "primitive": "rectangle-cut",
+        "plane": "YZ",
+        "target": "auto",
+        "size": [
+          10.43623711074502,
+          21.46017806930103
+        ],
+        "transform": {
+          "position": [
+            -125.6148689865579,
+            18.84690722313744,
+            124.75383656120744
+          ]
+        }
+      },
+      {
+        "id": "Window 01:bottom-right",
+        "primitive": "rectangle-cut",
+        "plane": "YZ",
+        "target": "auto",
+        "size": [
+          10.43623711074502,
+          21.46017806930103
+        ],
+        "transform": {
+          "position": [
+            -125.6148689865579,
+            32.65814433388246,
+            124.75383656120744
+          ]
+        }
+      },
+      {
+        "id": "Window 01:top-left",
+        "primitive": "rectangle-cut",
+        "plane": "YZ",
+        "target": "auto",
+        "size": [
+          10.43623711074502,
+          21.46017806930103
+        ],
+        "transform": {
+          "position": [
+            -125.6148689865579,
+            18.84690722313744,
+            149.58901463050847
+          ]
+        }
+      },
+      {
+        "id": "Window 01:top-right",
+        "primitive": "rectangle-cut",
+        "plane": "YZ",
+        "target": "auto",
+        "size": [
+          10.43623711074502,
+          21.46017806930103
+        ],
+        "transform": {
+          "position": [
+            -125.6148689865579,
+            32.65814433388246,
+            149.58901463050847
+          ]
+        }
+      },
+      {
+        "id": "Arch 02",
+        "primitive": "arch-cut",
+        "plane": "YZ",
+        "target": "auto",
+        "size": [
+          72.74242266447011,
+          102.87856919689347
+        ],
+        "rise": 36.371211332235056,
+        "transform": {
+          "position": [
+            -125.6148689865579,
+            25.752525778509945,
+            51.43928459844673
+          ]
+        }
+      }
+    ],
+    "engine": {
+      "axisOrder": "XZ",
+      "baseX": -260,
+      "baseZ": 0,
+      "paperCenterY": 50,
+      "inputScale": 0.4330347938134548,
+      "foldAngleDegrees": 90,
+      "angularToleranceDegrees": 5,
+      "minimumArea": 0
+    }
+  },
+  "response": {
+    "ok": true,
+    "requestId": "poc-mxm3i0cd",
+    "adapter": "rhino-mcp",
+    "engineConnected": true,
+    "acceptedSolids": 15,
+    "acceptedCuts": 6,
+    "rhinoJob": {
+      "protocolVersion": "0.1",
+      "units": "millimeters",
+      "solids": [
+        {
+          "id": "roof-01-step-01",
+          "primitive": "box",
+          "size": [
+            134.3851310134421,
+            15.548692844530489,
+            15.548692844530489
+          ],
+          "transform": {
+            "position": [
+              -192.80743449327895,
+              -44.216592021877254,
+              118.71736575085964
+            ],
+            "rotationDegrees": [
+              0,
+              0,
+              0
+            ]
+          },
+          "module": {
+            "id": "roof-01",
+            "kind": "stepped-roof",
+            "stepIndex": 0,
+            "stepCount": 5,
+            "orientationQuarterTurns": 0,
+            "landingLength": 0,
+            "baseHeight": 0
+          }
+        },
+        {
+          "id": "roof-01-step-02",
+          "primitive": "box",
+          "size": [
+            134.3851310134421,
+            15.548692844530489,
+            31.097385689060978
+          ],
+          "transform": {
+            "position": [
+              -192.80743449327895,
+              -28.66789917734676,
+              126.4917121731249
+            ],
+            "rotationDegrees": [
+              0,
+              0,
+              0
+            ]
+          },
+          "module": {
+            "id": "roof-01",
+            "kind": "stepped-roof",
+            "stepIndex": 1,
+            "stepCount": 5,
+            "orientationQuarterTurns": 0,
+            "landingLength": 0,
+            "baseHeight": 0
+          }
+        },
+        {
+          "id": "roof-01-step-03",
+          "primitive": "box",
+          "size": [
+            134.3851310134421,
+            15.548692844530489,
+            46.646078533591464
+          ],
+          "transform": {
+            "position": [
+              -192.80743449327895,
+              -13.119206332816269,
+              134.26605859539012
+            ],
+            "rotationDegrees": [
+              0,
+              0,
+              0
+            ]
+          },
+          "module": {
+            "id": "roof-01",
+            "kind": "stepped-roof",
+            "stepIndex": 2,
+            "stepCount": 5,
+            "orientationQuarterTurns": 0,
+            "landingLength": 0,
+            "baseHeight": 0
+          }
+        },
+        {
+          "id": "roof-01-step-04",
+          "primitive": "box",
+          "size": [
+            134.3851310134421,
+            15.548692844530489,
+            62.194771378121956
+          ],
+          "transform": {
+            "position": [
+              -192.80743449327895,
+              2.4294865117142166,
+              142.0404050176554
+            ],
+            "rotationDegrees": [
+              0,
+              0,
+              0
+            ]
+          },
+          "module": {
+            "id": "roof-01",
+            "kind": "stepped-roof",
+            "stepIndex": 3,
+            "stepCount": 5,
+            "orientationQuarterTurns": 0,
+            "landingLength": 0,
+            "baseHeight": 0
+          }
+        },
+        {
+          "id": "roof-01-step-05",
+          "primitive": "box",
+          "size": [
+            134.3851310134421,
+            15.548692844530489,
+            77.74346422265245
+          ],
+          "transform": {
+            "position": [
+              -192.80743449327895,
+              17.978179356244702,
+              149.81475143992063
+            ],
+            "rotationDegrees": [
+              0,
+              0,
+              0
+            ]
+          },
+          "module": {
+            "id": "roof-01",
+            "kind": "stepped-roof",
+            "stepIndex": 4,
+            "stepCount": 5,
+            "orientationQuarterTurns": 0,
+            "landingLength": 0,
+            "baseHeight": 0
+          }
+        },
+        {
+          "id": "roof-01-step-06",
+          "primitive": "box",
+          "size": [
+            134.3851310134421,
+            15.548692844530489,
+            15.548692844530489
+          ],
+          "transform": {
+            "position": [
+              -192.80743449327895,
+              95.72164357889716,
+              118.71736575085964
+            ],
+            "rotationDegrees": [
+              0,
+              0,
+              0
+            ]
+          },
+          "module": {
+            "id": "roof-01",
+            "kind": "stepped-roof",
+            "stepIndex": 5,
+            "stepCount": 5,
+            "orientationQuarterTurns": 0,
+            "landingLength": 0,
+            "baseHeight": 0
+          }
+        },
+        {
+          "id": "roof-01-step-07",
+          "primitive": "box",
+          "size": [
+            134.3851310134421,
+            15.548692844530489,
+            31.097385689060978
+          ],
+          "transform": {
+            "position": [
+              -192.80743449327895,
+              80.17295073436668,
+              126.4917121731249
+            ],
+            "rotationDegrees": [
+              0,
+              0,
+              0
+            ]
+          },
+          "module": {
+            "id": "roof-01",
+            "kind": "stepped-roof",
+            "stepIndex": 6,
+            "stepCount": 5,
+            "orientationQuarterTurns": 0,
+            "landingLength": 0,
+            "baseHeight": 0
+          }
+        },
+        {
+          "id": "roof-01-step-08",
+          "primitive": "box",
+          "size": [
+            134.3851310134421,
+            15.548692844530489,
+            46.646078533591464
+          ],
+          "transform": {
+            "position": [
+              -192.80743449327895,
+              64.62425788983617,
+              134.26605859539012
+            ],
+            "rotationDegrees": [
+              0,
+              0,
+              0
+            ]
+          },
+          "module": {
+            "id": "roof-01",
+            "kind": "stepped-roof",
+            "stepIndex": 7,
+            "stepCount": 5,
+            "orientationQuarterTurns": 0,
+            "landingLength": 0,
+            "baseHeight": 0
+          }
+        },
+        {
+          "id": "roof-01-step-09",
+          "primitive": "box",
+          "size": [
+            134.3851310134421,
+            15.548692844530489,
+            62.194771378121956
+          ],
+          "transform": {
+            "position": [
+              -192.80743449327895,
+              49.075565045305694,
+              142.0404050176554
+            ],
+            "rotationDegrees": [
+              0,
+              0,
+              0
+            ]
+          },
+          "module": {
+            "id": "roof-01",
+            "kind": "stepped-roof",
+            "stepIndex": 8,
+            "stepCount": 5,
+            "orientationQuarterTurns": 0,
+            "landingLength": 0,
+            "baseHeight": 0
+          }
+        },
+        {
+          "id": "roof-01-step-10",
+          "primitive": "box",
+          "size": [
+            134.3851310134421,
+            15.548692844530489,
+            77.74346422265245
+          ],
+          "transform": {
+            "position": [
+              -192.80743449327895,
+              33.52687220077521,
+              149.81475143992063
+            ],
+            "rotationDegrees": [
+              0,
+              0,
+              0
+            ]
+          },
+          "module": {
+            "id": "roof-01",
+            "kind": "stepped-roof",
+            "stepIndex": 9,
+            "stepCount": 5,
+            "orientationQuarterTurns": 0,
+            "landingLength": 0,
+            "baseHeight": 0
+          }
+        },
+        {
+          "id": "stair-01-step-01",
+          "primitive": "box",
+          "size": [
+            134.3851310134421,
+            19.28973172441753,
+            19.28973172441753
+          ],
+          "transform": {
+            "position": [
+              -192.80743449327895,
+              -138.7947312040214,
+              9.644865862208764
+            ],
+            "rotationDegrees": [
+              0,
+              0,
+              0
+            ]
+          },
+          "module": {
+            "id": "stair-01",
+            "kind": "stair",
+            "stepIndex": 0,
+            "stepCount": 5,
+            "orientationQuarterTurns": 0,
+            "landingLength": 0,
+            "baseHeight": 0
+          }
+        },
+        {
+          "id": "stair-01-step-02",
+          "primitive": "box",
+          "size": [
+            134.3851310134421,
+            19.28973172441753,
+            38.57946344883506
+          ],
+          "transform": {
+            "position": [
+              -192.80743449327895,
+              -119.50499947960384,
+              19.28973172441753
+            ],
+            "rotationDegrees": [
+              0,
+              0,
+              0
+            ]
+          },
+          "module": {
+            "id": "stair-01",
+            "kind": "stair",
+            "stepIndex": 1,
+            "stepCount": 5,
+            "orientationQuarterTurns": 0,
+            "landingLength": 0,
+            "baseHeight": 0
+          }
+        },
+        {
+          "id": "stair-01-step-03",
+          "primitive": "box",
+          "size": [
+            134.3851310134421,
+            19.28973172441753,
+            57.869195173252585
+          ],
+          "transform": {
+            "position": [
+              -192.80743449327895,
+              -100.21526775518632,
+              28.934597586626293
+            ],
+            "rotationDegrees": [
+              0,
+              0,
+              0
+            ]
+          },
+          "module": {
+            "id": "stair-01",
+            "kind": "stair",
+            "stepIndex": 2,
+            "stepCount": 5,
+            "orientationQuarterTurns": 0,
+            "landingLength": 0,
+            "baseHeight": 0
+          }
+        },
+        {
+          "id": "stair-01-step-04",
+          "primitive": "box",
+          "size": [
+            134.3851310134421,
+            19.28973172441753,
+            77.15892689767011
+          ],
+          "transform": {
+            "position": [
+              -192.80743449327895,
+              -80.92553603076878,
+              38.57946344883506
+            ],
+            "rotationDegrees": [
+              0,
+              0,
+              0
+            ]
+          },
+          "module": {
+            "id": "stair-01",
+            "kind": "stair",
+            "stepIndex": 3,
+            "stepCount": 5,
+            "orientationQuarterTurns": 0,
+            "landingLength": 0,
+            "baseHeight": 0
+          }
+        },
+        {
+          "id": "stair-01-step-05",
+          "primitive": "box",
+          "size": [
+            134.3851310134421,
+            19.28973172441753,
+            96.44865862208763
+          ],
+          "transform": {
+            "position": [
+              -192.80743449327895,
+              -61.63580430635126,
+              48.22432931104382
+            ],
+            "rotationDegrees": [
+              0,
+              0,
+              0
+            ]
+          },
+          "module": {
+            "id": "stair-01",
+            "kind": "stair",
+            "stepIndex": 4,
+            "stepCount": 5,
+            "orientationQuarterTurns": 0,
+            "landingLength": 0,
+            "baseHeight": 0
+          }
+        }
+      ],
+      "cuts": [
+        {
+          "id": "Arch 01",
+          "primitive": "arch-cut",
+          "plane": "YZ",
+          "target": "auto",
+          "size": [
+            48.49494844298008,
+            102.87856919689347
+          ],
+          "rise": 24.24747422149004,
+          "transform": {
+            "position": [
+              -165.69464490284764,
+              25.75252577850995,
+              51.43928459844673
+            ]
+          }
+        },
+        {
+          "id": "Window 01:bottom-left",
+          "primitive": "rectangle-cut",
+          "plane": "YZ",
+          "target": "auto",
+          "size": [
+            10.43623711074502,
+            21.46017806930103
+          ],
+          "transform": {
+            "position": [
+              -125.6148689865579,
+              18.84690722313744,
+              124.75383656120744
+            ]
+          }
+        },
+        {
+          "id": "Window 01:bottom-right",
+          "primitive": "rectangle-cut",
+          "plane": "YZ",
+          "target": "auto",
+          "size": [
+            10.43623711074502,
+            21.46017806930103
+          ],
+          "transform": {
+            "position": [
+              -125.6148689865579,
+              32.65814433388246,
+              124.75383656120744
+            ]
+          }
+        },
+        {
+          "id": "Window 01:top-left",
+          "primitive": "rectangle-cut",
+          "plane": "YZ",
+          "target": "auto",
+          "size": [
+            10.43623711074502,
+            21.46017806930103
+          ],
+          "transform": {
+            "position": [
+              -125.6148689865579,
+              18.84690722313744,
+              149.58901463050847
+            ]
+          }
+        },
+        {
+          "id": "Window 01:top-right",
+          "primitive": "rectangle-cut",
+          "plane": "YZ",
+          "target": "auto",
+          "size": [
+            10.43623711074502,
+            21.46017806930103
+          ],
+          "transform": {
+            "position": [
+              -125.6148689865579,
+              32.65814433388246,
+              149.58901463050847
+            ]
+          }
+        },
+        {
+          "id": "Arch 02",
+          "primitive": "arch-cut",
+          "plane": "YZ",
+          "target": "auto",
+          "size": [
+            72.74242266447011,
+            102.87856919689347
+          ],
+          "rise": 36.371211332235056,
+          "transform": {
+            "position": [
+              -125.6148689865579,
+              25.752525778509945,
+              51.43928459844673
+            ]
+          }
+        }
+      ],
+      "engine": {
+        "axisOrder": "XZ",
+        "baseX": -260,
+        "baseZ": 0,
+        "paperCenterY": 50,
+        "inputScale": 0.4330347938134548,
+        "foldAngleDegrees": 90,
+        "angularToleranceDegrees": 5,
+        "minimumArea": 0
+      }
+    },
+    "engineResult": {
+      "sourceBreps": 2,
+      "finalBreps": 1,
+      "panels": 15,
+      "xPanels": 1,
+      "zPanels": 14,
+      "hinges": 29,
+      "flattenedPanels": 15,
+      "posedPanels": 15,
+      "flat": true,
+      "flatClosed": true,
+      "poseClosed": true,
+      "maxFlatnessError": 1.4210854715202004e-14,
+      "maxClosureError": 0,
+      "inputScale": 0.4330347938134548,
+      "timingMs": {
+        "sourcePreparation": 56.676583999433205,
+        "preflight": 0.060166999901412055,
+        "finalPipeline": 1713.342917000773,
+        "engineCoreTotal": 1770.5529590002698,
+        "preflightSkipped": true
+      },
+      "paper": {
+        "format": "A4",
+        "width": 297,
+        "height": 210,
+        "foldDimension": "long"
+      },
+      "diagnostics": [
+        "pass_1_x_projection: previous input was already contained in the new directional mass union; coincident cumulative union was skipped.",
+        "pass_1_x_projection: Boolean Union produced 2 disconnected solids.",
+        "pass_2_z_projection: merged coplanar projection faces before cumulative union in result 0."
+      ],
+      "report": "axis_order=XZ\npass_1_x_projection: faces=2, masses=2, carried=2, union_breps=2\npass_2_z_projection: faces=14, masses=14, carried=2, union_breps=1\nX+ check=OK, added_volume=0, offending_faces=0\nZ+ check=OK, added_volume=0, offending_faces=0\nundercut_check_x: previous input was already contained in the new directional mass union; coincident cumulative union was skipped.\nundercut_check_z: merged coplanar projection faces before cumulative union in result 0.\nundercut_check_z: previous input was already contained in the new directional mass union; coincident cumulative union was skipped.\npanels=15, x_panels=1, z_panels=14\nhinges=29, front=1, internal=14, back=14\nflattened_panels=15, flat=True, closed=True, max_flatness_error=1.42108547e-14, max_closure_error=7.62799976e-14\npose_angle=90, posed_panels=15, closed=True, max_closure_error=0\npass_1_x_projection: previous input was already contained in the new directional mass union; coincident cumulative union was skipped.\npass_1_x_projection: Boolean Union produced 2 disconnected solids.\npass_2_z_projection: merged coplanar projection faces before cumulative union in result 0.",
+      "posedPaperMeshes": [
+        {
+          "id": "host-sheet-front",
+          "positions": [
+            0,
+            -105,
+            0,
+            0,
+            105,
+            0,
+            148.5,
+            -105,
+            0,
+            148.5,
+            105,
+            0,
+            7.646518780570627e-15,
+            23.165624618530273,
+            0,
+            58.19343566894531,
+            23.165624618530273,
+            0,
+            58.19343566894531,
+            -85.9312515258789,
+            0,
+            -1.3072012988387966e-14,
+            -85.9312515258789,
+            0
+          ],
+          "indices": [
+            6,
+            7,
+            0,
+            5,
+            1,
+            4,
+            5,
+            6,
+            2,
+            0,
+            2,
+            6,
+            1,
+            5,
+            3,
+            2,
+            3,
+            5
+          ]
+        },
+        {
+          "id": "host-sheet-back",
+          "positions": [
+            0,
+            -105,
+            148.5,
+            0,
+            105,
+            148.5,
+            0,
+            -105,
+            0,
+            0,
+            105,
+            0,
+            0,
+            -85.9312515258789,
+            1.3072012988387966e-14,
+            0,
+            -85.9312515258789,
+            8.353124618530273,
+            0,
+            -77.578125,
+            8.353124618530273,
+            0,
+            -77.578125,
+            16.706249237060547,
+            0,
+            -69.2249984741211,
+            16.706249237060547,
+            0,
+            -69.2249984741211,
+            25.059375762939453,
+            0,
+            -60.87187576293945,
+            25.059375762939453,
+            0,
+            -60.87187576293945,
+            33.412498474121094,
+            0,
+            -52.51874923706055,
+            33.412498474121094,
+            0,
+            -52.51874923706055,
+            41.765625,
+            0,
+            -44.165626525878906,
+            41.765625,
+            0,
+            -44.165626525878906,
+            54.77531433105469,
+            0,
+            -37.432498931884766,
+            54.77531433105469,
+            0,
+            -37.432498931884766,
+            61.50843811035156,
+            0,
+            -30.69937515258789,
+            61.50843811035156,
+            0,
+            -30.69937515258789,
+            68.24156188964844,
+            0,
+            -23.966249465942383,
+            68.24156188964844,
+            0,
+            -23.966249465942383,
+            74.97468566894531,
+            0,
+            -17.233125686645508,
+            74.97468566894531,
+            0,
+            -17.233125686645508,
+            81.70780944824219,
+            0,
+            -3.7668750286102295,
+            81.70780944824219,
+            0,
+            -3.7668750286102295,
+            74.97468566894531,
+            0,
+            2.966249942779541,
+            74.97468566894531,
+            0,
+            2.966249942779541,
+            68.24156188964844,
+            0,
+            9.69937515258789,
+            68.24156188964844,
+            0,
+            9.69937515258789,
+            61.50843811035156,
+            0,
+            16.4325008392334,
+            61.50843811035156,
+            0,
+            16.4325008392334,
+            54.77531433105469,
+            0,
+            23.165624618530273,
+            54.77531433105469,
+            0,
+            23.165624618530273,
+            -7.646518780570627e-15
+          ],
+          "indices": [
+            21,
+            0,
+            19,
+            17,
+            19,
+            0,
+            23,
+            21,
+            22,
+            0,
+            21,
+            23,
+            20,
+            21,
+            19,
+            24,
+            0,
+            23,
+            0,
+            15,
+            17,
+            17,
+            18,
+            19,
+            15,
+            0,
+            11,
+            26,
+            24,
+            25,
+            28,
+            1,
+            26,
+            24,
+            26,
+            1,
+            24,
+            1,
+            0,
+            26,
+            27,
+            28,
+            30,
+            28,
+            29,
+            1,
+            28,
+            30,
+            32,
+            1,
+            30,
+            17,
+            15,
+            16,
+            9,
+            7,
+            8,
+            9,
+            10,
+            11,
+            2,
+            7,
+            9,
+            0,
+            9,
+            11,
+            4,
+            5,
+            2,
+            7,
+            2,
+            5,
+            7,
+            5,
+            6,
+            11,
+            13,
+            15,
+            30,
+            31,
+            32,
+            13,
+            11,
+            12,
+            33,
+            3,
+            32,
+            15,
+            13,
+            14,
+            1,
+            32,
+            3,
+            0,
+            2,
+            9
+          ]
+        }
+      ],
+      "posedSpine": {
+        "id": "host-sheet-spine",
+        "kind": "HOST_SPINE",
+        "foldSign": "CENTER",
+        "points": [
+          [
+            0,
+            -105,
+            0
+          ],
+          [
+            0,
+            105,
+            0
+          ]
+        ]
+      },
+      "posedPanelMeshes": [
+        {
+          "id": "panel_X+_4b117ce7f0",
+          "positions": [
+            58.19343566894531,
+            -3.7668750286102295,
+            74.97468566894531,
+            58.19343566894531,
+            -3.7668750286102295,
+            81.70780944824219,
+            58.19343566894531,
+            -17.233125686645508,
+            81.70780944824219,
+            58.19343566894531,
+            -17.233125686645508,
+            74.97468566894531,
+            58.19343566894531,
+            -23.966249465942383,
+            74.97468566894531,
+            58.19343566894531,
+            -23.966249465942383,
+            68.24156188964844,
+            58.19343566894531,
+            -30.69937515258789,
+            68.24156188964844,
+            58.19343566894531,
+            -30.69937515258789,
+            61.50843811035156,
+            58.19343566894531,
+            -37.432498931884766,
+            61.50843811035156,
+            58.19343566894531,
+            -37.432498931884766,
+            54.77531433105469,
+            58.19343566894531,
+            -44.165626525878906,
+            54.77531433105469,
+            58.19343566894531,
+            -44.165626525878906,
+            48.04218673706055,
+            58.19343566894531,
+            -44.165626525878906,
+            41.765625,
+            58.19343566894531,
+            -52.51874923706055,
+            41.765625,
+            58.19343566894531,
+            -52.51874923706055,
+            33.412498474121094,
+            58.19343566894531,
+            -60.87187576293945,
+            33.412498474121094,
+            58.19343566894531,
+            -60.87187576293945,
+            25.059375762939453,
+            58.19343566894531,
+            -69.2249984741211,
+            25.059375762939453,
+            58.19343566894531,
+            -69.2249984741211,
+            16.706249237060547,
+            58.19343566894531,
+            -77.578125,
+            16.706249237060547,
+            58.19343566894531,
+            -77.578125,
+            8.353124618530273,
+            58.19343566894531,
+            -85.9312515258789,
+            8.353124618530273,
+            58.19343566894531,
+            -85.9312515258789,
+            5.546535385386568e-14,
+            58.19343566894531,
+            -44.165626525878906,
+            2.288355221730532e-14,
+            58.19343566894531,
+            -26.25,
+            8.825196466894034e-15,
+            58.19343566894531,
+            -26.25,
+            28.799999237060547,
+            58.19343566894531,
+            -25.987058639526367,
+            31.665918350219727,
+            58.19343566894531,
+            -25.64203453063965,
+            33.13374328613281,
+            58.19343566894531,
+            -25.1441650390625,
+            34.59749221801758,
+            58.19343566894531,
+            -24.4904727935791,
+            36.03388977050781,
+            58.19343566894531,
+            -23.682680130004883,
+            37.41855239868164,
+            58.19343566894531,
+            -22.727561950683594,
+            38.727195739746094,
+            58.19343566894531,
+            -21.636932373046875,
+            39.93693161010742,
+            58.19343566894531,
+            -20.427194595336914,
+            41.02756118774414,
+            58.19343566894531,
+            -19.118553161621094,
+            41.9826774597168,
+            58.19343566894531,
+            -17.733890533447266,
+            42.79047393798828,
+            58.19343566894531,
+            -16.2974910736084,
+            43.44416427612305,
+            58.19343566894531,
+            -14.833742141723633,
+            43.94203186035156,
+            58.19343566894531,
+            -13.365918159484863,
+            44.28705978393555,
+            58.19343566894531,
+            -10.5,
+            44.54999923706055,
+            58.19343566894531,
+            -7.634081840515137,
+            44.28705978393555,
+            58.19343566894531,
+            -6.166258335113525,
+            43.94203186035156,
+            58.19343566894531,
+            -4.702508449554443,
+            43.44416427612305,
+            58.19343566894531,
+            -3.2661101818084717,
+            42.79047393798828,
+            58.19343566894531,
+            -1.881446361541748,
+            41.9826774597168,
+            58.19343566894531,
+            -0.5728045105934143,
+            41.02756118774414,
+            58.19343566894531,
+            0.6369317770004272,
+            39.93693161010742,
+            58.19343566894531,
+            1.727562665939331,
+            38.727195739746094,
+            58.19343566894531,
+            2.6826794147491455,
+            37.41855239868164,
+            58.19343566894531,
+            3.4904730319976807,
+            36.03388977050781,
+            58.19343566894531,
+            4.144165515899658,
+            34.59749221801758,
+            58.19343566894531,
+            4.642033576965332,
+            33.13374328613281,
+            58.19343566894531,
+            4.987059593200684,
+            31.665918350219727,
+            58.19343566894531,
+            5.25,
+            28.799999237060547,
+            58.19343566894531,
+            5.25,
+            -8.707347925909596e-15,
+            58.19343566894531,
+            23.165624618530273,
+            -2.964226019047493e-14,
+            58.19343566894531,
+            23.165624618530273,
+            48.04218673706055,
+            58.19343566894531,
+            23.165624618530273,
+            54.77531433105469,
+            58.19343566894531,
+            16.4325008392334,
+            54.77531433105469,
+            58.19343566894531,
+            16.4325008392334,
+            61.50843811035156,
+            58.19343566894531,
+            9.69937515258789,
+            61.50843811035156,
+            58.19343566894531,
+            9.69937515258789,
+            68.24156188964844,
+            58.19343566894531,
+            2.966249942779541,
+            68.24156188964844,
+            58.19343566894531,
+            2.966249942779541,
+            74.97468566894531,
+            58.19343566894531,
+            -15.75,
+            49.376251220703125,
+            58.19343566894531,
+            -15.75,
+            58.669254302978516,
+            58.19343566894531,
+            -11.230746269226074,
+            58.669254302978516,
+            58.19343566894531,
+            -11.230746269226074,
+            49.376251220703125,
+            58.19343566894531,
+            -5.25,
+            58.669254302978516,
+            58.19343566894531,
+            -5.25,
+            49.376251220703125,
+            58.19343566894531,
+            -9.769253730773926,
+            49.376251220703125,
+            58.19343566894531,
+            -9.769253730773926,
+            58.669254302978516,
+            58.19343566894531,
+            -15.75,
+            60.13074493408203,
+            58.19343566894531,
+            -15.75,
+            69.42375183105469,
+            58.19343566894531,
+            -11.230746269226074,
+            69.42375183105469,
+            58.19343566894531,
+            -11.230746269226074,
+            60.13074493408203,
+            58.19343566894531,
+            -5.25,
+            69.42375183105469,
+            58.19343566894531,
+            -5.25,
+            60.13074493408203,
+            58.19343566894531,
+            -9.769253730773926,
+            60.13074493408203,
+            58.19343566894531,
+            -9.769253730773926,
+            69.42375183105469
+          ],
+          "indices": [
+            20,
+            21,
+            22,
+            18,
+            20,
+            23,
+            22,
+            23,
+            20,
+            16,
+            18,
+            23,
+            18,
+            19,
+            20,
+            15,
+            16,
+            14,
+            16,
+            25,
+            14,
+            17,
+            18,
+            16,
+            25,
+            16,
+            23,
+            23,
+            24,
+            25,
+            27,
+            12,
+            26,
+            12,
+            14,
+            26,
+            14,
+            25,
+            26,
+            29,
+            12,
+            28,
+            32,
+            12,
+            31,
+            31,
+            12,
+            30,
+            30,
+            12,
+            29,
+            28,
+            12,
+            27,
+            32,
+            33,
+            9,
+            14,
+            12,
+            13,
+            10,
+            11,
+            9,
+            32,
+            9,
+            11,
+            7,
+            9,
+            64,
+            9,
+            7,
+            8,
+            7,
+            5,
+            6,
+            3,
+            4,
+            5,
+            72,
+            5,
+            7,
+            12,
+            32,
+            11,
+            64,
+            34,
+            35,
+            64,
+            36,
+            37,
+            35,
+            36,
+            64,
+            7,
+            64,
+            65,
+            3,
+            1,
+            2,
+            5,
+            73,
+            3,
+            65,
+            66,
+            72,
+            5,
+            72,
+            73,
+            7,
+            65,
+            72,
+            73,
+            74,
+            3,
+            64,
+            37,
+            38,
+            34,
+            64,
+            9,
+            33,
+            34,
+            9,
+            42,
+            69,
+            41,
+            44,
+            45,
+            58,
+            43,
+            44,
+            69,
+            42,
+            43,
+            69,
+            39,
+            67,
+            38,
+            40,
+            69,
+            70,
+            39,
+            40,
+            70,
+            40,
+            41,
+            69,
+            70,
+            67,
+            39,
+            46,
+            58,
+            45,
+            52,
+            56,
+            51,
+            53,
+            54,
+            55,
+            56,
+            52,
+            53,
+            53,
+            55,
+            56,
+            56,
+            47,
+            48,
+            56,
+            49,
+            50,
+            51,
+            56,
+            50,
+            48,
+            49,
+            56,
+            46,
+            47,
+            56,
+            56,
+            58,
+            46,
+            71,
+            66,
+            67,
+            70,
+            71,
+            67,
+            60,
+            68,
+            69,
+            78,
+            66,
+            71,
+            71,
+            68,
+            77,
+            71,
+            77,
+            78,
+            75,
+            78,
+            79,
+            75,
+            79,
+            74,
+            78,
+            75,
+            66,
+            0,
+            74,
+            79,
+            77,
+            68,
+            60,
+            75,
+            72,
+            66,
+            62,
+            60,
+            61,
+            44,
+            58,
+            69,
+            60,
+            58,
+            59,
+            62,
+            77,
+            60,
+            0,
+            1,
+            3,
+            62,
+            0,
+            76,
+            62,
+            63,
+            0,
+            76,
+            77,
+            62,
+            76,
+            0,
+            79,
+            58,
+            60,
+            69,
+            58,
+            56,
+            57,
+            74,
+            0,
+            3,
+            64,
+            38,
+            67
+          ],
+          "sourceIds": [
+            "roof-01-step-01",
+            "roof-01-step-02",
+            "roof-01-step-03",
+            "roof-01-step-04",
+            "roof-01-step-05",
+            "roof-01-step-06",
+            "roof-01-step-07",
+            "roof-01-step-08",
+            "roof-01-step-09",
+            "roof-01-step-10",
+            "stair-01-step-01",
+            "stair-01-step-02",
+            "stair-01-step-03",
+            "stair-01-step-04",
+            "stair-01-step-05"
+          ]
+        },
+        {
+          "id": "panel_Z+_74433f8dc0",
+          "positions": [
+            7.105427357601002e-15,
+            -77.578125,
+            8.353124618530273,
+            58.19343566894531,
+            -77.578125,
+            8.353124618530273,
+            7.105427357601002e-15,
+            -85.9312515258789,
+            8.353124618530273,
+            58.19343566894531,
+            -85.9312515258789,
+            8.353124618530273
+          ],
+          "indices": [
+            3,
+            1,
+            0,
+            3,
+            0,
+            2
+          ],
+          "sourceIds": [
+            "stair-01-step-01"
+          ]
+        },
+        {
+          "id": "panel_Z+_e8d04128d9",
+          "positions": [
+            7.105427357601002e-15,
+            -69.2249984741211,
+            16.706249237060547,
+            58.19343566894531,
+            -69.2249984741211,
+            16.706249237060547,
+            7.105427357601002e-15,
+            -77.578125,
+            16.706249237060547,
+            58.19343566894531,
+            -77.578125,
+            16.706249237060547
+          ],
+          "indices": [
+            3,
+            1,
+            0,
+            3,
+            0,
+            2
+          ],
+          "sourceIds": [
+            "stair-01-step-02"
+          ]
+        },
+        {
+          "id": "panel_Z+_76bffd4ebc",
+          "positions": [
+            7.105427357601002e-15,
+            -60.87187576293945,
+            25.059375762939453,
+            58.19343566894531,
+            -60.87187576293945,
+            25.059375762939453,
+            7.105427357601002e-15,
+            -69.2249984741211,
+            25.059375762939453,
+            58.19343566894531,
+            -69.2249984741211,
+            25.059375762939453
+          ],
+          "indices": [
+            3,
+            1,
+            0,
+            3,
+            0,
+            2
+          ],
+          "sourceIds": [
+            "stair-01-step-03"
+          ]
+        },
+        {
+          "id": "panel_Z+_443246a65f",
+          "positions": [
+            7.105427357601002e-15,
+            -52.51874923706055,
+            33.412498474121094,
+            58.19343566894531,
+            -52.51874923706055,
+            33.412498474121094,
+            7.105427357601002e-15,
+            -60.87187576293945,
+            33.412498474121094,
+            58.19343566894531,
+            -60.87187576293945,
+            33.412498474121094
+          ],
+          "indices": [
+            3,
+            1,
+            0,
+            3,
+            0,
+            2
+          ],
+          "sourceIds": [
+            "stair-01-step-04"
+          ]
+        },
+        {
+          "id": "panel_Z+_0073d7a3fd",
+          "positions": [
+            7.105427357601002e-15,
+            -44.165626525878906,
+            41.765625,
+            58.19343566894531,
+            -44.165626525878906,
+            41.765625,
+            7.105427357601002e-15,
+            -52.51874923706055,
+            41.765625,
+            58.19343566894531,
+            -52.51874923706055,
+            41.765625
+          ],
+          "indices": [
+            3,
+            1,
+            0,
+            3,
+            0,
+            2
+          ],
+          "sourceIds": [
+            "stair-01-step-05"
+          ]
+        },
+        {
+          "id": "panel_Z+_8073d902ad",
+          "positions": [
+            0,
+            -37.432498931884766,
+            54.77531433105469,
+            58.19343566894531,
+            -37.432498931884766,
+            54.77531433105469,
+            0,
+            -44.165626525878906,
+            54.77531433105469,
+            58.19343566894531,
+            -44.165626525878906,
+            54.77531433105469
+          ],
+          "indices": [
+            3,
+            1,
+            0,
+            3,
+            0,
+            2
+          ],
+          "sourceIds": [
+            "roof-01-step-01"
+          ]
+        },
+        {
+          "id": "panel_Z+_2d05a75ffb",
+          "positions": [
+            0,
+            23.165624618530273,
+            54.77531433105469,
+            58.19343566894531,
+            23.165624618530273,
+            54.77531433105469,
+            0,
+            16.4325008392334,
+            54.77531433105469,
+            58.19343566894531,
+            16.4325008392334,
+            54.77531433105469
+          ],
+          "indices": [
+            3,
+            1,
+            0,
+            3,
+            0,
+            2
+          ],
+          "sourceIds": [
+            "roof-01-step-06"
+          ]
+        },
+        {
+          "id": "panel_Z+_a2601dabe9",
+          "positions": [
+            0,
+            -30.69937515258789,
+            61.50843811035156,
+            58.19343566894531,
+            -30.69937515258789,
+            61.50843811035156,
+            0,
+            -37.432498931884766,
+            61.50843811035156,
+            58.19343566894531,
+            -37.432498931884766,
+            61.50843811035156
+          ],
+          "indices": [
+            3,
+            1,
+            0,
+            3,
+            0,
+            2
+          ],
+          "sourceIds": [
+            "roof-01-step-02"
+          ]
+        },
+        {
+          "id": "panel_Z+_60c48381cc",
+          "positions": [
+            0,
+            16.4325008392334,
+            61.50843811035156,
+            58.19343566894531,
+            16.4325008392334,
+            61.50843811035156,
+            0,
+            9.69937515258789,
+            61.50843811035156,
+            58.19343566894531,
+            9.69937515258789,
+            61.50843811035156
+          ],
+          "indices": [
+            3,
+            1,
+            0,
+            3,
+            0,
+            2
+          ],
+          "sourceIds": [
+            "roof-01-step-07"
+          ]
+        },
+        {
+          "id": "panel_Z+_2aa5cab1c1",
+          "positions": [
+            0,
+            -23.966249465942383,
+            68.24156188964844,
+            58.19343566894531,
+            -23.966249465942383,
+            68.24156188964844,
+            0,
+            -30.69937515258789,
+            68.24156188964844,
+            58.19343566894531,
+            -30.69937515258789,
+            68.24156188964844
+          ],
+          "indices": [
+            3,
+            1,
+            0,
+            3,
+            0,
+            2
+          ],
+          "sourceIds": [
+            "roof-01-step-03"
+          ]
+        },
+        {
+          "id": "panel_Z+_b23ba874af",
+          "positions": [
+            0,
+            9.69937515258789,
+            68.24156188964844,
+            58.19343566894531,
+            9.69937515258789,
+            68.24156188964844,
+            0,
+            2.966249942779541,
+            68.24156188964844,
+            58.19343566894531,
+            2.966249942779541,
+            68.24156188964844
+          ],
+          "indices": [
+            3,
+            1,
+            0,
+            3,
+            0,
+            2
+          ],
+          "sourceIds": [
+            "roof-01-step-08"
+          ]
+        },
+        {
+          "id": "panel_Z+_87ac415df4",
+          "positions": [
+            0,
+            -17.233125686645508,
+            74.97468566894531,
+            58.19343566894531,
+            -17.233125686645508,
+            74.97468566894531,
+            0,
+            -23.966249465942383,
+            74.97468566894531,
+            58.19343566894531,
+            -23.966249465942383,
+            74.97468566894531
+          ],
+          "indices": [
+            3,
+            1,
+            0,
+            3,
+            0,
+            2
+          ],
+          "sourceIds": [
+            "roof-01-step-04"
+          ]
+        },
+        {
+          "id": "panel_Z+_99b54e11ad",
+          "positions": [
+            0,
+            2.966249942779541,
+            74.97468566894531,
+            58.19343566894531,
+            2.966249942779541,
+            74.97468566894531,
+            0,
+            -3.7668750286102295,
+            74.97468566894531,
+            58.19343566894531,
+            -3.7668750286102295,
+            74.97468566894531
+          ],
+          "indices": [
+            3,
+            1,
+            0,
+            3,
+            0,
+            2
+          ],
+          "sourceIds": [
+            "roof-01-step-09"
+          ]
+        },
+        {
+          "id": "panel_Z+_510f5911e8",
+          "positions": [
+            0,
+            -3.7668750286102295,
+            81.70780944824219,
+            58.19343566894531,
+            -3.7668750286102295,
+            81.70780944824219,
+            0,
+            -17.233125686645508,
+            81.70780944824219,
+            58.19343566894531,
+            -17.233125686645508,
+            81.70780944824219
+          ],
+          "indices": [
+            3,
+            1,
+            0,
+            3,
+            0,
+            2
+          ],
+          "sourceIds": [
+            "roof-01-step-05",
+            "roof-01-step-10"
+          ]
+        }
+      ],
+      "posedHinges": [
+        {
+          "id": "hinge_1dca3fa678",
+          "kind": "FRONT_BASE",
+          "foldSign": "INWARD",
+          "points": [
+            [
+              58.19343750000001,
+              -85.93125000000002,
+              -1.7763568394002505e-15
+            ],
+            [
+              58.19343750000001,
+              23.165625000000002,
+              -1.4210854715202007e-14
+            ]
+          ]
+        },
+        {
+          "id": "hinge_9fc2d90f8b",
+          "kind": "INTERNAL_XZ",
+          "foldSign": "OUTWARD",
+          "points": [
+            [
+              58.19343750000001,
+              -85.93125000000002,
+              8.353125000000002
+            ],
+            [
+              58.19343750000001,
+              -77.57812500000001,
+              8.353125000000002
+            ]
+          ]
+        },
+        {
+          "id": "hinge_173f2e4e3d",
+          "kind": "INTERNAL_XZ",
+          "foldSign": "OUTWARD",
+          "points": [
+            [
+              58.19343750000001,
+              -77.57812500000001,
+              16.706250000000004
+            ],
+            [
+              58.19343750000001,
+              -69.22500000000001,
+              16.706250000000004
+            ]
+          ]
+        },
+        {
+          "id": "hinge_7bd9713d14",
+          "kind": "INTERNAL_XZ",
+          "foldSign": "OUTWARD",
+          "points": [
+            [
+              58.19343750000001,
+              -69.22500000000001,
+              25.059375000000006
+            ],
+            [
+              58.19343750000001,
+              -60.871875,
+              25.059375000000003
+            ]
+          ]
+        },
+        {
+          "id": "hinge_b89cdcc142",
+          "kind": "INTERNAL_XZ",
+          "foldSign": "OUTWARD",
+          "points": [
+            [
+              58.19343750000001,
+              -60.871875,
+              33.41250000000001
+            ],
+            [
+              58.19343750000001,
+              -52.518750000000004,
+              33.41250000000001
+            ]
+          ]
+        },
+        {
+          "id": "hinge_ee995ae663",
+          "kind": "INTERNAL_XZ",
+          "foldSign": "OUTWARD",
+          "points": [
+            [
+              58.19343750000001,
+              -52.518750000000004,
+              41.76562500000001
+            ],
+            [
+              58.19343750000001,
+              -44.165625000000006,
+              41.76562500000001
+            ]
+          ]
+        },
+        {
+          "id": "hinge_4a0812fe80",
+          "kind": "INTERNAL_XZ",
+          "foldSign": "OUTWARD",
+          "points": [
+            [
+              58.19343750000001,
+              -44.165625000000006,
+              54.7753125
+            ],
+            [
+              58.19343750000001,
+              -37.432500000000005,
+              54.7753125
+            ]
+          ]
+        },
+        {
+          "id": "hinge_db1bab4352",
+          "kind": "INTERNAL_XZ",
+          "foldSign": "OUTWARD",
+          "points": [
+            [
+              58.19343750000001,
+              -37.432500000000005,
+              61.50843750000001
+            ],
+            [
+              58.19343750000001,
+              -30.699375000000003,
+              61.50843750000001
+            ]
+          ]
+        },
+        {
+          "id": "hinge_0dbd771848",
+          "kind": "INTERNAL_XZ",
+          "foldSign": "OUTWARD",
+          "points": [
+            [
+              58.19343750000001,
+              -30.699375000000003,
+              68.24156249999999
+            ],
+            [
+              58.19343750000001,
+              -23.966250000000006,
+              68.24156249999999
+            ]
+          ]
+        },
+        {
+          "id": "hinge_457582605d",
+          "kind": "INTERNAL_XZ",
+          "foldSign": "OUTWARD",
+          "points": [
+            [
+              58.19343750000001,
+              -23.966250000000006,
+              74.97468750000002
+            ],
+            [
+              58.19343750000001,
+              -17.233125000000005,
+              74.97468750000002
+            ]
+          ]
+        },
+        {
+          "id": "hinge_b39e1c3269",
+          "kind": "INTERNAL_XZ",
+          "foldSign": "OUTWARD",
+          "points": [
+            [
+              58.19343750000001,
+              -17.233125000000005,
+              81.7078125
+            ],
+            [
+              58.19343750000001,
+              -3.7668749999999966,
+              81.7078125
+            ]
+          ]
+        },
+        {
+          "id": "hinge_87359cfd27",
+          "kind": "INTERNAL_XZ",
+          "foldSign": "OUTWARD",
+          "points": [
+            [
+              58.19343750000001,
+              -3.7668749999999953,
+              74.97468750000002
+            ],
+            [
+              58.19343750000001,
+              2.966250000000002,
+              74.97468750000002
+            ]
+          ]
+        },
+        {
+          "id": "hinge_100628ac19",
+          "kind": "INTERNAL_XZ",
+          "foldSign": "OUTWARD",
+          "points": [
+            [
+              58.19343750000001,
+              2.966250000000002,
+              68.24156249999999
+            ],
+            [
+              58.19343750000001,
+              9.699374999999995,
+              68.24156249999999
+            ]
+          ]
+        },
+        {
+          "id": "hinge_20aaf89aaa",
+          "kind": "INTERNAL_XZ",
+          "foldSign": "OUTWARD",
+          "points": [
+            [
+              58.19343750000001,
+              9.699374999999991,
+              61.5084375
+            ],
+            [
+              58.19343750000001,
+              16.4325,
+              61.50843750000001
+            ]
+          ]
+        },
+        {
+          "id": "hinge_143db62d3e",
+          "kind": "INTERNAL_XZ",
+          "foldSign": "OUTWARD",
+          "points": [
+            [
+              58.19343750000001,
+              16.432499999999997,
+              54.7753125
+            ],
+            [
+              58.19343750000001,
+              23.165625,
+              54.7753125
+            ]
+          ]
+        },
+        {
+          "id": "hinge_5fb37b053e",
+          "kind": "BACK_BASE",
+          "foldSign": "INWARD",
+          "points": [
+            [
+              7.105427357601002e-15,
+              -85.93125000000002,
+              8.353125000000002
+            ],
+            [
+              7.61538625886423e-15,
+              -77.57812500000001,
+              8.353125
+            ]
+          ]
+        },
+        {
+          "id": "hinge_39c316d095",
+          "kind": "BACK_BASE",
+          "foldSign": "INWARD",
+          "points": [
+            [
+              7.105427357601002e-15,
+              -77.57812500000001,
+              16.70625
+            ],
+            [
+              7.105427357601002e-15,
+              -69.22500000000001,
+              16.70625
+            ]
+          ]
+        },
+        {
+          "id": "hinge_7dffd05e4b",
+          "kind": "BACK_BASE",
+          "foldSign": "INWARD",
+          "points": [
+            [
+              7.105427357601002e-15,
+              -69.22500000000001,
+              25.059375000000006
+            ],
+            [
+              8.125345160127462e-15,
+              -60.871875,
+              25.059375000000003
+            ]
+          ]
+        },
+        {
+          "id": "hinge_03869bca8f",
+          "kind": "BACK_BASE",
+          "foldSign": "INWARD",
+          "points": [
+            [
+              7.105427357601002e-15,
+              -60.871875,
+              33.4125
+            ],
+            [
+              8.12534516012746e-15,
+              -52.51875,
+              33.4125
+            ]
+          ]
+        },
+        {
+          "id": "hinge_930da0f9d7",
+          "kind": "BACK_BASE",
+          "foldSign": "INWARD",
+          "points": [
+            [
+              7.105427357601002e-15,
+              -52.51875,
+              41.765625
+            ],
+            [
+              -1.3595273430411845e-15,
+              -44.16562500000001,
+              41.76562499999999
+            ]
+          ]
+        },
+        {
+          "id": "hinge_8fcab883aa",
+          "kind": "BACK_BASE",
+          "foldSign": "INWARD",
+          "points": [
+            [
+              0,
+              -44.16562500000001,
+              54.775312500000005
+            ],
+            [
+              3.2005504766195405e-17,
+              -37.432500000000005,
+              54.7753125
+            ]
+          ]
+        },
+        {
+          "id": "hinge_f3aa08959c",
+          "kind": "BACK_BASE",
+          "foldSign": "INWARD",
+          "points": [
+            [
+              0,
+              -37.432500000000005,
+              61.50843750000001
+            ],
+            [
+              -8.766007892021091e-16,
+              -30.699375000000003,
+              61.50843750000001
+            ]
+          ]
+        },
+        {
+          "id": "hinge_8477291c0b",
+          "kind": "BACK_BASE",
+          "foldSign": "INWARD",
+          "points": [
+            [
+              0,
+              -30.699375,
+              68.2415625
+            ],
+            [
+              6.811396029390256e-16,
+              -23.966250000000006,
+              68.24156249999999
+            ]
+          ]
+        },
+        {
+          "id": "hinge_94abb33914",
+          "kind": "BACK_BASE",
+          "foldSign": "INWARD",
+          "points": [
+            [
+              0,
+              -23.966250000000006,
+              74.97468750000002
+            ],
+            [
+              -1.6442311240729594e-15,
+              -17.233125,
+              74.97468750000002
+            ]
+          ]
+        },
+        {
+          "id": "hinge_25b6e5a1fb",
+          "kind": "BACK_BASE",
+          "foldSign": "INWARD",
+          "points": [
+            [
+              0,
+              -17.233125,
+              81.70781250000002
+            ],
+            [
+              0,
+              -3.766874999999998,
+              81.70781250000002
+            ]
+          ]
+        },
+        {
+          "id": "hinge_6adec934ef",
+          "kind": "BACK_BASE",
+          "foldSign": "INWARD",
+          "points": [
+            [
+              -1.6442311240729572e-15,
+              -3.7668749999999966,
+              74.97468750000003
+            ],
+            [
+              0,
+              2.9662499999999965,
+              74.97468750000002
+            ]
+          ]
+        },
+        {
+          "id": "hinge_3f7439c249",
+          "kind": "BACK_BASE",
+          "foldSign": "INWARD",
+          "points": [
+            [
+              6.811396029390254e-16,
+              2.966249999999982,
+              68.2415625
+            ],
+            [
+              0,
+              9.699374999999996,
+              68.2415625
+            ]
+          ]
+        },
+        {
+          "id": "hinge_0f612968cd",
+          "kind": "BACK_BASE",
+          "foldSign": "INWARD",
+          "points": [
+            [
+              -8.766007892021082e-16,
+              9.699374999999993,
+              61.508437500000014
+            ],
+            [
+              0,
+              16.432500000000005,
+              61.50843750000001
+            ]
+          ]
+        },
+        {
+          "id": "hinge_421bb517b8",
+          "kind": "BACK_BASE",
+          "foldSign": "INWARD",
+          "points": [
+            [
+              3.200550476619516e-17,
+              16.432499999999994,
+              54.77531250000001
+            ],
+            [
+              0,
+              23.165624999999988,
+              54.7753125
+            ]
+          ]
+        }
+      ],
+      "template": {
+        "paperMeshes": [
+          {
+            "id": "host-sheet-flat",
+            "positions": [
+              -148.5,
+              -105,
+              0,
+              -148.5,
+              105,
+              0,
+              148.5,
+              -105,
+              0,
+              148.5,
+              105,
+              0,
+              58.19343566894531,
+              23.165624618530273,
+              0,
+              58.19343566894531,
+              -85.9312515258789,
+              0,
+              -8.353124618530273,
+              -85.9312515258789,
+              0,
+              -8.353124618530273,
+              -77.578125,
+              0,
+              -16.706249237060547,
+              -77.578125,
+              0,
+              -16.706249237060547,
+              -69.2249984741211,
+              0,
+              -25.059375762939453,
+              -69.2249984741211,
+              0,
+              -25.059375762939453,
+              -60.87187576293945,
+              0,
+              -33.412498474121094,
+              -60.87187576293945,
+              0,
+              -33.412498474121094,
+              -52.51874923706055,
+              0,
+              -41.765625,
+              -52.51874923706055,
+              0,
+              -41.765625,
+              -44.165626525878906,
+              0,
+              -54.77531433105469,
+              -44.165626525878906,
+              0,
+              -54.77531433105469,
+              -37.432498931884766,
+              0,
+              -61.50843811035156,
+              -37.432498931884766,
+              0,
+              -61.50843811035156,
+              -30.69937515258789,
+              0,
+              -68.24156188964844,
+              -30.69937515258789,
+              0,
+              -68.24156188964844,
+              -23.966249465942383,
+              0,
+              -74.97468566894531,
+              -23.966249465942383,
+              0,
+              -74.97468566894531,
+              -17.233125686645508,
+              0,
+              -81.70780944824219,
+              -17.233125686645508,
+              0,
+              -81.70780944824219,
+              -3.7668750286102295,
+              0,
+              -74.97468566894531,
+              -3.7668750286102295,
+              0,
+              -74.97468566894531,
+              2.966249942779541,
+              0,
+              -68.24156188964844,
+              2.966249942779541,
+              0,
+              -68.24156188964844,
+              9.69937515258789,
+              0,
+              -61.50843811035156,
+              9.69937515258789,
+              0,
+              -61.50843811035156,
+              16.4325008392334,
+              0,
+              -54.77531433105469,
+              16.4325008392334,
+              0,
+              -54.77531433105469,
+              23.165624618530273,
+              0
+            ],
+            "indices": [
+              24,
+              0,
+              22,
+              20,
+              22,
+              0,
+              22,
+              23,
+              24,
+              25,
+              0,
+              24,
+              19,
+              20,
+              18,
+              0,
+              18,
+              20,
+              22,
+              20,
+              21,
+              18,
+              0,
+              16,
+              27,
+              25,
+              26,
+              29,
+              1,
+              27,
+              25,
+              27,
+              1,
+              0,
+              25,
+              1,
+              29,
+              30,
+              31,
+              33,
+              1,
+              31,
+              1,
+              29,
+              31,
+              27,
+              28,
+              29,
+              32,
+              33,
+              31,
+              10,
+              8,
+              9,
+              10,
+              11,
+              12,
+              10,
+              12,
+              0,
+              0,
+              12,
+              14,
+              5,
+              6,
+              2,
+              0,
+              2,
+              6,
+              8,
+              6,
+              7,
+              10,
+              0,
+              8,
+              2,
+              4,
+              5,
+              14,
+              15,
+              16,
+              16,
+              17,
+              18,
+              14,
+              12,
+              13,
+              4,
+              3,
+              33,
+              4,
+              2,
+              3,
+              16,
+              0,
+              14,
+              1,
+              33,
+              3,
+              6,
+              8,
+              0
+            ]
+          }
+        ],
+        "panelMeshes": [
+          {
+            "id": "panel_X+_4b117ce7f0",
+            "positions": [
+              -16.78125,
+              -3.7668750286102295,
+              -7.105427357601002e-15,
+              -23.514375686645508,
+              -3.7668750286102295,
+              -7.105427357601002e-15,
+              -23.514375686645508,
+              -17.233125686645508,
+              -7.105427357601002e-15,
+              -16.78125,
+              -17.233125686645508,
+              -7.105427357601002e-15,
+              -16.78125,
+              -23.966249465942383,
+              -7.105427357601002e-15,
+              -10.048125267028809,
+              -23.966249465942383,
+              -7.105427357601002e-15,
+              -10.048125267028809,
+              -30.69937515258789,
+              -7.105427357601002e-15,
+              -3.315000057220459,
+              -30.69937515258789,
+              -7.105427357601002e-15,
+              -3.315000057220459,
+              -37.432498931884766,
+              0,
+              3.4181249141693115,
+              -37.432498931884766,
+              0,
+              3.4181249141693115,
+              -44.165626525878906,
+              0,
+              10.151249885559082,
+              -44.165626525878906,
+              0,
+              16.427812576293945,
+              -44.165626525878906,
+              0,
+              16.427812576293945,
+              -52.51874923706055,
+              0,
+              24.78093719482422,
+              -52.51874923706055,
+              0,
+              24.78093719482422,
+              -60.87187576293945,
+              0,
+              33.134063720703125,
+              -60.87187576293945,
+              0,
+              33.134063720703125,
+              -69.2249984741211,
+              0,
+              41.487186431884766,
+              -69.2249984741211,
+              0,
+              41.487186431884766,
+              -77.578125,
+              0,
+              49.84031295776367,
+              -77.578125,
+              0,
+              49.84031295776367,
+              -85.9312515258789,
+              0,
+              58.19343566894531,
+              -85.9312515258789,
+              0,
+              58.19343566894531,
+              -44.165626525878906,
+              0,
+              58.19343566894531,
+              -26.25,
+              -7.105427357601002e-15,
+              29.3934383392334,
+              -26.25,
+              -7.105427357601002e-15,
+              26.52751922607422,
+              -25.987058639526367,
+              -6.854521375547701e-15,
+              25.059696197509766,
+              -25.64203453063965,
+              -6.74629258774523e-15,
+              23.595945358276367,
+              -25.1441650390625,
+              -6.653189690798353e-15,
+              22.159547805786133,
+              -24.4904727935791,
+              -6.5777431956369915e-15,
+              20.774883270263672,
+              -23.682680130004883,
+              -6.522137600232115e-15,
+              19.46624183654785,
+              -22.727561950683594,
+              -6.488060617731127e-15,
+              18.256505966186523,
+              -21.636932373046875,
+              -6.476579933164042e-15,
+              17.165874481201172,
+              -20.427194595336914,
+              -6.488060617731127e-15,
+              16.210758209228516,
+              -19.118553161621094,
+              -6.522137600232115e-15,
+              15.40296459197998,
+              -17.733890533447266,
+              -6.5777431956369915e-15,
+              14.749271392822266,
+              -16.2974910736084,
+              -6.653189690798353e-15,
+              14.25140380859375,
+              -14.833742141723633,
+              -6.74629258774523e-15,
+              13.906377792358398,
+              -13.365918159484863,
+              -6.854521375547701e-15,
+              13.643437385559082,
+              -10.5,
+              -7.105427357601002e-15,
+              13.906377792358398,
+              -7.634081840515137,
+              -6.854521375547701e-15,
+              14.25140380859375,
+              -6.166258335113525,
+              -6.74629258774523e-15,
+              14.749271392822266,
+              -4.702508449554443,
+              -6.653189690798353e-15,
+              15.40296459197998,
+              -3.2661101818084717,
+              -6.5777431956369915e-15,
+              16.210758209228516,
+              -1.881446361541748,
+              -6.522137600232115e-15,
+              17.165874481201172,
+              -0.5728045105934143,
+              -6.488060617731127e-15,
+              18.256505966186523,
+              0.6369317770004272,
+              -6.476579933164042e-15,
+              19.46624183654785,
+              1.727562665939331,
+              -6.488060617731127e-15,
+              20.774883270263672,
+              2.6826794147491455,
+              -6.522137600232115e-15,
+              22.159547805786133,
+              3.4904730319976807,
+              -6.5777431956369915e-15,
+              23.595945358276367,
+              4.144165515899658,
+              -6.653189690798353e-15,
+              25.059696197509766,
+              4.642033576965332,
+              -6.74629258774523e-15,
+              26.52751922607422,
+              4.987059593200684,
+              -6.854521375547701e-15,
+              29.3934383392334,
+              5.25,
+              -7.105427357601002e-15,
+              58.19343566894531,
+              5.25,
+              -7.105427357601002e-15,
+              58.19343566894531,
+              23.165624618530273,
+              -7.105427357601002e-15,
+              10.151249885559082,
+              23.165624618530273,
+              -7.105427357601002e-15,
+              3.4181249141693115,
+              23.165624618530273,
+              -7.105427357601002e-15,
+              3.4181249141693115,
+              16.4325008392334,
+              -7.105427357601002e-15,
+              -3.315000057220459,
+              16.4325008392334,
+              -7.105427357601002e-15,
+              -3.315000057220459,
+              9.69937515258789,
+              -7.105427357601002e-15,
+              -10.048125267028809,
+              9.69937515258789,
+              -7.105427357601002e-15,
+              -10.048125267028809,
+              2.966249942779541,
+              -7.105427357601002e-15,
+              -16.78125,
+              2.966249942779541,
+              -7.105427357601002e-15,
+              8.817187309265137,
+              -15.75,
+              -7.105427357601002e-15,
+              -0.4758162796497345,
+              -15.75,
+              -7.105427357601002e-15,
+              -0.4758162796497345,
+              -11.230746269226074,
+              -7.105427357601002e-15,
+              8.817187309265137,
+              -11.230746269226074,
+              -7.105427357601002e-15,
+              -0.4758162796497345,
+              -5.25,
+              -7.105427357601002e-15,
+              8.817187309265137,
+              -5.25,
+              -7.105427357601002e-15,
+              8.817187309265137,
+              -9.769253730773926,
+              -7.105427357601002e-15,
+              -0.4758162796497345,
+              -9.769253730773926,
+              -7.105427357601002e-15,
+              -1.937308669090271,
+              -15.75,
+              -7.105427357601002e-15,
+              -11.23031234741211,
+              -15.75,
+              -7.105427357601002e-15,
+              -11.23031234741211,
+              -11.230746269226074,
+              -7.105427357601002e-15,
+              -1.937308669090271,
+              -11.230746269226074,
+              -7.105427357601002e-15,
+              -11.23031234741211,
+              -5.25,
+              -7.105427357601002e-15,
+              -1.937308669090271,
+              -5.25,
+              -7.105427357601002e-15,
+              -1.937308669090271,
+              -9.769253730773926,
+              -7.105427357601002e-15,
+              -11.23031234741211,
+              -9.769253730773926,
+              -7.105427357601002e-15
+            ],
+            "indices": [
+              20,
+              21,
+              22,
+              18,
+              20,
+              23,
+              22,
+              23,
+              20,
+              16,
+              18,
+              23,
+              18,
+              19,
+              20,
+              15,
+              16,
+              14,
+              16,
+              25,
+              14,
+              17,
+              18,
+              16,
+              25,
+              16,
+              23,
+              23,
+              24,
+              25,
+              27,
+              12,
+              26,
+              12,
+              14,
+              26,
+              14,
+              25,
+              26,
+              29,
+              12,
+              28,
+              32,
+              12,
+              31,
+              31,
+              12,
+              30,
+              30,
+              12,
+              29,
+              28,
+              12,
+              27,
+              32,
+              33,
+              9,
+              14,
+              12,
+              13,
+              10,
+              11,
+              9,
+              32,
+              9,
+              11,
+              7,
+              9,
+              64,
+              9,
+              7,
+              8,
+              7,
+              5,
+              6,
+              3,
+              4,
+              5,
+              72,
+              5,
+              7,
+              12,
+              32,
+              11,
+              64,
+              34,
+              35,
+              64,
+              36,
+              37,
+              35,
+              36,
+              64,
+              7,
+              64,
+              65,
+              3,
+              1,
+              2,
+              5,
+              73,
+              3,
+              65,
+              66,
+              72,
+              5,
+              72,
+              73,
+              7,
+              65,
+              72,
+              73,
+              74,
+              3,
+              64,
+              37,
+              38,
+              34,
+              64,
+              9,
+              33,
+              34,
+              9,
+              42,
+              69,
+              41,
+              44,
+              45,
+              58,
+              43,
+              44,
+              69,
+              42,
+              43,
+              69,
+              39,
+              67,
+              38,
+              40,
+              69,
+              70,
+              39,
+              40,
+              70,
+              40,
+              41,
+              69,
+              70,
+              67,
+              39,
+              46,
+              58,
+              45,
+              52,
+              56,
+              51,
+              53,
+              54,
+              55,
+              56,
+              52,
+              53,
+              53,
+              55,
+              56,
+              56,
+              47,
+              48,
+              56,
+              49,
+              50,
+              51,
+              56,
+              50,
+              48,
+              49,
+              56,
+              46,
+              47,
+              56,
+              56,
+              58,
+              46,
+              71,
+              66,
+              67,
+              70,
+              71,
+              67,
+              60,
+              68,
+              69,
+              78,
+              66,
+              71,
+              71,
+              68,
+              77,
+              71,
+              77,
+              78,
+              75,
+              78,
+              79,
+              75,
+              79,
+              74,
+              78,
+              75,
+              66,
+              0,
+              74,
+              79,
+              77,
+              68,
+              60,
+              75,
+              72,
+              66,
+              62,
+              60,
+              61,
+              44,
+              58,
+              69,
+              60,
+              58,
+              59,
+              62,
+              77,
+              60,
+              0,
+              1,
+              3,
+              62,
+              0,
+              76,
+              62,
+              63,
+              0,
+              76,
+              77,
+              62,
+              76,
+              0,
+              79,
+              58,
+              60,
+              69,
+              58,
+              56,
+              57,
+              74,
+              0,
+              3,
+              64,
+              38,
+              67
+            ],
+            "sourceIds": [
+              "roof-01-step-01",
+              "roof-01-step-02",
+              "roof-01-step-03",
+              "roof-01-step-04",
+              "roof-01-step-05",
+              "roof-01-step-06",
+              "roof-01-step-07",
+              "roof-01-step-08",
+              "roof-01-step-09",
+              "roof-01-step-10",
+              "stair-01-step-01",
+              "stair-01-step-02",
+              "stair-01-step-03",
+              "stair-01-step-04",
+              "stair-01-step-05"
+            ]
+          },
+          {
+            "id": "panel_Z+_74433f8dc0",
+            "positions": [
+              -8.353124618530273,
+              -77.578125,
+              1.7763568394002505e-15,
+              49.84031295776367,
+              -77.578125,
+              1.7763568394002505e-15,
+              -8.353124618530273,
+              -85.9312515258789,
+              0,
+              49.84031295776367,
+              -85.9312515258789,
+              0
+            ],
+            "indices": [
+              3,
+              1,
+              0,
+              3,
+              0,
+              2
+            ],
+            "sourceIds": [
+              "stair-01-step-01"
+            ]
+          },
+          {
+            "id": "panel_Z+_e8d04128d9",
+            "positions": [
+              -16.706249237060547,
+              -69.2249984741211,
+              -3.552713678800501e-15,
+              41.487186431884766,
+              -69.2249984741211,
+              0,
+              -16.706249237060547,
+              -77.578125,
+              -3.552713678800501e-15,
+              41.487186431884766,
+              -77.578125,
+              0
+            ],
+            "indices": [
+              3,
+              1,
+              0,
+              3,
+              0,
+              2
+            ],
+            "sourceIds": [
+              "stair-01-step-02"
+            ]
+          },
+          {
+            "id": "panel_Z+_76bffd4ebc",
+            "positions": [
+              -25.059375762939453,
+              -60.87187576293945,
+              0,
+              33.134063720703125,
+              -60.87187576293945,
+              -3.552713678800501e-15,
+              -25.059375762939453,
+              -69.2249984741211,
+              -7.105427357601002e-15,
+              33.134063720703125,
+              -69.2249984741211,
+              -7.105427357601002e-15
+            ],
+            "indices": [
+              3,
+              1,
+              0,
+              3,
+              0,
+              2
+            ],
+            "sourceIds": [
+              "stair-01-step-03"
+            ]
+          },
+          {
+            "id": "panel_Z+_443246a65f",
+            "positions": [
+              -33.412498474121094,
+              -52.51874923706055,
+              -7.105427357601002e-15,
+              24.78093719482422,
+              -52.51874923706055,
+              0,
+              -33.412498474121094,
+              -60.87187576293945,
+              -7.105427357601002e-15,
+              24.78093719482422,
+              -60.87187576293945,
+              0
+            ],
+            "indices": [
+              3,
+              1,
+              0,
+              3,
+              0,
+              2
+            ],
+            "sourceIds": [
+              "stair-01-step-04"
+            ]
+          },
+          {
+            "id": "panel_Z+_0073d7a3fd",
+            "positions": [
+              -41.765625,
+              -44.165626525878906,
+              -7.105427357601002e-15,
+              16.427812576293945,
+              -44.165626525878906,
+              0,
+              -41.765625,
+              -52.51874923706055,
+              -7.105427357601002e-15,
+              16.427812576293945,
+              -52.51874923706055,
+              0
+            ],
+            "indices": [
+              3,
+              1,
+              0,
+              3,
+              0,
+              2
+            ],
+            "sourceIds": [
+              "stair-01-step-05"
+            ]
+          },
+          {
+            "id": "panel_Z+_8073d902ad",
+            "positions": [
+              -54.77531433105469,
+              -37.432498931884766,
+              7.105427357601002e-15,
+              3.4181249141693115,
+              -37.432498931884766,
+              0,
+              -54.77531433105469,
+              -44.165626525878906,
+              7.105427357601002e-15,
+              3.4181249141693115,
+              -44.165626525878906,
+              0
+            ],
+            "indices": [
+              3,
+              1,
+              0,
+              3,
+              0,
+              2
+            ],
+            "sourceIds": [
+              "roof-01-step-01"
+            ]
+          },
+          {
+            "id": "panel_Z+_2d05a75ffb",
+            "positions": [
+              -54.77531433105469,
+              23.165624618530273,
+              0,
+              3.4181249141693115,
+              23.165624618530273,
+              -7.105427357601002e-15,
+              -54.77531433105469,
+              16.4325008392334,
+              7.105427357601002e-15,
+              3.4181249141693115,
+              16.4325008392334,
+              -7.105427357601002e-15
+            ],
+            "indices": [
+              3,
+              1,
+              0,
+              3,
+              0,
+              2
+            ],
+            "sourceIds": [
+              "roof-01-step-06"
+            ]
+          },
+          {
+            "id": "panel_Z+_a2601dabe9",
+            "positions": [
+              -61.50843811035156,
+              -30.69937515258789,
+              -7.105427357601002e-15,
+              -3.315000057220459,
+              -30.69937515258789,
+              -7.105427357601002e-15,
+              -61.50843811035156,
+              -37.432498931884766,
+              7.105427357601002e-15,
+              -3.315000057220459,
+              -37.432498931884766,
+              7.105427357601002e-15
+            ],
+            "indices": [
+              3,
+              1,
+              0,
+              3,
+              0,
+              2
+            ],
+            "sourceIds": [
+              "roof-01-step-02"
+            ]
+          },
+          {
+            "id": "panel_Z+_60c48381cc",
+            "positions": [
+              -61.50843811035156,
+              16.4325008392334,
+              -7.105427357601002e-15,
+              -3.315000057220459,
+              16.4325008392334,
+              -7.105427357601002e-15,
+              -61.50843811035156,
+              9.69937515258789,
+              7.105427357601002e-15,
+              -3.315000057220459,
+              9.69937515258789,
+              0
+            ],
+            "indices": [
+              3,
+              1,
+              0,
+              3,
+              0,
+              2
+            ],
+            "sourceIds": [
+              "roof-01-step-07"
+            ]
+          },
+          {
+            "id": "panel_Z+_2aa5cab1c1",
+            "positions": [
+              -68.24156188964844,
+              -23.966249465942383,
+              1.4210854715202004e-14,
+              -10.048125267028809,
+              -23.966249465942383,
+              0,
+              -68.24156188964844,
+              -30.69937515258789,
+              1.4210854715202004e-14,
+              -10.048125267028809,
+              -30.69937515258789,
+              0
+            ],
+            "indices": [
+              3,
+              1,
+              0,
+              3,
+              0,
+              2
+            ],
+            "sourceIds": [
+              "roof-01-step-03"
+            ]
+          },
+          {
+            "id": "panel_Z+_b23ba874af",
+            "positions": [
+              -68.24156188964844,
+              9.69937515258789,
+              1.4210854715202004e-14,
+              -10.048125267028809,
+              9.69937515258789,
+              0,
+              -68.24156188964844,
+              2.966249942779541,
+              1.4210854715202004e-14,
+              -10.048125267028809,
+              2.966249942779541,
+              0
+            ],
+            "indices": [
+              3,
+              1,
+              0,
+              3,
+              0,
+              2
+            ],
+            "sourceIds": [
+              "roof-01-step-08"
+            ]
+          },
+          {
+            "id": "panel_Z+_87ac415df4",
+            "positions": [
+              -74.97468566894531,
+              -17.233125686645508,
+              0,
+              -16.78125,
+              -17.233125686645508,
+              0,
+              -74.97468566894531,
+              -23.966249465942383,
+              0,
+              -16.78125,
+              -23.966249465942383,
+              0
+            ],
+            "indices": [
+              3,
+              1,
+              0,
+              3,
+              0,
+              2
+            ],
+            "sourceIds": [
+              "roof-01-step-04"
+            ]
+          },
+          {
+            "id": "panel_Z+_99b54e11ad",
+            "positions": [
+              -74.97468566894531,
+              2.966249942779541,
+              0,
+              -16.78125,
+              2.966249942779541,
+              0,
+              -74.97468566894531,
+              -3.7668750286102295,
+              1.4210854715202004e-14,
+              -16.78125,
+              -3.7668750286102295,
+              0
+            ],
+            "indices": [
+              3,
+              1,
+              0,
+              3,
+              0,
+              2
+            ],
+            "sourceIds": [
+              "roof-01-step-09"
+            ]
+          },
+          {
+            "id": "panel_Z+_510f5911e8",
+            "positions": [
+              -81.70780944824219,
+              -3.7668750286102295,
+              0,
+              -23.514375686645508,
+              -3.7668750286102295,
+              -1.4210854715202004e-14,
+              -81.70780944824219,
+              -17.233125686645508,
+              0,
+              -23.514375686645508,
+              -17.233125686645508,
+              -1.4210854715202004e-14
+            ],
+            "indices": [
+              3,
+              1,
+              0,
+              3,
+              0,
+              2
+            ],
+            "sourceIds": [
+              "roof-01-step-05",
+              "roof-01-step-10"
+            ]
+          }
+        ],
+        "hinges": [
+          {
+            "id": "hinge_1dca3fa678",
+            "kind": "FRONT_BASE",
+            "foldSign": "INWARD",
+            "points": [
+              [
+                58.19343750000001,
+                -85.93125000000002,
+                -1.7763568394002505e-15
+              ],
+              [
+                58.19343750000001,
+                23.165625000000002,
+                -1.4210854715202007e-14
+              ]
+            ]
+          },
+          {
+            "id": "hinge_9fc2d90f8b",
+            "kind": "INTERNAL_XZ",
+            "foldSign": "OUTWARD",
+            "points": [
+              [
+                49.84031250000001,
+                -85.93125000000002,
+                0
+              ],
+              [
+                49.84031250000001,
+                -77.57812500000001,
+                1.7763568394002505e-15
+              ]
+            ]
+          },
+          {
+            "id": "hinge_173f2e4e3d",
+            "kind": "INTERNAL_XZ",
+            "foldSign": "OUTWARD",
+            "points": [
+              [
+                41.487187500000005,
+                -77.57812500000001,
+                0
+              ],
+              [
+                41.487187500000005,
+                -69.22500000000001,
+                0
+              ]
+            ]
+          },
+          {
+            "id": "hinge_7bd9713d14",
+            "kind": "INTERNAL_XZ",
+            "foldSign": "OUTWARD",
+            "points": [
+              [
+                33.1340625,
+                -69.22500000000001,
+                -7.105427357601002e-15
+              ],
+              [
+                33.134062500000006,
+                -60.871875,
+                -3.552713678800501e-15
+              ]
+            ]
+          },
+          {
+            "id": "hinge_b89cdcc142",
+            "kind": "INTERNAL_XZ",
+            "foldSign": "OUTWARD",
+            "points": [
+              [
+                24.7809375,
+                -60.87187500000001,
+                0
+              ],
+              [
+                24.7809375,
+                -52.51875000000001,
+                0
+              ]
+            ]
+          },
+          {
+            "id": "hinge_ee995ae663",
+            "kind": "INTERNAL_XZ",
+            "foldSign": "OUTWARD",
+            "points": [
+              [
+                16.4278125,
+                -52.51875000000001,
+                0
+              ],
+              [
+                16.4278125,
+                -44.16562500000001,
+                0
+              ]
+            ]
+          },
+          {
+            "id": "hinge_4a0812fe80",
+            "kind": "INTERNAL_XZ",
+            "foldSign": "OUTWARD",
+            "points": [
+              [
+                3.4181250000000105,
+                -44.16562500000001,
+                0
+              ],
+              [
+                3.4181250000000105,
+                -37.43250000000001,
+                0
+              ]
+            ]
+          },
+          {
+            "id": "hinge_db1bab4352",
+            "kind": "INTERNAL_XZ",
+            "foldSign": "OUTWARD",
+            "points": [
+              [
+                -3.3149999999999977,
+                -37.43250000000001,
+                7.105427357601002e-15
+              ],
+              [
+                -3.315000000000005,
+                -30.699375000000007,
+                -7.105427357601002e-15
+              ]
+            ]
+          },
+          {
+            "id": "hinge_0dbd771848",
+            "kind": "INTERNAL_XZ",
+            "foldSign": "OUTWARD",
+            "points": [
+              [
+                -10.048124999999978,
+                -30.69937500000001,
+                0
+              ],
+              [
+                -10.048124999999978,
+                -23.966250000000013,
+                0
+              ]
+            ]
+          },
+          {
+            "id": "hinge_457582605d",
+            "kind": "INTERNAL_XZ",
+            "foldSign": "OUTWARD",
+            "points": [
+              [
+                -16.781250000000007,
+                -23.966250000000013,
+                0
+              ],
+              [
+                -16.781250000000007,
+                -17.233125000000012,
+                0
+              ]
+            ]
+          },
+          {
+            "id": "hinge_b39e1c3269",
+            "kind": "INTERNAL_XZ",
+            "foldSign": "OUTWARD",
+            "points": [
+              [
+                -23.51437500000001,
+                -17.233125000000015,
+                -1.4210854715202004e-14
+              ],
+              [
+                -23.51437500000001,
+                -3.766875000000006,
+                -1.4210854715202004e-14
+              ]
+            ]
+          },
+          {
+            "id": "hinge_87359cfd27",
+            "kind": "INTERNAL_XZ",
+            "foldSign": "OUTWARD",
+            "points": [
+              [
+                -16.781250000000007,
+                -3.7668750000000037,
+                0
+              ],
+              [
+                -16.781250000000007,
+                2.9662499999999934,
+                0
+              ]
+            ]
+          },
+          {
+            "id": "hinge_100628ac19",
+            "kind": "INTERNAL_XZ",
+            "foldSign": "OUTWARD",
+            "points": [
+              [
+                -10.048124999999978,
+                2.966249999999994,
+                0
+              ],
+              [
+                -10.048124999999978,
+                9.699374999999987,
+                0
+              ]
+            ]
+          },
+          {
+            "id": "hinge_20aaf89aaa",
+            "kind": "INTERNAL_XZ",
+            "foldSign": "OUTWARD",
+            "points": [
+              [
+                -3.315000000000005,
+                9.699374999999984,
+                -7.105427357601002e-15
+              ],
+              [
+                -3.315000000000012,
+                16.432499999999994,
+                -7.105427357601002e-15
+              ]
+            ]
+          },
+          {
+            "id": "hinge_143db62d3e",
+            "kind": "INTERNAL_XZ",
+            "foldSign": "OUTWARD",
+            "points": [
+              [
+                3.4181250000000034,
+                16.43249999999999,
+                -7.105427357601002e-15
+              ],
+              [
+                3.4181250000000034,
+                23.16562499999999,
+                -7.105427357601002e-15
+              ]
+            ]
+          },
+          {
+            "id": "hinge_5fb37b053e",
+            "kind": "BACK_BASE",
+            "foldSign": "INWARD",
+            "points": [
+              [
+                -8.353125000000002,
+                -85.93125000000002,
+                7.105427357601002e-15
+              ],
+              [
+                -8.353125,
+                -77.57812500000001,
+                7.61538625886423e-15
+              ]
+            ]
+          },
+          {
+            "id": "hinge_39c316d095",
+            "kind": "BACK_BASE",
+            "foldSign": "INWARD",
+            "points": [
+              [
+                -16.70625,
+                -77.57812500000001,
+                7.105427357601002e-15
+              ],
+              [
+                -16.70625,
+                -69.22500000000001,
+                7.105427357601002e-15
+              ]
+            ]
+          },
+          {
+            "id": "hinge_7dffd05e4b",
+            "kind": "BACK_BASE",
+            "foldSign": "INWARD",
+            "points": [
+              [
+                -25.059375000000006,
+                -69.22500000000001,
+                7.105427357601002e-15
+              ],
+              [
+                -25.059375000000003,
+                -60.871875,
+                8.125345160127462e-15
+              ]
+            ]
+          },
+          {
+            "id": "hinge_03869bca8f",
+            "kind": "BACK_BASE",
+            "foldSign": "INWARD",
+            "points": [
+              [
+                -33.4125,
+                -60.871875,
+                7.105427357601002e-15
+              ],
+              [
+                -33.4125,
+                -52.51875,
+                8.12534516012746e-15
+              ]
+            ]
+          },
+          {
+            "id": "hinge_930da0f9d7",
+            "kind": "BACK_BASE",
+            "foldSign": "INWARD",
+            "points": [
+              [
+                -41.765625,
+                -52.51875,
+                7.105427357601002e-15
+              ],
+              [
+                -41.76562499999999,
+                -44.16562500000001,
+                -1.3595273430411845e-15
+              ]
+            ]
+          },
+          {
+            "id": "hinge_8fcab883aa",
+            "kind": "BACK_BASE",
+            "foldSign": "INWARD",
+            "points": [
+              [
+                -54.775312500000005,
+                -44.16562500000001,
+                0
+              ],
+              [
+                -54.7753125,
+                -37.432500000000005,
+                3.2005504766195405e-17
+              ]
+            ]
+          },
+          {
+            "id": "hinge_f3aa08959c",
+            "kind": "BACK_BASE",
+            "foldSign": "INWARD",
+            "points": [
+              [
+                -61.50843750000001,
+                -37.432500000000005,
+                0
+              ],
+              [
+                -61.50843750000001,
+                -30.699375000000003,
+                -8.766007892021091e-16
+              ]
+            ]
+          },
+          {
+            "id": "hinge_8477291c0b",
+            "kind": "BACK_BASE",
+            "foldSign": "INWARD",
+            "points": [
+              [
+                -68.2415625,
+                -30.699375,
+                0
+              ],
+              [
+                -68.24156249999999,
+                -23.966250000000006,
+                6.811396029390256e-16
+              ]
+            ]
+          },
+          {
+            "id": "hinge_94abb33914",
+            "kind": "BACK_BASE",
+            "foldSign": "INWARD",
+            "points": [
+              [
+                -74.97468750000002,
+                -23.966250000000006,
+                0
+              ],
+              [
+                -74.97468750000002,
+                -17.233125,
+                -1.6442311240729594e-15
+              ]
+            ]
+          },
+          {
+            "id": "hinge_25b6e5a1fb",
+            "kind": "BACK_BASE",
+            "foldSign": "INWARD",
+            "points": [
+              [
+                -81.70781250000002,
+                -17.233125,
+                0
+              ],
+              [
+                -81.70781250000002,
+                -3.766874999999998,
+                0
+              ]
+            ]
+          },
+          {
+            "id": "hinge_6adec934ef",
+            "kind": "BACK_BASE",
+            "foldSign": "INWARD",
+            "points": [
+              [
+                -74.97468750000003,
+                -3.7668749999999966,
+                -1.6442311240729572e-15
+              ],
+              [
+                -74.97468750000002,
+                2.9662499999999965,
+                0
+              ]
+            ]
+          },
+          {
+            "id": "hinge_3f7439c249",
+            "kind": "BACK_BASE",
+            "foldSign": "INWARD",
+            "points": [
+              [
+                -68.2415625,
+                2.966249999999982,
+                6.811396029390254e-16
+              ],
+              [
+                -68.2415625,
+                9.699374999999996,
+                0
+              ]
+            ]
+          },
+          {
+            "id": "hinge_0f612968cd",
+            "kind": "BACK_BASE",
+            "foldSign": "INWARD",
+            "points": [
+              [
+                -61.508437500000014,
+                9.699374999999993,
+                -8.766007892021082e-16
+              ],
+              [
+                -61.50843750000001,
+                16.432500000000005,
+                0
+              ]
+            ]
+          },
+          {
+            "id": "hinge_421bb517b8",
+            "kind": "BACK_BASE",
+            "foldSign": "INWARD",
+            "points": [
+              [
+                -54.77531250000001,
+                16.432499999999994,
+                3.200550476619516e-17
+              ],
+              [
+                -54.7753125,
+                23.165624999999988,
+                0
+              ]
+            ]
+          }
+        ],
+        "paperBounds": {
+          "minX": -148.5,
+          "minY": -105,
+          "maxX": 148.5,
+          "maxY": 105
+        },
+        "spineX": 0,
+        "spine": {
+          "id": "host-sheet-spine",
+          "kind": "HOST_SPINE",
+          "foldSign": "CENTER",
+          "points": [
+            [
+              0,
+              -105,
+              0
+            ],
+            [
+              0,
+              105,
+              0
+            ]
+          ]
+        }
+      }
+    },
+    "message": "Rhino reconstructed the semantic modules and completed the kirigami engine pipeline."
+  }
+}

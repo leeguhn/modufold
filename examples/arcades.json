@@ -1,0 +1,704 @@
+{
+  "schema": "kirigami-module-preset",
+  "version": "0.1",
+  "name": "arcades",
+  "createdAt": "2026-12-07T09:49:49.943Z",
+  "authoring": {
+    "paper": {
+      "format": "A4",
+      "foldDimension": "long"
+    },
+    "snap": {
+      "enabled": true,
+      "percentage": 0.025,
+      "origin": {
+        "x": -260,
+        "y": -192.4747422149004,
+        "z": 0
+      },
+      "step": {
+        "x": 8.573214099741122,
+        "y": 12.12373711074502,
+        "z": 8.573214099741122
+      }
+    },
+    "editor": {
+      "boxes": [
+        {
+          "id": "Arch 01",
+          "kind": "solid",
+          "size": [
+            231.4767806930103,
+            375.8358504330954,
+            60.012498698187855
+          ],
+          "position": [
+            -144.26160965349484,
+            50,
+            30.006249349093927
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "solidPattern": "arcade",
+          "arcade": {
+            "archCount": 9,
+            "pierThickness": 9.456514946381116,
+            "supports": "none",
+            "topSupportHeight": 9.456514946381116,
+            "bottomSupportHeight": 9.456514946381116
+          }
+        },
+        {
+          "id": "Arch 03",
+          "kind": "solid",
+          "size": [
+            137.17142559585795,
+            290.9696906578805,
+            77.1589268976701
+          ],
+          "position": [
+            -191.41428720207102,
+            50,
+            107.16517624676392
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "solidPattern": "arcade",
+          "arcade": {
+            "archCount": 7,
+            "pierThickness": 9.456514946381116,
+            "supports": "none",
+            "topSupportHeight": 9.456514946381116,
+            "bottomSupportHeight": 9.456514946381116
+          }
+        },
+        {
+          "id": "Arch 04",
+          "kind": "solid",
+          "size": [
+            85.7321409974112,
+            218.22726799341038,
+            68.58571279792898
+          ],
+          "position": [
+            -217.1339295012944,
+            50,
+            180.03749609456347
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "solidPattern": "arcade",
+          "arcade": {
+            "archCount": 5,
+            "pierThickness": 9.456514946381116,
+            "supports": "none",
+            "topSupportHeight": 9.456514946381116,
+            "bottomSupportHeight": 9.456514946381116
+          }
+        },
+        {
+          "id": "Window 03",
+          "kind": "cut",
+          "size": [
+            0,
+            96.98989688596016,
+            68.58571279792898
+          ],
+          "position": [
+            -260,
+            37.876262889254974,
+            265.7696370919748
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "cutPattern": "window-four-pane",
+          "mullionSize": 5
+        }
+      ],
+      "stairs": [],
+      "selected": [
+        "Arch 01"
+      ],
+      "primarySelection": "Arch 01",
+      "expandedLayerRecordId": "Arch 01",
+      "snapEnabled": true,
+      "axisOrder": "XZ",
+      "foldAngle": "90",
+      "counters": [
+        4,
+        4,
+        1,
+        1,
+        5,
+        4,
+        1
+      ]
+    }
+  },
+  "request": {
+    "protocolVersion": "0.1",
+    "units": "millimeters",
+    "solids": [
+      {
+        "id": "Arch 01",
+        "primitive": "box",
+        "size": [
+          231.4767806930103,
+          375.8358504330954,
+          60.012498698187855
+        ],
+        "transform": {
+          "position": [
+            -144.26160965349484,
+            50,
+            30.006249349093927
+          ],
+          "rotationDegrees": [
+            0,
+            0,
+            0
+          ]
+        },
+        "module": {
+          "id": "Arch 01",
+          "kind": "arcade",
+          "archCount": 9,
+          "pierThickness": 9.456514946381116,
+          "supports": "none",
+          "topSupportHeight": 9.456514946381116,
+          "bottomSupportHeight": 9.456514946381116
+        }
+      },
+      {
+        "id": "Arch 03",
+        "primitive": "box",
+        "size": [
+          137.17142559585795,
+          290.9696906578805,
+          77.1589268976701
+        ],
+        "transform": {
+          "position": [
+            -191.41428720207102,
+            50,
+            107.16517624676392
+          ],
+          "rotationDegrees": [
+            0,
+            0,
+            0
+          ]
+        },
+        "module": {
+          "id": "Arch 03",
+          "kind": "arcade",
+          "archCount": 7,
+          "pierThickness": 9.456514946381116,
+          "supports": "none",
+          "topSupportHeight": 9.456514946381116,
+          "bottomSupportHeight": 9.456514946381116
+        }
+      },
+      {
+        "id": "Arch 04",
+        "primitive": "box",
+        "size": [
+          85.7321409974112,
+          218.22726799341038,
+          68.58571279792898
+        ],
+        "transform": {
+          "position": [
+            -217.1339295012944,
+            50,
+            180.03749609456347
+          ],
+          "rotationDegrees": [
+            0,
+            0,
+            0
+          ]
+        },
+        "module": {
+          "id": "Arch 04",
+          "kind": "arcade",
+          "archCount": 5,
+          "pierThickness": 9.456514946381116,
+          "supports": "none",
+          "topSupportHeight": 9.456514946381116,
+          "bottomSupportHeight": 9.456514946381116
+        }
+      }
+    ],
+    "cuts": [
+      {
+        "id": "Window 03:bottom-left",
+        "primitive": "rectangle-cut",
+        "plane": "YZ",
+        "target": "host-wall",
+        "size": [
+          45.99494844298008,
+          31.79285639896449
+        ],
+        "transform": {
+          "position": [
+            -260,
+            12.378788667764933,
+            247.37320889249256
+          ]
+        }
+      },
+      {
+        "id": "Window 03:bottom-right",
+        "primitive": "rectangle-cut",
+        "plane": "YZ",
+        "target": "host-wall",
+        "size": [
+          45.99494844298008,
+          31.79285639896449
+        ],
+        "transform": {
+          "position": [
+            -260,
+            63.37373711074501,
+            247.37320889249256
+          ]
+        }
+      },
+      {
+        "id": "Window 03:top-left",
+        "primitive": "rectangle-cut",
+        "plane": "YZ",
+        "target": "host-wall",
+        "size": [
+          45.99494844298008,
+          31.79285639896449
+        ],
+        "transform": {
+          "position": [
+            -260,
+            12.378788667764933,
+            284.166065291457
+          ]
+        }
+      },
+      {
+        "id": "Window 03:top-right",
+        "primitive": "rectangle-cut",
+        "plane": "YZ",
+        "target": "host-wall",
+        "size": [
+          45.99494844298008,
+          31.79285639896449
+        ],
+        "transform": {
+          "position": [
+            -260,
+            63.37373711074501,
+            284.166065291457
+          ]
+        }
+      },
+      {
+        "id": "Arch 01:arch-01",
+        "primitive": "arch-cut",
+        "plane": "YZ",
+        "target": "auto",
+        "size": [
+          31.252300107698247,
+          50.555983751806735
+        ],
+        "rise": 15.626150053849123,
+        "transform": {
+          "position": [
+            -28.523219306989688,
+            -112.83526021631747,
+            25.277991875903368
+          ]
+        }
+      },
+      {
+        "id": "Arch 01:arch-02",
+        "primitive": "arch-cut",
+        "plane": "YZ",
+        "target": "auto",
+        "size": [
+          31.252300107698247,
+          50.555983751806735
+        ],
+        "rise": 15.626150053849123,
+        "transform": {
+          "position": [
+            -28.523219306989688,
+            -72.1264451622381,
+            25.277991875903368
+          ]
+        }
+      },
+      {
+        "id": "Arch 01:arch-03",
+        "primitive": "arch-cut",
+        "plane": "YZ",
+        "target": "auto",
+        "size": [
+          31.252300107698247,
+          50.555983751806735
+        ],
+        "rise": 15.626150053849123,
+        "transform": {
+          "position": [
+            -28.523219306989688,
+            -31.417630108158733,
+            25.277991875903368
+          ]
+        }
+      },
+      {
+        "id": "Arch 01:arch-04",
+        "primitive": "arch-cut",
+        "plane": "YZ",
+        "target": "auto",
+        "size": [
+          31.252300107698247,
+          50.555983751806735
+        ],
+        "rise": 15.626150053849123,
+        "transform": {
+          "position": [
+            -28.523219306989688,
+            9.291184945920634,
+            25.277991875903368
+          ]
+        }
+      },
+      {
+        "id": "Arch 01:arch-05",
+        "primitive": "arch-cut",
+        "plane": "YZ",
+        "target": "auto",
+        "size": [
+          31.252300107698247,
+          50.555983751806735
+        ],
+        "rise": 15.626150053849123,
+        "transform": {
+          "position": [
+            -28.523219306989688,
+            50,
+            25.277991875903368
+          ]
+        }
+      },
+      {
+        "id": "Arch 01:arch-06",
+        "primitive": "arch-cut",
+        "plane": "YZ",
+        "target": "auto",
+        "size": [
+          31.252300107698247,
+          50.555983751806735
+        ],
+        "rise": 15.626150053849123,
+        "transform": {
+          "position": [
+            -28.523219306989688,
+            90.70881505407937,
+            25.277991875903368
+          ]
+        }
+      },
+      {
+        "id": "Arch 01:arch-07",
+        "primitive": "arch-cut",
+        "plane": "YZ",
+        "target": "auto",
+        "size": [
+          31.252300107698247,
+          50.555983751806735
+        ],
+        "rise": 15.626150053849123,
+        "transform": {
+          "position": [
+            -28.523219306989688,
+            131.41763010815873,
+            25.277991875903368
+          ]
+        }
+      },
+      {
+        "id": "Arch 01:arch-08",
+        "primitive": "arch-cut",
+        "plane": "YZ",
+        "target": "auto",
+        "size": [
+          31.252300107698247,
+          50.555983751806735
+        ],
+        "rise": 15.626150053849123,
+        "transform": {
+          "position": [
+            -28.523219306989688,
+            172.1264451622381,
+            25.277991875903368
+          ]
+        }
+      },
+      {
+        "id": "Arch 01:arch-09",
+        "primitive": "arch-cut",
+        "plane": "YZ",
+        "target": "auto",
+        "size": [
+          31.252300107698247,
+          50.555983751806735
+        ],
+        "rise": 15.626150053849123,
+        "transform": {
+          "position": [
+            -28.523219306989688,
+            212.83526021631747,
+            25.277991875903368
+          ]
+        }
+      },
+      {
+        "id": "Arch 03:arch-01",
+        "primitive": "arch-cut",
+        "plane": "YZ",
+        "target": "auto",
+        "size": [
+          30.75965301240451,
+          67.70241195128898
+        ],
+        "rise": 15.379826506202255,
+        "transform": {
+          "position": [
+            -122.82857440414205,
+            -70.6485038763569,
+            102.43691877357335
+          ]
+        }
+      },
+      {
+        "id": "Arch 03:arch-02",
+        "primitive": "arch-cut",
+        "plane": "YZ",
+        "target": "auto",
+        "size": [
+          30.75965301240451,
+          67.70241195128898
+        ],
+        "rise": 15.379826506202255,
+        "transform": {
+          "position": [
+            -122.82857440414205,
+            -30.432335917571265,
+            102.43691877357335
+          ]
+        }
+      },
+      {
+        "id": "Arch 03:arch-03",
+        "primitive": "arch-cut",
+        "plane": "YZ",
+        "target": "auto",
+        "size": [
+          30.75965301240451,
+          67.70241195128898
+        ],
+        "rise": 15.379826506202255,
+        "transform": {
+          "position": [
+            -122.82857440414205,
+            9.783832041214353,
+            102.43691877357335
+          ]
+        }
+      },
+      {
+        "id": "Arch 03:arch-04",
+        "primitive": "arch-cut",
+        "plane": "YZ",
+        "target": "auto",
+        "size": [
+          30.75965301240451,
+          67.70241195128898
+        ],
+        "rise": 15.379826506202255,
+        "transform": {
+          "position": [
+            -122.82857440414205,
+            49.99999999999997,
+            102.43691877357335
+          ]
+        }
+      },
+      {
+        "id": "Arch 03:arch-05",
+        "primitive": "arch-cut",
+        "plane": "YZ",
+        "target": "auto",
+        "size": [
+          30.75965301240451,
+          67.70241195128898
+        ],
+        "rise": 15.379826506202255,
+        "transform": {
+          "position": [
+            -122.82857440414205,
+            90.2161679587856,
+            102.43691877357335
+          ]
+        }
+      },
+      {
+        "id": "Arch 03:arch-06",
+        "primitive": "arch-cut",
+        "plane": "YZ",
+        "target": "auto",
+        "size": [
+          30.75965301240451,
+          67.70241195128898
+        ],
+        "rise": 15.379826506202255,
+        "transform": {
+          "position": [
+            -122.82857440414205,
+            130.43233591757124,
+            102.43691877357335
+          ]
+        }
+      },
+      {
+        "id": "Arch 03:arch-07",
+        "primitive": "arch-cut",
+        "plane": "YZ",
+        "target": "auto",
+        "size": [
+          30.75965301240451,
+          67.70241195128898
+        ],
+        "rise": 15.379826506202255,
+        "transform": {
+          "position": [
+            -122.82857440414205,
+            170.64850387635684,
+            102.43691877357335
+          ]
+        }
+      },
+      {
+        "id": "Arch 04:arch-01",
+        "primitive": "arch-cut",
+        "plane": "YZ",
+        "target": "auto",
+        "size": [
+          32.297635663024735,
+          59.12919785154786
+        ],
+        "rise": 16.148817831512368,
+        "transform": {
+          "position": [
+            -174.2678590025888,
+            -33.50830121881171,
+            175.3092386213729
+          ]
+        }
+      },
+      {
+        "id": "Arch 04:arch-02",
+        "primitive": "arch-cut",
+        "plane": "YZ",
+        "target": "auto",
+        "size": [
+          32.297635663024735,
+          59.12919785154786
+        ],
+        "rise": 16.148817831512368,
+        "transform": {
+          "position": [
+            -174.2678590025888,
+            8.245849390594145,
+            175.3092386213729
+          ]
+        }
+      },
+      {
+        "id": "Arch 04:arch-03",
+        "primitive": "arch-cut",
+        "plane": "YZ",
+        "target": "auto",
+        "size": [
+          32.297635663024735,
+          59.12919785154786
+        ],
+        "rise": 16.148817831512368,
+        "transform": {
+          "position": [
+            -174.2678590025888,
+            50,
+            175.3092386213729
+          ]
+        }
+      },
+      {
+        "id": "Arch 04:arch-04",
+        "primitive": "arch-cut",
+        "plane": "YZ",
+        "target": "auto",
+        "size": [
+          32.297635663024735,
+          59.12919785154786
+        ],
+        "rise": 16.148817831512368,
+        "transform": {
+          "position": [
+            -174.2678590025888,
+            91.75415060940585,
+            175.3092386213729
+          ]
+        }
+      },
+      {
+        "id": "Arch 04:arch-05",
+        "primitive": "arch-cut",
+        "plane": "YZ",
+        "target": "auto",
+        "size": [
+          32.297635663024735,
+          59.12919785154786
+        ],
+        "rise": 16.148817831512368,
+        "transform": {
+          "position": [
+            -174.2678590025888,
+            133.5083012188117,
+            175.3092386213729
+          ]
+        }
+      }
+    ],
+    "engine": {
+      "axisOrder": "XZ",
+      "baseX": -260,
+      "baseZ": 0,
+      "paperCenterY": 50,
+      "inputScale": 0.4330347938134548,
+      "foldAngleDegrees": 90,
+      "angularToleranceDegrees": 5,
+      "minimumArea": 0
+    }
+  }
+}

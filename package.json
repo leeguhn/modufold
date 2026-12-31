@@ -1,0 +1,33 @@
+{
+  "name": "modufold",
+  "version": "1.0.0",
+  "description": "Design origamic architecture in 3D, in the folded sheet, or on the flat template",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "dev": "vite",
+    "test": "node --test tests/editor/*.test.ts tests/engine/*.test.ts",
+    "typecheck": "tsc",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "bench": "node scripts/bench-engine.ts"
+  },
+  "dependencies": {
+    "@fontsource/bungee": "^5.3.0",
+    "@fontsource/gugi": "^5.3.0",
+    "@fortawesome/fontawesome-svg-core": "^7.3.1",
+    "@fortawesome/free-solid-svg-icons": "^7.3.1",
+    "earcut": "^3.2.4",
+    "polygon-clipping": "^0.15.7",
+    "three": "^0.185.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.12.0",
+    "@types/three": "^0.185.1",
+    "typescript": "^5.9.2",
+    "vite": "^7.0.6"
+  }
+}

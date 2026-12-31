@@ -1,0 +1,117 @@
+{
+  "protocolVersion": "0.1",
+  "units": "millimeters",
+  "solids": [
+    {
+      "id": "stair-01-step-01",
+      "primitive": "box",
+      "size": [86.60695876269094, 20.785670103045824, 20.785670103045824],
+      "transform": {
+        "position": [-216.69652061865452, -86.57654951546773, 374.1420618548248],
+        "rotationDegrees": [0, 0, 0]
+      },
+      "module": {
+        "id": "stair-01",
+        "kind": "stair",
+        "stepIndex": 0,
+        "stepCount": 5,
+        "orientationQuarterTurns": 0,
+        "landingLength": 34.117892845908614
+      }
+    },
+    {
+      "id": "stair-01-step-02",
+      "primitive": "box",
+      "size": [86.60695876269094, 20.785670103045824, 41.57134020609165],
+      "transform": {
+        "position": [-216.69652061865452, -65.7908794124219, 384.53489690634774],
+        "rotationDegrees": [0, 0, 0]
+      },
+      "module": {
+        "id": "stair-01",
+        "kind": "stair",
+        "stepIndex": 1,
+        "stepCount": 5,
+        "orientationQuarterTurns": 0,
+        "landingLength": 34.117892845908614
+      }
+    },
+    {
+      "id": "stair-01-step-03",
+      "primitive": "box",
+      "size": [86.60695876269094, 20.785670103045824, 62.35701030913747],
+      "transform": {
+        "position": [-216.69652061865452, -45.005209309376085, 394.9277319578706],
+        "rotationDegrees": [0, 0, 0]
+      },
+      "module": {
+        "id": "stair-01",
+        "kind": "stair",
+        "stepIndex": 2,
+        "stepCount": 5,
+        "orientationQuarterTurns": 0,
+        "landingLength": 34.117892845908614
+      }
+    },
+    {
+      "id": "stair-01-step-04",
+      "primitive": "box",
+      "size": [86.60695876269094, 20.785670103045824, 83.1426804121833],
+      "transform": {
+        "position": [-216.69652061865452, -24.219539206330253, 405.3205670093935],
+        "rotationDegrees": [0, 0, 0]
+      },
+      "module": {
+        "id": "stair-01",
+        "kind": "stair",
+        "stepIndex": 3,
+        "stepCount": 5,
+        "orientationQuarterTurns": 0,
+        "landingLength": 34.117892845908614
+      }
+    },
+    {
+      "id": "stair-01-step-05",
+      "primitive": "box",
+      "size": [86.60695876269094, 54.90356294895444, 103.92835051522911],
+      "transform": {
+        "position": [-216.69652061865452, 13.62507731966987, 415.71340206091645],
+        "rotationDegrees": [0, 0, 0]
+      },
+      "module": {
+        "id": "stair-01",
+        "kind": "stair",
+        "stepIndex": 4,
+        "stepCount": 5,
+        "orientationQuarterTurns": 0,
+        "landingLength": 34.117892845908614
+      }
+    },
+    {
+      "id": "Facade 01",
+      "primitive": "box",
+      "size": [20.785, 160, 460],
+      "transform": {
+        "position": [-249.6075, -20, 230],
+        "rotationDegrees": [0, 0, 0]
+      },
+      "source": {
+        "kind": "facade-import",
+        "elementId": "facade-1",
+        "confidence": 0.9,
+        "evidence": "user-confirmed"
+      }
+    }
+  ],
+  "cuts": [],
+  "engine": {
+    "axisOrder": "XZ",
+    "baseX": -260,
+    "baseZ": 0,
+    "paperCenterY": 50,
+    "inputScale": 0.21433035249352808,
+    "foldAngleDegrees": 90,
+    "angularToleranceDegrees": 5,
+    "minimumArea": 0
+  }
+}
