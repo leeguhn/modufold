@@ -1,5 +1,7 @@
 # ModuFold
 
+Guhn Lee, Jaewon You, Haeri Kim, Andrea Bianchi
+
 Design pop-up architecture that folds out of a single A4 sheet.
 
 You build with boxes, stairs, roofs, doors, arches and windows. ModuFold turns
