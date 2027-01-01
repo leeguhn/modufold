@@ -89,6 +89,35 @@ export function templateSolidAtPoint<T extends TemplateSolid>(
   return best?.solid ?? null;
 }
 
+/** Whether a module in front folds over a point of a front (X) surface, so the sheet shows that module there. */
+export function templatePointIsCovered(
+  point: { x: number; y: number; z: number },
+  solids: readonly TemplateSolid[]
+): boolean {
+  return solids.some(({ min, max }) =>
+    max.x > point.x + TOLERANCE && max.z > point.z && min.y < point.y && max.y > point.y
+  );
+}
+
+/** Whether any part of an opening cuts a surface the sheet shows: a module's front, or the wall. */
+export function templateOpeningIsVisible(
+  bounds: { min: { x: number; y: number; z: number }; max: { y: number; z: number } },
+  solids: readonly TemplateSolid[],
+  frame: TemplateFrame
+): boolean {
+  const { min, max } = bounds;
+  const onWall = Math.abs(min.x - frame.baseX) <= TOLERANCE;
+  const samples = [0.05, 0.275, 0.5, 0.725, 0.95];
+  return samples.some((across) => samples.some((up) => {
+    const point = { x: min.x, y: min.y + (max.y - min.y) * across, z: min.z + (max.z - min.z) * up };
+    const onSurface = onWall || solids.some((solid) =>
+      Math.abs(solid.max.x - point.x) <= TOLERANCE
+      && solid.max.z > point.z && solid.min.y < point.y && solid.max.y > point.y
+    );
+    return onSurface && point.z > frame.baseZ && !templatePointIsCovered(point, solids);
+  }));
+}
+
 /** Which Y boundary of `bounds` a line at `across` lies on, if any. */
 export function templateSideBoundary(
   across: number,

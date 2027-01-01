@@ -22,7 +22,7 @@ It runs in your browser: nothing to install and no account.
 
 You can edit in any of them. Pull a wall in the 3D model or pull the same wall
 on the flat pattern, and the design changes the same way. Doors, windows and
-arches are the exception: edit those in the 3D views or the inspector.
+arches resize by their edges in every view.
 
 ## Examples
 

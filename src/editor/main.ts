@@ -1,5 +1,5 @@
 import * as THREE from "three";
-import { standardArchRise } from "./arch-module.ts";
+import { layoutArchCurve, standardArchRise } from "./arch-module.ts";
 import {
   clampArcadeArchCount,
   layoutArcadeOpenings,
@@ -139,7 +139,9 @@ import {
   sheetPointFromTemplate,
   sheetPointFromWorld,
   templateFromSheetPoint,
+  templateOpeningIsVisible,
   templatePanelNormalAxis,
+  templatePointIsCovered,
   templateSideBoundary,
   templateSolidAtPoint,
   templateStairSideBoundary,
@@ -269,6 +271,7 @@ let lastSuccessfulRequestSignature: string | null = null;
 let hoveredFace: ResizeFaceHandle | null = null;
 let faceResize: FaceResizeState | null = null;
 const templateEdgeHandles = new Map<SVGLineElement, ResizeFaceHandle>();
+const templateOpeningHandles = new Map<SVGPathElement, ResizeFaceHandle>();
 let templateHover: ResizeFaceHandle | null = null;
 let liveTemplateBusy = false;
 let liveTemplateDirty = false;
@@ -2236,17 +2239,7 @@ function findKirigamiHoveredCutEdge(
       if (distance > CUT_EDGE_HIT_RADIUS || (closest && distance >= closest.distance)) continue;
       closest = {
         distance,
-        handle: {
-          key: `${cutter.id}:edge:${definition.segment}`,
-          record: cutter,
-          role: "boundary",
-          highlightKey: `edge:${definition.segment}`,
-          axis: definition.axis,
-          sign: definition.sign,
-          worldPoint: startWorld.clone().add(endWorld).multiplyScalar(0.5),
-          edgeSegment: definition.segment,
-          edgeSegments: definition.edgeSegments
-        }
+        handle: cutEdgeHandle(cutter, definition, startWorld.clone().add(endWorld).multiplyScalar(0.5))
       };
     }
   }
@@ -2392,31 +2385,42 @@ function findHoveredCutEdge(
       if (distance > CUT_EDGE_HIT_RADIUS || (closest && distance >= closest.distance)) continue;
       closest = {
         distance,
-        handle: {
-          key: `${cutter.id}:edge:${definition.segment}`,
-          record: cutter,
-          role: "boundary",
-          highlightKey: `edge:${definition.segment}`,
-          axis: definition.axis,
-          sign: definition.sign,
-          worldPoint: startWorld.clone().add(endWorld).multiplyScalar(0.5),
-          edgeSegment: definition.segment,
-          edgeSegments: definition.edgeSegments
-        }
+        handle: cutEdgeHandle(cutter, definition, startWorld.clone().add(endWorld).multiplyScalar(0.5))
       };
     }
   }
   return closest?.handle ?? null;
 }
 
-function cutEdgeDefinitions(record: BoxRecord): Array<{
+interface CutEdgeDefinition {
   segment: number;
   axis: "y" | "z";
   sign: -1 | 1;
   start: readonly [number, number, number];
   end: readonly [number, number, number];
   edgeSegments?: number[];
-}> {
+}
+
+/** The handle every view uses for one edge of an opening. */
+function cutEdgeHandle(
+  record: BoxRecord,
+  definition: CutEdgeDefinition,
+  worldPoint: THREE.Vector3
+): ResizeFaceHandle {
+  return {
+    key: `${record.id}:edge:${definition.segment}`,
+    record,
+    role: "boundary",
+    highlightKey: `edge:${definition.segment}`,
+    axis: definition.axis,
+    sign: definition.sign,
+    worldPoint,
+    edgeSegment: definition.segment,
+    edgeSegments: definition.edgeSegments
+  };
+}
+
+function cutEdgeDefinitions(record: BoxRecord): CutEdgeDefinition[] {
   if (record.cutPattern !== "arch") return [...RECTANGLE_CUT_EDGE_DEFINITIONS];
   const rise = standardArchRise(record.size.y, record.size.z);
   const springZ = 0.5 - rise / Math.max(record.size.z, MIN_BOX_SIZE);
@@ -4262,11 +4266,13 @@ function templateWorkspaceOpen(): boolean {
 function selectTemplatePanel(event: Event): void {
   const target = event.target;
   if (!(target instanceof SVGElement)) return;
+  const openingId = target.closest<SVGElement>("[data-opening-id]")?.dataset.openingId;
   const panel = target.closest<SVGGraphicsElement>(".template-panel-hit");
-  if (!panel) return;
+  if (!panel && !openingId) return;
   const point = event instanceof MouseEvent ? templateSheetPoint(event.clientX, event.clientY) : null;
-  const sourceId = (point ? templateRecordAt(panel, point)?.id : undefined)
-    ?? resolveEditablePanelSourceId(templateSourceIds(panel), boxes);
+  const sourceId = openingId
+    ?? (panel && point ? templateRecordAt(panel, point)?.id : undefined)
+    ?? (panel ? resolveEditablePanelSourceId(templateSourceIds(panel), boxes) : undefined);
   if (!sourceId) return;
   event.preventDefault();
   if (event instanceof MouseEvent && event.shiftKey) toggleSelection(sourceId);
@@ -4307,17 +4313,21 @@ function moduleBounds(record: BoxRecord): Bounds3 {
   return module ? stairEnvelope(module) : recordBounds(record);
 }
 
-/** The module record drawn at a point of a panel. A stair or roof resolves to its first step. */
-function templateRecordAt(panel: SVGElement, point: SheetPoint): BoxRecord | null {
-  const frame = templateFrame();
-  const normalAxis = templatePanelNormalAxis(panel.dataset.panelId ?? "");
-  if (!frame || !normalAxis) return null;
-  const solids = templateSourceIds(panel).flatMap((id): TemplateSolid[] => {
+function templateSolids(ids: Iterable<string>): TemplateSolid[] {
+  return [...ids].flatMap((id): TemplateSolid[] => {
     const record = boxes.get(id);
     if (!record || record.kind === "cut") return [];
     const { min, max } = recordBounds(record);
     return [{ id, min: { x: min.x, y: min.y, z: min.z }, max: { x: max.x, y: max.y, z: max.z } }];
   });
+}
+
+/** The module record drawn at a point of a panel. A stair or roof resolves to its first step. */
+function templateRecordAt(panel: SVGElement, point: SheetPoint): BoxRecord | null {
+  const frame = templateFrame();
+  const normalAxis = templatePanelNormalAxis(panel.dataset.panelId ?? "");
+  if (!frame || !normalAxis) return null;
+  const solids = templateSolids(templateSourceIds(panel));
   const found = templateSolidAtPoint(normalAxis, point, solids, frame);
   const record = found ? boxes.get(found.id) : undefined;
   const module = record?.moduleId ? stairModules.get(record.moduleId) : undefined;
@@ -4418,6 +4428,84 @@ function templateHorizontalEdgeHandle(
   return Math.abs(outer - onEdge.down) < 0.05 ? handle : null;
 }
 
+/**
+ * Adds the doors, windows and arches the sheet shows. An opening is a hole in
+ * its panel, so it has no element of its own: its area, placed under the
+ * panels, selects it, and its edges are the handles the 3D views use.
+ */
+function syncTemplateOpenings(frame: TemplateFrame | null): void {
+  templateOpeningHandles.clear();
+  const drawing = templateDrawing();
+  if (!drawing) return;
+  drawing.querySelectorAll("[data-opening-id]").forEach((element) => element.remove());
+  if (!frame) return;
+  const solids = templateSolids(boxes.keys());
+  for (const record of boxes.values()) {
+    if (record.kind !== "cut") continue;
+    const bounds = recordBounds(record);
+    if (!templateOpeningIsVisible(bounds, solids, frame)) continue;
+    const { x } = record.mesh.position;
+    const place = (y: number, z: number) => templateFromSheetPoint(sheetPointFromWorld({ x, y, z }, frame), frame);
+
+    const start = place(bounds.max.y, bounds.max.z);
+    const end = place(bounds.min.y, bounds.min.z);
+    const area = document.createElementNS("http://www.w3.org/2000/svg", "rect");
+    area.classList.add("template-opening");
+    area.dataset.openingId = record.id;
+    area.setAttribute("x", String(start.x));
+    area.setAttribute("y", String(start.y));
+    area.setAttribute("width", String(end.x - start.x));
+    area.setAttribute("height", String(end.y - start.y));
+    area.setAttribute("role", "button");
+    area.setAttribute("tabindex", "0");
+    area.setAttribute("aria-label", `Select ${record.id}`);
+    drawing.insertBefore(area, drawing.querySelector(".template-panel-hit-regions"));
+
+    for (const definition of cutEdgeDefinitions(record)) {
+      let pen = "M";
+      const path = cutEdgePoints(record, definition).map(({ y, z }) => {
+        // Look just inside the opening, so a module that only touches the edge does not cover it.
+        const inside = {
+          x,
+          y: THREE.MathUtils.lerp(y, record.mesh.position.y, 0.01),
+          z: THREE.MathUtils.lerp(z, record.mesh.position.z, 0.01)
+        };
+        if (templatePointIsCovered(inside, solids)) {
+          pen = "M";
+          return "";
+        }
+        const point = place(y, z);
+        const command = `${pen}${point.x} ${point.y}`;
+        pen = "L";
+        return command;
+      }).join("");
+      if (!path.includes("L")) continue;
+      const edge = document.createElementNS("http://www.w3.org/2000/svg", "path");
+      edge.classList.add("template-opening-edge");
+      edge.dataset.openingId = record.id;
+      edge.setAttribute("d", path);
+      edge.setAttribute("aria-hidden", "true");
+      edge.style.cursor = definition.axis === "y" ? "ew-resize" : "ns-resize";
+      templateOpeningHandles.set(edge, cutEdgeHandle(record, definition, record.mesh.position.clone()));
+      drawing.append(edge);
+    }
+  }
+}
+
+/** World Y and Z along one edge of an opening; the top of an arch follows its curve. */
+function cutEdgePoints(record: BoxRecord, definition: CutEdgeDefinition): Array<{ y: number; z: number }> {
+  const { position } = record.mesh;
+  if (record.cutPattern === "arch" && definition.axis === "z" && definition.sign > 0) {
+    return layoutArchCurve(record.size.y, record.size.z)
+      .map((point) => ({ y: position.y + point.y, z: position.z + point.z }));
+  }
+  const count = 24;
+  return Array.from({ length: count + 1 }, (_, index) => ({
+    y: position.y + record.size.y * THREE.MathUtils.lerp(definition.start[1], definition.end[1], index / count),
+    z: position.z + record.size.z * THREE.MathUtils.lerp(definition.start[2], definition.end[2], index / count)
+  }));
+}
+
 /** Marks which lines and panels of the current drawing can be dragged. */
 function syncTemplateHandles(): void {
   const stage = requiredElement<HTMLElement>("template-workspace-stage");
@@ -4431,6 +4519,7 @@ function syncTemplateHandles(): void {
     edge.style.cursor = handle ? (handle.axis === "y" ? "ew-resize" : "ns-resize") : "";
   });
   panels.forEach((panel) => { panel.dataset.editableFace = String(Boolean(frame)); });
+  syncTemplateOpenings(frame);
   applyTemplateHover();
 }
 
@@ -4455,6 +4544,8 @@ function templateEdgeAtPointer(event: PointerEvent, target: SVGLineElement): SVG
 
 function templateHandleAtTarget(event: PointerEvent): ResizeFaceHandle | null {
   const target = event.target;
+  const openingHandle = target instanceof SVGPathElement ? templateOpeningHandles.get(target) : undefined;
+  if (openingHandle) return openingHandle;
   if (target instanceof SVGLineElement) return templateEdgeHandles.get(templateEdgeAtPointer(event, target)) ?? null;
   if (!(target instanceof SVGPathElement) || !target.classList.contains("template-panel-hit")) return null;
   const point = templateSheetPoint(event.clientX, event.clientY);
@@ -4476,6 +4567,9 @@ function applyTemplateHover(): void {
   stage.querySelectorAll(".template-face-region, .template-face-clip").forEach((element) => element.remove());
   stage.querySelectorAll<SVGLineElement>(".template-module-edge").forEach((edge) => {
     edge.dataset.associatedHover = String(Boolean(handle && templateEdgeHandles.get(edge)?.key === handle.key));
+  });
+  templateOpeningHandles.forEach((candidate, edge) => {
+    edge.dataset.associatedHover = String(candidate.key === handle?.key);
   });
   const sources = handle
     ? new Set(stairModules.get(handle.record.moduleId ?? "")?.boxIds ?? [handle.record.id])

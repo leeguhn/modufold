@@ -63,11 +63,12 @@ the page, X points down, Y points right and Z points up.
 | A front panel, up or down | how far the module comes out from the wall (**W**) |
 | A top panel, up or down | the height (**H**) |
 | A side line, left or right | the length along the fold (**D**) |
+| An edge of a door, window or arch | the size of that opening |
 | An arrow | the position |
 
 The pattern redraws as you drag. The result is the same as dragging that face in
-3D. Doors, windows, arches and even scaling can't be edited here; close the
-template and use the 3D views or the inspector.
+3D. Click inside an opening to select it. Even scaling isn't available here;
+close the template to use it.
 
 ## Module settings
 

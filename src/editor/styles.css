@@ -338,6 +338,19 @@ button { color: inherit; }
   stroke: #e7be46;
   stroke-opacity: .78;
 }
+.template-opening { fill: transparent; cursor: pointer; }
+.template-opening:focus-visible { fill: rgb(231 190 70 / 42%); outline: none; }
+.template-opening-edge {
+  fill: none;
+  pointer-events: stroke;
+  stroke: transparent;
+  stroke-width: 10;
+  vector-effect: non-scaling-stroke;
+}
+.template-opening-edge[data-associated-hover="true"] {
+  stroke: #e7be46;
+  stroke-opacity: .78;
+}
 #app[data-template-open="true"] .translation-gizmo { z-index: 9; }
 #app[data-template-open="true"] .move-axis-cue { z-index: 8; }
 .template-hinge-mask { stroke: #ffffff; stroke-width: 4; vector-effect: non-scaling-stroke; }
