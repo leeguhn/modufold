@@ -86,4 +86,5 @@ Made by Guhn Lee, Jaewon You, Haeri Kim and Andrea Bianchi at
 [Make Lab](https://make.kaist.ac.kr), Department of Industrial Design, KAIST.
 
 Released under the [MIT License](LICENSE). You can use, change and share it,
-as long as you keep the copyright notice.
+as long as you keep the copyright notice. The Make Lab logo belongs to the lab
+and isn't covered by the license.

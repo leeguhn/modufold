@@ -32,10 +32,10 @@ export function mountAppShell(root: HTMLElement): void {
   root.innerHTML = `
     <main class="app-shell">
       <header class="topbar">
-        <div class="brand"><span class="wordmark">MODUFOLD</span></div>
-        <div class="engine-controls">
-          <button class="connection" id="connection" type="button" aria-pressed="false" title="Open diagnostics"><i></i><span>engine</span></button>
-        </div>
+        <a class="lab-logo" href="https://make.kaist.ac.kr/" target="_blank" rel="noopener" title="Make Lab, KAIST">
+          <img src="${import.meta.env.BASE_URL}make-lab.svg" width="741" height="115" alt="Make Lab" />
+        </a>
+        <span class="wordmark">MODUFOLD</span>
         <div class="topbar-actions">
           <input id="load-preset-input" type="file" accept="application/json,.json" hidden />
           <button class="topbar-button topbar-button-secondary" id="load-preset" type="button"><span>import</span></button>

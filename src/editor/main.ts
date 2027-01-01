@@ -349,7 +349,6 @@ const diagnostics = createDiagnosticsController({
   closeTransientControls: closeUniformScale,
   getModuleCount: () => boxes.size,
   elements: {
-    connection: requiredElement<HTMLButtonElement>("connection"),
     jsonMeta: requiredElement<HTMLElement>("diagnostic-json-meta"),
     jsonOutput: requiredElement<HTMLTextAreaElement>("json-output"),
     logMeta: requiredElement<HTMLElement>("diagnostic-log-meta"),
@@ -363,7 +362,6 @@ const diagnostics = createDiagnosticsController({
 });
 const showResult = diagnostics.showResult;
 const engineClient = createEngineClient();
-setEngineStatus("ready");
 const translationGizmoHost = requiredElement<HTMLElement>("translation-gizmo");
 const translationGizmo = createTranslationGizmo(translationGizmoHost);
 translationGizmoHost.append(translationGizmo.element);
@@ -493,7 +491,6 @@ requiredElement<HTMLButtonElement>("viewport-help-toggle").addEventListener("cli
   toggle.classList.toggle("active", open);
 });
 requiredElement<HTMLButtonElement>("diagnostics-toggle").addEventListener("click", diagnostics.toggle);
-requiredElement<HTMLButtonElement>("connection").addEventListener("click", diagnostics.toggle);
 requiredElement<HTMLButtonElement>("download-json").addEventListener("click", diagnostics.downloadCurrentJson);
 requiredElement<HTMLButtonElement>("download-logs").addEventListener("click", diagnostics.downloadLogs);
 requiredElement<HTMLButtonElement>("template-preview").addEventListener("click", openTemplateWorkspace);
@@ -4103,7 +4100,6 @@ async function runKirigamify(
       request: lastPayload,
       response: result
     }, result.requestId ?? "Completed");
-    setEngineStatus("done");
     showResult(
       "Kirigamification completed",
       `${engineResult.panels} panels and ${engineResult.hinges} hinges fitted to ${engineResult.paper.format} at ${(engineResult.inputScale * 100).toFixed(1)}%. Pose closed: ${engineResult.poseClosed ? "yes" : "no"}.`,
@@ -4974,12 +4970,6 @@ function syncLayerList(): void {
   properties.hidden = false;
   renderedExpandedLayerRecordId = expandedLayerRecordId;
   viewport.dataset.expandedLayer = expandedLayerRecordId ?? "";
-}
-
-function setEngineStatus(state: "ready" | "done"): void {
-  const connection = requiredElement<HTMLButtonElement>("connection");
-  connection.dataset.state = state === "done" ? "kirigamified" : "available";
-  connection.setAttribute("aria-label", state === "done" ? "Engine ready, fold up to date" : "Engine ready");
 }
 
 function updateMetrics(): void {

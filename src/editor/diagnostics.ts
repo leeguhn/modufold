@@ -19,7 +19,6 @@ export interface DiagnosticsController {
 }
 
 interface DiagnosticsElements {
-  connection: HTMLButtonElement;
   jsonMeta: HTMLElement;
   jsonOutput: HTMLTextAreaElement;
   logMeta: HTMLElement;
@@ -123,9 +122,6 @@ export function createDiagnosticsController(options: DiagnosticsOptions): Diagno
       elements.toggle.setAttribute("aria-pressed", String(open));
       elements.toggle.title = open ? "Close diagnostics" : "Open diagnostics";
       elements.toggle.dataset.unread = "false";
-      elements.connection.classList.toggle("active", open);
-      elements.connection.setAttribute("aria-pressed", String(open));
-      elements.connection.title = open ? "Close diagnostics" : "Open diagnostics";
       elements.root.dataset.diagnosticsOpen = String(open);
       if (open) refresh();
     }

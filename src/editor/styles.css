@@ -57,8 +57,10 @@ button { color: inherit; }
 .topbar-button-secondary { background: #ffffff; color: #111111; }
 .topbar-button-secondary:hover { background: #eeeeee; }
 
-.brand { display: flex; align-items: center; }
-.brand .wordmark {
+.lab-logo { display: flex; justify-self: start; }
+.lab-logo:focus-visible { outline: 1px solid #111111; outline-offset: .3rem; }
+.lab-logo img { display: block; width: auto; height: clamp(.9rem, 1.06vw, 1.28rem); }
+.wordmark {
   color: #111111;
   font-family: "Bungee", Impact, sans-serif;
   font-size: clamp(.95rem, 1.12vw, 1.35rem);
@@ -66,26 +68,6 @@ button { color: inherit; }
   line-height: 1;
   letter-spacing: .02em;
 }
-
-.connection {
-  display: flex;
-  align-items: center;
-  gap: .5rem;
-  border: 0;
-  padding: .45rem .65rem;
-  background: transparent;
-  color: #111111;
-  font-size: clamp(.76rem, .82vw, .96rem);
-  cursor: pointer;
-}
-.connection:hover, .connection.active { background: #f4f4f4; }
-.connection:focus-visible { outline: 1px solid #111111; outline-offset: .15rem; }
-.connection i { width: .45rem; height: .45rem; background: #777777; border-radius: 50%; }
-.connection[data-state="available"] i,
-.connection[data-state="kirigamified"] i { background: #168447; }
-.connection[data-state="locked"] i { background: #d17b00; }
-.connection[data-state="error"] i { background: #c62828; }
-.engine-controls { display: flex; align-items: center; gap: .35rem; }
 
 .toolrail {
   grid-row: 2;
