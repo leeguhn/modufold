@@ -2,7 +2,7 @@ import assert from "node:assert/strict";
 import test from "node:test";
 import type { KirigamiRequest, SemanticBox, Vector3Tuple } from "../../src/editor/protocol.ts";
 import { EngineError, fitRequest, TOLERANCE, type FittedBox } from "../../src/engine/input.ts";
-import { SolidGrid } from "../../src/engine/solid-grid.ts";
+import { MAX_GRID_CELLS, SolidGrid } from "../../src/engine/solid-grid.ts";
 
 const ENGINE: KirigamiRequest["engine"] = {
   axisOrder: "XZ", baseX: 0, baseZ: 0, paperCenterY: 0, inputScale: 1,
@@ -60,13 +60,25 @@ test("a box thinner than the tolerance is rejected instead of vanishing", () => 
     { message: "Module thin is thinner than the model tolerance." });
 });
 
-test("refuses scenes whose grid is too large, quickly", async () => {
+test("refuses scenes whose grid is too large before building the grid", async () => {
   const { runKirigamiEngine } = await import("../../src/engine/index.ts");
   const solids = Array.from({ length: 200 }, (_, i) => box(`b${i}`, [1, 1, 1], [i * 0.5 + 1, i * 0.45 - 45, i * 0.4 + 1]));
-  const started = performance.now();
-  const result = runKirigamiEngine(request({ solids }));
-  const elapsedMs = performance.now() - started;
+  // Watch allocations rather than the clock, which depends on the machine.
+  const Original = globalThis.Uint8Array;
+  let largest = 0;
+  globalThis.Uint8Array = new Proxy(Original, {
+    construct(target, args, newTarget) {
+      if (typeof args[0] === "number") largest = Math.max(largest, args[0]);
+      return Reflect.construct(target, args, newTarget);
+    }
+  });
+  let result;
+  try {
+    result = runKirigamiEngine(request({ solids }));
+  } finally {
+    globalThis.Uint8Array = Original;
+  }
   assert.equal(result.ok, false);
   assert.match(result.error ?? "", /^This scene is too complex for the browser engine \([\d,]+ grid cells; the limit is 4,000,000\)\. Remove or merge some modules\.$/);
-  assert.ok(elapsedMs < 500, `took ${elapsedMs.toFixed(0)} ms`);
+  assert.ok(largest <= MAX_GRID_CELLS, `built a grid of ${largest.toLocaleString("en-US")} cells`);
 });
