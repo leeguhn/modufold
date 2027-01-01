@@ -33,7 +33,8 @@ Download a design from [`examples/`](examples), then open it with **import**:
 ## Make your first one
 
 1. Open the editor. It starts with one box against the wall.
-2. Drag a face of the box to resize it, or drag an arrow to move it.
+2. Drag a face of the box to resize it, or an arrow at the bottom
+   centre to move it.
 3. Add stairs, a roof or a door from the toolbar on the left.
 4. Press **kirigami** to see it folded.
 5. Click the small sheet at the top left to open the template.

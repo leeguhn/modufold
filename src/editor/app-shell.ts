@@ -116,7 +116,7 @@ export function mountAppShell(root: HTMLElement): void {
             <textarea id="log-output" readonly spellcheck="false" aria-label="Timestamped logs"></textarea>
           </section>
         </div>
-        <div class="viewport-help" id="viewport-help" role="status" hidden>Hover a face or cut edge to highlight · Drag the highlight to extend · Drag the fixed gizmo to move · Ctrl+C / Ctrl+V to copy / paste · Drag background to orbit · Esc to deselect</div>
+        <div class="viewport-help" id="viewport-help" role="status" hidden>Hover a face or cut edge to highlight · Drag the highlight to extend · Drag the fixed gizmo to move · Ctrl+C / Ctrl+V to copy / paste · Shift-click to add or remove · Drag background to orbit · Click background or Esc to deselect</div>
         <button class="snap-toggle" id="snap-toggle" aria-pressed="true" aria-label="Disable ${DEFAULT_PAPER_SNAP_PERCENT * 100}% position and scale snapping" title="Snapping locked to ${DEFAULT_PAPER_SNAP_PERCENT * 100}% of the fitted sheet">
           <span class="snap-lock-icon" aria-hidden="true">${icon(faLock).html.join("")}</span>
         </button>

@@ -33,15 +33,21 @@ back wall.
 
 | To | Do this |
 | --- | --- |
-| Select | Click the module. Shift-click to add more |
+| Select | Click the module. Shift-click to add or remove one |
+| Keep just one of several | Click it |
+| Deselect | Click the empty background, away from the paper, or press Esc |
 | Resize | Drag a face. It turns yellow when you point at it |
 | Resize an opening | Drag one of its edges |
-| Move | Drag an arrow: red is X, green is Y, blue is Z |
+| Move | Select it, then drag an arrow at the bottom centre: red is X, green is Y, blue is Z |
 | Scale evenly | Click the magnifier at the bottom left and drag the slider |
 | Turn | Choose 0°, 90° or 180° in the inspector |
 | Set exact sizes | Type them in the inspector |
 
 This works the same way in the mesh and kirigami views.
+
+The label under the arrows names the module you're about to move. Point at an
+arrow and a line in the same colour shows the direction on the module itself,
+even when it's inside another one.
 
 X points away from the back wall, Y runs along the fold, and Z points up.
 

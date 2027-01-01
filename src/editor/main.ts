@@ -75,6 +75,7 @@ import {
   createTranslationGizmo,
   type AxisName
 } from "./translation-gizmo.ts";
+import { createMoveAxisCue, displayModuleName, moveLabel } from "./move-axis-cue.ts";
 import {
   createEditorModel,
   type BoxRecord,
@@ -159,6 +160,7 @@ import { buildCricutSvg } from "./cricut-svg-export.ts";
 import { editorStateFromPreset, parseKirigamiPreset } from "./preset-import.ts";
 import { installPageZoomGuard } from "./page-zoom-guard.ts";
 import { isDeselectKey } from "./selection-keys.ts";
+import { StillClick } from "./still-click.ts";
 
 const CUT_EDGE_HIT_RADIUS = 14;
 const RECTANGLE_CUT_EDGE_DEFINITIONS = [
@@ -362,8 +364,10 @@ setEngineStatus("ready");
 const translationGizmoHost = requiredElement<HTMLElement>("translation-gizmo");
 const translationGizmo = createTranslationGizmo(translationGizmoHost);
 translationGizmoHost.append(translationGizmo.element);
-translationGizmo.axes.forEach((element, axis) => {
-  element.addEventListener("pointerdown", (event) => startGizmoTranslation(event, axis));
+const moveAxisCueHost = translationGizmoHost.parentElement!;
+const moveAxisCue = createMoveAxisCue(moveAxisCueHost);
+translationGizmo.axes.forEach((element) => {
+  element.addEventListener("pointerdown", (event) => startGizmoTranslation(event, translationGizmo.axisAt(event.clientX, event.clientY)));
 });
 window.addEventListener("pointermove", updateGizmoTranslation);
 window.addEventListener("pointerup", finishGizmoTranslation);
@@ -379,6 +383,19 @@ saveCameraView("mesh");
 editorHistory.reset(captureEditorSnapshot());
 historyReady = true;
 syncHistoryControls();
+
+// Registered before the other press handlers, which change the selection.
+const stillClick = new StillClick();
+renderer.domElement.addEventListener("pointerdown", (event) => {
+  stillClick.press(event, selectionClickAction(event, pressedSceneModule(event)));
+});
+requiredElement<HTMLElement>("template-workspace").addEventListener("pointerdown", (event) => {
+  const offPaper = !(event.target as Element).closest("header") && templatePointIsOutsidePaper(event);
+  stillClick.press(event, offPaper ? selectionClickAction(event, "empty") : null);
+});
+window.addEventListener("pointermove", (event) => stillClick.move(event));
+window.addEventListener("pointerup", (event) => stillClick.release(event));
+window.addEventListener("pointercancel", () => stillClick.cancel());
 
 renderer.domElement.addEventListener("pointerdown", (event) => {
   clearCopiedSourceHighlight();
@@ -1535,60 +1552,85 @@ function selectedGizmoOrigin(): THREE.Vector3 | null {
   return interactionDisplayPoint(semanticOrigin);
 }
 
-/** Screen point at the center of the selected module's place on the open template. */
-function selectedTemplateCenter(): { x: number; y: number } | null {
-  const record = primarySelection ? boxes.get(primarySelection) : undefined;
-  const frame = templateFrame();
-  const drawing = templateDrawing();
-  if (!record || !frame || !drawing) return null;
-  const { min, max } = moduleBounds(record);
-  const top = sheetPointFromWorld({ x: record.kind === "cut" ? min.x : frame.baseX, y: min.y, z: max.z }, frame);
-  const bottom = sheetPointFromWorld({ x: max.x, y: max.y, z: record.kind === "cut" ? min.z : frame.baseZ }, frame);
-  const local = templateFromSheetPoint({
-    across: (top.across + bottom.across) / 2,
-    down: (top.down + bottom.down) / 2
-  }, frame);
-  const matrix = drawing.getScreenCTM();
-  return matrix ? new DOMPoint(local.x, local.y).matrixTransform(matrix) : null;
+/** Direction and scale of a world axis on the open template. */
+function selectedModuleNames(): string[] {
+  const names = new Map<string, string>();
+  selected.forEach((id) => {
+    const record = boxes.get(id);
+    const module = record?.moduleId ? stairModules.get(record.moduleId) : undefined;
+    if (record) names.set(module?.id ?? id, module?.name ?? id);
+  });
+  return [...names.values()];
 }
 
-/** Places the translation gizmo on the selected module, or at its default spot when none is on screen. */
-function positionTranslationGizmo(): void {
-  const style = translationGizmoHost.style;
-  const parent = translationGizmoHost.offsetParent;
-  let center: { x: number; y: number } | null = null;
-  if (!translationGizmoHost.hidden && parent) {
-    if (templateWorkspaceOpen()) {
-      center = selectedTemplateCenter();
-    } else {
-      const origin = selectedGizmoOrigin();
-      if (origin) {
-        const gizmoProjection = origin.project(camera);
-        if (Math.abs(gizmoProjection.z) < 1) {
-          const canvas = renderer.domElement.getBoundingClientRect();
-          center = {
-            x: canvas.left + (gizmoProjection.x + 1) / 2 * canvas.width,
-            y: canvas.top + (1 - gizmoProjection.y) / 2 * canvas.height
-          };
-        }
-      }
-    }
-  }
-  if (!center || !parent) {
-    style.removeProperty("left");
-    style.removeProperty("top");
-    style.removeProperty("bottom");
-    style.removeProperty("translate");
+/** Everything a gizmo drag moves, as one box. */
+function selectedBounds(): THREE.Box3 | null {
+  const bounds = new THREE.Box3();
+  selected.forEach((id) => {
+    const record = boxes.get(id);
+    if (!record) return;
+    const { min, max } = moduleBounds(record);
+    bounds.expandByPoint(new THREE.Vector3(min.x, min.y, min.z));
+    bounds.expandByPoint(new THREE.Vector3(max.x, max.y, max.z));
+  });
+  return bounds.isEmpty() ? null : bounds;
+}
+
+/** While an arrow is pointed at or dragged, shows its direction across the selection. */
+function updateMoveAxisCue(): void {
+  const axis = translationGizmoHost.hidden ? null : gizmoTranslation?.axis ?? translationGizmo.hoveredAxis();
+  translationGizmo.setActiveAxis(axis);
+  const bounds = axis ? selectedBounds() : null;
+  const ends = axis && bounds
+    ? templateWorkspaceOpen() ? templateMoveLine(bounds, axis) : sceneMoveLine(bounds, axis)
+    : null;
+  if (!axis || !ends) {
+    moveAxisCue.hide();
     return;
   }
-  const parentBounds = parent.getBoundingClientRect();
-  style.left = `${center.x - parentBounds.left}px`;
-  style.top = `${center.y - parentBounds.top}px`;
-  style.bottom = "auto";
-  style.translate = "-50% -50%";
+  const host = moveAxisCueHost.getBoundingClientRect();
+  const [start, end] = ends.map((point) => ({ x: point.x - host.left, y: point.y - host.top }));
+  moveAxisCue.show(axis, start!, end!);
 }
 
-/** Direction and scale of a world axis on the open template. */
+function sceneMoveLine(bounds: THREE.Box3, axis: AxisName): THREE.Vector2[] | null {
+  const canvas = renderer.domElement.getBoundingClientRect();
+  const ends = [bounds.min, bounds.max].map((corner) => {
+    const point = bounds.getCenter(new THREE.Vector3());
+    point[axis] = corner[axis];
+    return interactionDisplayPoint(point).project(camera);
+  });
+  if (ends.some((point) => Math.abs(point.z) >= 1)) return null;
+  // A cut has no thickness along X, so borrow a direction from the axis itself.
+  const points = ends.map((point) => new THREE.Vector2(
+    canvas.left + (point.x + 1) / 2 * canvas.width,
+    canvas.top + (1 - point.y) / 2 * canvas.height
+  ));
+  if (points[0]!.distanceTo(points[1]!) >= 1) return points;
+  const center = interactionDisplayPoint(bounds.getCenter(new THREE.Vector3()));
+  const direction = projectWorldResizeAxis(center, axis, 1, interactionDisplayScale())?.screenDirection;
+  return direction ? [points[0]!, points[0]!.clone().add(direction)] : null;
+}
+
+function templateMoveLine(bounds: THREE.Box3, axis: AxisName): DOMPoint[] | null {
+  const frame = templateFrame();
+  const matrix = templateDrawing()?.getScreenCTM();
+  if (!frame || !matrix) return null;
+  const onlyCuts = [...selected].every((id) => boxes.get(id)?.kind === "cut");
+  const { min, max } = bounds;
+  const top = sheetPointFromWorld({ x: onlyCuts ? min.x : frame.baseX, y: min.y, z: max.z }, frame);
+  const bottom = sheetPointFromWorld({ x: max.x, y: max.y, z: onlyCuts ? min.z : frame.baseZ }, frame);
+  const across = (top.across + bottom.across) / 2;
+  const down = (top.down + bottom.down) / 2;
+  const ends = axis === "y"
+    ? [{ across: top.across, down }, { across: bottom.across, down }]
+    : [{ across, down: top.down }, { across, down: bottom.down }];
+  return ends.map((end) => {
+    const local = templateFromSheetPoint(end, frame);
+    return new DOMPoint(local.x, local.y).matrixTransform(matrix);
+  });
+}
+
 function projectTemplateAxis(axis: AxisName, sign: -1 | 1): FaceResizeState["projectedAxis"] | null {
   const svg = templateDrawing()?.ownerSVGElement;
   const svgBounds = svg?.getBoundingClientRect();
@@ -2954,6 +2996,58 @@ function clearCurrentSelection(): void {
   updateSelection();
 }
 
+/**
+ * What a click that stays still does to the selection: off the design it clears
+ * it, and on one of several selected modules it keeps only that one. Dragging
+ * instead orbits or resizes, and leaves the selection alone.
+ */
+function selectionClickAction(event: PointerEvent, target: BoxRecord | "empty" | null): (() => void) | null {
+  if (event.button !== 0 || event.shiftKey || !target || selected.size === 0) return null;
+  if (target === "empty") return clearCurrentSelection;
+  if (!selected.has(target.id) || selectedModuleNames().length < 2) return null;
+  return () => selectOnlyInCurrentView(target.id);
+}
+
+/** The module under a press in the 3D views, "empty" off the paper and every module, or null. */
+function pressedSceneModule(event: PointerEvent): BoxRecord | "empty" | null {
+  const canvas = renderer.domElement.getBoundingClientRect();
+  const record = findInteractiveFace(event.clientX, event.clientY)?.record
+    ?? (viewMode === "mesh" ? findCutAtPointer(event.clientX, event.clientY, canvas) : null);
+  if (record) return record;
+  const paper = hostSheet.paperBounds();
+  const frame = hostSheet.frame;
+  if (!paper || !frame) return null;
+  pointer.x = (event.clientX - canvas.left) / canvas.width * 2 - 1;
+  pointer.y = -(event.clientY - canvas.top) / canvas.height * 2 + 1;
+  raycaster.setFromCamera(pointer, camera);
+  const ray = raycaster.ray.clone();
+  if (viewMode === "kirigami") {
+    // The folded view draws the same design moved and scaled; undo that for the ray.
+    ray.origin.divideScalar(interactionDisplayScale())
+      .add(new THREE.Vector3(frame.baseX, frame.centerY, frame.baseZ));
+  }
+  const { min, max } = paper;
+  const wall = { min, max: { ...max, x: min.x } };
+  const ground = { min, max: { ...max, z: min.z } };
+  const onDesign = [wall, ground, ...[...boxes.values()].map(recordBounds)].some((bounds) =>
+    ray.intersectsBox(new THREE.Box3(
+      new THREE.Vector3(bounds.min.x, bounds.min.y, bounds.min.z),
+      new THREE.Vector3(bounds.max.x, bounds.max.y, bounds.max.z)
+    ).expandByScalar(0.01))
+  );
+  return onDesign ? null : "empty";
+}
+
+function templatePointIsOutsidePaper(event: PointerEvent): boolean {
+  const point = templateSheetPoint(event.clientX, event.clientY);
+  const frame = templateFrame();
+  const paper = hostSheet.paperBounds();
+  if (!point || !frame || !paper) return false;
+  const top = sheetPointFromWorld({ x: paper.min.x, y: paper.min.y, z: paper.max.z }, frame);
+  const bottom = sheetPointFromWorld({ x: paper.max.x, y: paper.max.y, z: paper.min.z }, frame);
+  return point.across < top.across || point.across > bottom.across || point.down < top.down || point.down > bottom.down;
+}
+
 function selectOnlyInCurrentView(id: string): void {
   if (viewMode === "kirigami") setKirigamiSelectionSource(id);
   selectOnly(id);
@@ -3136,6 +3230,7 @@ function syncInspector(): void {
   const canEditSemanticBox = canEditPrimarySelection();
   const stair = record?.moduleId ? stairModules.get(record.moduleId) : undefined;
   syncLayerList();
+  translationGizmo.setLabel(moveLabel(selectedModuleNames()));
   const controls = document.querySelectorAll<HTMLInputElement>(".inspector input");
   controls.forEach((control) => {
     if (control.id !== "fold-angle") control.disabled = !record || !canEditSemanticBox;
@@ -4752,16 +4847,14 @@ function syncLayerList(): void {
     row.classList.toggle("active", active);
     row.setAttribute("aria-expanded", String(expanded));
     row.innerHTML = `<span></span><i aria-hidden="true">${icon(expanded ? faMinus : faPlus).html.join("")}</i>`;
-    row.querySelector("span")!.textContent = layer.label
-      .toLowerCase()
-      .replace(/\b0+(\d+)\b/g, "$1");
+    row.querySelector("span")!.textContent = displayModuleName(layer.label);
     row.addEventListener("click", (event) => {
       closeUniformScale();
       if (event.shiftKey) {
         toggleSelection(layer.recordId);
         return;
       }
-      if (active && expanded) {
+      if (active && expanded && selectedModuleNames().length <= 1) {
         layerFoldAnimator.fold(properties, "closed", () => {
           expandedLayerRecordId = null;
           syncInspector();
@@ -4818,7 +4911,7 @@ function animate(time = 0): void {
   requestAnimationFrame(animate);
   orbit.update();
   translationGizmo.update(camera, templateWorkspaceOpen() ? TEMPLATE_AXIS_DIRECTION : undefined);
-  positionTranslationGizmo();
+  updateMoveAxisCue();
   updateSelectionPulse(time);
   projectionSupportView.sync(editorModel, viewMode === "mesh" ? hostSheet.frame : null);
   viewport.dataset.cameraMode = viewMode;
