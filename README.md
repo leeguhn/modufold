@@ -79,7 +79,8 @@ Then open <http://localhost:5177>.
 
 ## Authors and license
 
-Made by Guhn Lee, Jaewon You, Haeri Kim and Andrea Bianchi.
+Made by Guhn Lee, Jaewon You, Haeri Kim and Andrea Bianchi at
+[Make Lab](https://make.kaist.ac.kr), Department of Industrial Design, KAIST.
 
 Released under the [MIT License](LICENSE). You can use, change and share it,
 as long as you keep the copyright notice.
