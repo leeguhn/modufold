@@ -76,3 +76,10 @@ Then open <http://localhost:5177>.
 - One A4 sheet, folded across the middle.
 - Straight blocks turned in steps of 90°. No curved walls or free angles.
 - It doesn't check paper strength, so very thin parts may tear.
+
+## Authors and license
+
+Made by Guhn Lee, Jaewon You, Haeri Kim and Andrea Bianchi.
+
+Released under the [MIT License](LICENSE). You can use, change and share it,
+as long as you keep the copyright notice.

@@ -1,6 +1,7 @@
 {
   "name": "modufold",
   "version": "1.0.0",
+  "license": "MIT",
   "description": "Design origamic architecture in 3D, in the folded sheet, or on the flat template",
   "private": true,
   "type": "module",
