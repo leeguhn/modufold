@@ -6,7 +6,7 @@ You build with boxes, stairs, roofs, doors, arches and windows. ModuFold turns
 the design into a cut-and-fold pattern that you can print or send to a Cricut.
 It runs in your browser: nothing to install and no account.
 
-**[Try it](https://leeguhn.github.io/kirigami/)** · [User guide](docs/guide.md) · [How it works](docs/how-it-works.md)
+**[Try it](https://leeguhn.github.io/modufold/)** · [User guide](docs/guide.md) · [How it works](docs/how-it-works.md)
 
 ![The same house as a 3D model, as folded paper, and as a flat template](docs/images/three-views.png)
 
